@@ -6,7 +6,7 @@ description: "A short story for the Eve of the Nativity. An old shepherd passes 
 summary: "Hadar has not sung a psalm since he buried his son. At dusk in Bethlehem he sees a couple turned away from the inn, thinks someone should help them, and goes up the hill to his sheep. His grandson does something about it. A short story for the Eve of the Nativity, drawn from the day's readings in Hebrews and Luke."
 content_type: short_fiction
 theological_position: Eastern Orthodox
-word_count: "~2400"
+word_count: "~2900"
 primary_scripture:
   - Hebrews 1:1-12
   - Luke 2:1-20
@@ -193,3 +193,43 @@ He climbed the hill without his cloak and did not feel the cold. The east was tu
 Halfway up, the boy stopped and turned around.
 
 Behind him his grandfather was singing. The voice was cracked and badly out of practice, and it wandered some way from the tune. He sang the psalm from its beginning, and when he came to the lines he had not been able to say, he sang those too. Asa ran back down, took his hand, and sang with him the rest of the way.
+
+---
+
+Sixty winters later there was a fire in the same ring of stones, and Asa sat beside it with a blanket over his knees. His beard was white. His granddaughter Tirzah, who was eight, was feeding the flames one twig at a time.
+
+"Did he ever go back for the cloak?" she asked.
+
+"I asked him that. He said it was in use."
+
+She had heard the story every winter of her life, and she knew where the good parts were. "Now tell about when he died."
+
+"He was very old, and it was spring. I wrapped him in the linen myself. I had to fold the cloth over his face, and I thought I would not be able to do it." Asa held his hands out to the warmth. "So I sang. It was the only way I could get to the end."
+
+"And you were sad."
+
+"I was. I didn't yet know about the other linen."
+
+Tirzah did know. She sat up straight, because this was hers to tell. "The Child grew up, and they killed Him, and they wrapped Him and put Him in a cave. And on the third day His friends ran there and looked in, and the linen was lying there, and the cloth from His face was folded up by itself."
+
+"Folded up by itself," said Asa. He had been an old man already when he first heard that, and he had gone outside and stood among the sheep until he could speak again.
+
+The wind moved over the grass. Below them the lamps of Bethlehem were going out by ones and twos.
+
+"There was a letter," he said after a while. "They read it aloud when we gathered for the breaking of the bread. I was at the back, and my hearing is poor, and I was thinking about my knees. Then the reader began, and I was nine years old."
+
+"What did it say?"
+
+He had asked to hear it three times, so as to have it by heart. "'God, who at various times and in various ways spoke in time past to the fathers by the prophets, has in these last days spoken to us by His Son.'"
+
+Tirzah thought it over. "That's what your grandfather said. At the fire."
+
+"The first half. He had to run down the hill for the rest."
+
+She laughed, and leaned against him, and took a fold of the blanket in her hand. The frost was beginning. One by one the sheep folded their legs and settled, and over the dark hills the stars came out, as many as there had ever been.
+
+"It's getting old," she said, looking at the blanket.
+
+"Everything does," said Asa. "There is a psalm about it."
+
+"I know," said Tirzah, and she began to sing it.
