@@ -40,3 +40,15 @@ Pare the site down to the blog and the daily Bible reading.
 ## Out of scope
 
 Automating the daily reading; rewriting git history; the `my-prayer-book` repo.
+
+## Update: Theoria readings and responsive layout (2026-12-24)
+
+- The Daily Reading page now shows the Theoria export. Raw exports are added
+  unchanged to `readings/` as `Orthodox_Daily_Reading_YYYY-MM-DD.html`;
+  `content/daily-reading/_content.gotmpl` turns each into a page, and the newest
+  is `/daily-reading/`. The home card uses the same data, replacing approach 1.
+- An export that can't be parsed fails the build, leaving the live site as it was.
+- Older pages in `static/daily-reading/<date>/` stay. Where both exist for a
+  day, the Theoria page wins.
+- Type and layout scale with the window: one column on phones, a contents list
+  and two-across post cards on wide screens.

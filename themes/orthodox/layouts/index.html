@@ -1,10 +1,11 @@
 {{ define "main" }}
 <div class="home-page">
 
-  {{ partial "latest-reading.html" . }}
-
-  <div class="home-intro">
-    {{ .Content }}
+  <div class="home-top">
+    {{ partial "latest-reading.html" . }}
+    <div class="home-intro">
+      {{ .Content }}
+    </div>
   </div>
 
   <section class="recent-posts">

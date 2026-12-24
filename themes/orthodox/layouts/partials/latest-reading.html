@@ -1,29 +1,22 @@
-{{/* Card for the newest daily reading. The date and passage are read out of the
-     generated page itself, so the reading generator needs no extra output.
-     If the page is missing or its markup changes, no card is shown. */}}
-{{ $path := "static/daily-reading/index.html" }}
-{{ if fileExists $path }}
-  {{ $html := readFile $path }}
-  {{ $date := findRESubmatch `<body[^>]*data-date="(\d{4}-\d{2}-\d{2})"` $html 1 }}
-  {{ $refs := findRESubmatch `<div class="refs">([^<]+)</div>` $html 1 }}
-  {{ if and $date $refs }}
-    {{ $day := index $date 0 1 }}
-  <section class="latest-reading" data-date="{{ $day }}">
-    <h2 class="section-heading">Latest Reading</h2>
-    <article class="post-card">
-      <h3 class="card-title"><a href="{{ "daily-reading/" | relURL }}">{{ index $refs 0 1 | safeHTML }}</a></h3>
-      <div class="card-meta"><span class="meta-item">{{ time.Format "Monday, January 2, 2006" $day }}</span></div>
-      <a class="read-more" href="{{ "daily-reading/" | relURL }}">Read and listen &rarr;</a>
-    </article>
-  </section>
-  <script>
-    // Say "Today's" only when it is true for the visitor (some days have no reading).
-    (function() {
-      var card = document.querySelector('.latest-reading');
-      var now = new Date();
-      var today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
-      if (card.dataset.date === today) card.querySelector('.section-heading').textContent = "Today\u2019s Reading";
-    })();
-  </script>
-  {{ end }}
+{{/* Home page card for the newest daily reading. No readings, no card. */}}
+{{ with site.GetPage "/daily-reading" }}
+{{ range first 1 (sort .RegularPages "Params.day" "desc") }}
+<section class="latest-reading" data-date="{{ .Params.day }}">
+  <h2 class="section-heading">Latest Reading</h2>
+  <article class="post-card">
+    <h3 class="card-title"><a href="{{ "daily-reading/" | relURL }}">{{ .Params.refs }}</a></h3>
+    <div class="card-meta"><span class="meta-item">{{ time.Format "Monday, January 2, 2006" .Params.day }}</span><span class="meta-item">{{ .Params.minutes | safeHTML }}</span></div>
+    <a class="read-more" href="{{ "daily-reading/" | relURL }}">Read the study &rarr;</a>
+  </article>
+</section>
+<script>
+  // Say "Today's" only when it is true for the visitor (some days have no reading).
+  (function() {
+    var card = document.querySelector('.latest-reading');
+    var now = new Date();
+    var today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+    if (card.dataset.date === today) card.querySelector('.section-heading').textContent = "Today\u2019s Reading";
+  })();
+</script>
+{{ end }}
 {{ end }}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orthodox Daily Reading — 2026-12-23</title>
+<script>
+try { var t = localStorage.getItem('theoria-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<style>
+
+/* Colors: deep red accent on white. */
+:root{--ink:#1d1b1a;--muted:#6b6560;--accent:#9b2335;--line:#ebe6e0;--bg:#fff;--surface:#fff;--quote:#3a3532;--on-accent:#fff;color-scheme:light}
+/* Dark mode: warm near-black with a lighter red so it stays readable.
+   Used when the system asks for dark (and the reader hasn't picked light),
+   or when the reader picked dark with the toggle. Screen only, so printing
+   always uses the light colors above. The two blocks hold the same colors. */
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+@media screen{:root[data-theme=dark]{--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;line-height:1.7}
+.hero{padding:4rem 1.5rem 2rem;max-width:44rem;margin:0 auto;position:relative}
+/* Light/dark toggle: a small round button in the header's top corner.
+   It shows a moon in light mode and a sun in dark mode. */
+.theme-btn{position:absolute;top:1.4rem;right:1.5rem;width:2.1rem;height:2.1rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--muted);font-size:1rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme-btn:hover{color:var(--accent);border-color:var(--accent)}
+.theme-btn .to-light{display:none}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme-btn .to-light{display:inline}:root:not([data-theme=light]) .theme-btn .to-dark{display:none}}
+:root[data-theme=dark] .theme-btn .to-light{display:inline}:root[data-theme=dark] .theme-btn .to-dark{display:none}
+.kicker{font:600 .72rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font:700 2.6rem/1.1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.02em;margin:.7rem 0 .8rem}
+.meta{font:400 .85rem system-ui,sans-serif;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.meta span{border:1px solid var(--accent);border-radius:99px;padding:.25rem .7rem;color:var(--accent)}
+main{max-width:44rem;margin:0 auto;padding:0 1.5rem 4rem}
+section{padding-top:1rem}main{padding-top:1rem}
+main h1{font:700 .75rem system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:3rem 0 1.2rem;display:flex;align-items:center;gap:1rem}
+main h1::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font:650 1.35rem/1.3 system-ui,sans-serif;letter-spacing:-.01em;margin:2.2rem 0 .7rem}
+h3{font:600 1.05rem system-ui,sans-serif;margin:1.8rem 0 .4rem}
+blockquote{margin:1.5rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--accent);font-size:1.12rem;font-style:italic;color:var(--quote)}
+section:first-child>p:first-of-type::first-letter{float:left;font-size:3.4rem;line-height:.9;padding:.3rem .5rem 0 0;color:var(--accent);font-weight:700}
+ul{padding-left:1.2rem}li{margin:.4rem 0}li::marker{color:var(--accent)}
+footer{max-width:44rem;margin:0 auto;padding:2rem 1.5rem 4rem;border-top:1px solid var(--line);font:400 .8rem system-ui,sans-serif;color:var(--muted)}
+@media(max-width:32rem){.hero h1{font-size:2rem}}
+
+/* Paper: plain black on white, tidy page breaks. */
+@page{margin:1.8cm}
+/* "Read the passage" button and its pop-up. */
+.read-btn{font:600 .78rem system-ui,sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:99px;padding:.3rem .8rem;margin:-.1rem 0 .8rem;cursor:pointer}
+.read-btn:hover{background:var(--accent);color:var(--on-accent)}
+dialog.passage{width:min(40rem,92vw);max-height:85vh;border:0;border-radius:14px;padding:0;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink);background:var(--surface)}
+dialog.passage::backdrop{background:rgba(20,15,10,.45)}
+.passage-head{position:sticky;top:0;background:var(--surface);display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem .6rem;border-bottom:1px solid var(--line)}
+.passage-head h2{margin:0;font-size:1.15rem}
+.close-btn{font-size:1.6rem;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer}
+.close-btn:focus:not(:focus-visible){outline:none}
+.passage-text{padding:1rem 1.4rem .2rem}
+.passage-text sup{font:600 .62rem system-ui,sans-serif;color:var(--accent);margin-right:.15rem}
+.passage-text .ch{float:left;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);margin:.2rem .5rem 0 0}
+.passage-src{padding:0 1.4rem 1.2rem;margin:0;font:400 .75rem system-ui,sans-serif;color:var(--muted)}
+/* Opening motion: the box rises a little and grows into place while the
+   page behind it dims. Keyframes replay every time showModal() opens it,
+   because the dialog goes from display:none to shown. Short (220ms) so it
+   feels quick, not showy. */
+dialog.passage[open]{animation:passage-in .22s cubic-bezier(.2,.8,.3,1)}
+dialog.passage[open]::backdrop{animation:backdrop-in .22s ease-out}
+@keyframes passage-in{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes backdrop-in{from{opacity:0}to{opacity:1}}
+/* People who ask their system for less motion get the pop-up instantly. */
+@media(prefers-reduced-motion:reduce){dialog.passage[open],dialog.passage[open]::backdrop{animation:none}}
+
+@media print{
+  .read-btn,dialog,.theme-btn{display:none}
+  body{background:#fff;color:#000}
+  .hero{padding:0 0 1.5rem;border-bottom:1px solid #999}
+  .meta span{border-color:#999;color:#000}main h1,.kicker{color:#000}blockquote{border-color:#000;color:#000}
+  section:first-child>p:first-of-type::first-letter{color:#000}
+  h1,h2,h3{break-after:avoid}blockquote,li{break-inside:avoid}p{orphans:3;widows:3}
+}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <button class="theme-btn" type="button" aria-label="Switch between light and dark mode" title="Light / dark"><span class="to-dark">&#9790;</span><span class="to-light">&#9728;</span></button>
+  <div class="kicker">Daily Readings</div>
+  <h1>Orthodox Daily Reading</h1>
+  <div class="meta"><span>Wednesday, December 23, 2026</span><span>~7 min read</span><span>Hebrews 10:1-18 · Mark 10:11-16</span></div>
+</header>
+<main>
+<section>
+<h1>The Readings</h1>
+<h3>Hebrews 10:1-18</h3>
+<button class="read-btn" type="button" data-open="passage-0">Read Hebrews 10:1-18 ›</button>
+<p>The author of Hebrews is finishing his long argument that the Levitical priesthood and its sacrifices were a “shadow” of what Christ would bring. Here he reads Psalm 40 (LXX 39) as Christ’s own words at His coming into the world: “a body You have prepared for Me.” He sets the standing, repeating priests of the Law against the one High Priest who offers once, sits down at the Father’s right hand, and so begins the new covenant Jeremiah promised.</p>
+<blockquote>
+<p>“Therefore, when He came into the world, He said: ‘Sacrifice and offering You did not desire, but a body You have prepared for Me.’” (v. 5)</p>
+</blockquote>
+<h3>Mark 10:11-16</h3>
+<button class="read-btn" type="button" data-open="passage-1">Read Mark 10:11-16 ›</button>
+<p>Jesus has crossed into Judea beyond the Jordan, the region where His Passion lies ahead (Theophylact). Pharisees have just tested Him on divorce. In private He tells the disciples that marrying again after divorce is adultery. Then people bring little children to Him, the disciples try to turn them away, and Jesus is “greatly displeased.” He takes the children in His arms and blesses them.</p>
+<blockquote>
+<p>“Assuredly, I say to you, whoever does not receive the kingdom of God as a little child will by no means enter it.” (v. 15)</p>
+</blockquote>
+</section>
+<section>
+<h1>Unified Analysis</h1>
+<h2>The Thread</h2>
+<p>Two days before the Nativity, the Church sets these texts side by side. God does not want things offered in place of ourselves. He wants a body given to Him in obedience. He prepared that body in the Virgin’s womb, and He gave it once for all. Because the offering is already complete, the Kingdom can only be <em>received</em>, the way a child is carried and blessed. The Law could never make anyone perfect. The new covenant puts God’s will into the heart. And it holds its people in a faithfulness that does not break, just as Christ holds the children in His arms.</p>
+<h2>Deep Dive</h2>
+<h3>The Joint Argument</h3>
+<p>Hebrews says no repeated offering of “bulls and goats” can take away sins. Only the obedient self-offering of the incarnate Son can, given in “the body of Jesus Christ once for all” (v. 10). Mark shows the only way to receive that finished work. You do not bring a better sacrifice. You come empty-handed, like a child who can be carried, touched and blessed but cannot earn anything. The divorce saying belongs here too. In the new covenant God promises, “I will put My laws into their hearts” (v. 16) and “their sins… I will remember no more.” That covenant is unbreakable, and Christian marriage is meant to reflect that faithfulness instead of being a contract you can set aside. A body prepared, an offering finished, a covenant kept, a Kingdom received as a child: all four run toward Bethlehem, where the prepared Body is born as a Child.</p>
+<h3>How Each Reading Contributes</h3>
+<ul>
+<li><strong>Hebrews 10:1-18</strong>: Supplies the objective ground. The incarnate Son’s single, voluntary offering perfects “those who are being sanctified” (v. 14) and starts the covenant written on the heart. The OSB notes that Christ “sits” because His work is complete. The Church does not repeat that sacrifice; she participates in it.</li>
+<li><strong>Mark 10:11-16</strong>: Supplies the subjective posture. The covenant calls for faithfulness that lasts (vv. 11-12), and the Kingdom is entered only by those who receive it as children (v. 15). The blessing of the children is the new covenant in a picture: Christ touching people bodily.</li>
+</ul>
+<h3>Tension or Objection</h3>
+<p>A common misreading: if Christ’s sacrifice is “once for all” and “there is no longer an offering for sin” (v. 18), then the Divine Liturgy must be a superstitious re-sacrifice, or at most a memorial. The OSB answers directly: the Church “does not repeat Christ’s sacrifices; she participates in Christ’s once-for-all sacrifice.” Her worship is “the very image (eikon) of the things,” not a shadow (note on v. 1). The Gospel fills this out. The children were not given an idea about blessing. Christ “took them up in His arms, laid His hands on them.” Receiving the Kingdom as a child means receiving it through touch, through the body, through the Mysteries. It does not mean making up for it with your own effort.</p>
+<h2>Patristic &amp; Ascetic Formation</h2>
+<h3>The Father’s Reading</h3>
+<p>St. John Chrysostom explains “shadow” and “image” with a painter’s comparison. As long as the artist only sketches the outline, you have a shadow. When he lays on the bright colors, it becomes an image. The Law was the charcoal sketch, and Christ is the finished icon. Origen describes a movement along that path: from the shadow of the Law, to the “shadow of Christ” we know now “in a mirror and in an enigma,” and finally to seeing “face to face.” Walking that way means walking in Christ, who is the Way. The second-century homily known as 2 Clement adds the practical point: “let us often and often draw near and try to make progress in the Lord’s commands.” In the Gospel, Theophylact notes that Christ goes toward Judea because “His Passion was to take place there.” The Lord who blesses the children is already on the road to offering His body. The Catena Aurea (citing Chrysostom and others) notes how gently He handles the testing Pharisees, letting them answer from Moses first. Put together, the Fathers describe a soul being led out of shadows and outlines toward the full-colored reality. It gets there by coming close often and simply, like a child, to the One who has already done the work.</p>
+<h3>Ascetic Movement</h3>
+<p>Together these readings expose a passion: the self-reliance that keeps offering God <em>substitutes</em>. That can be religious activity, moral performance, or a “consciousness of sins” (v. 2) that never actually lets the sins go. Against it they grow humility (ταπείνωσις), in the specific form of childlikeness (νηπιότης). That means trust that lets itself be carried, without the anxious bookkeeping. This belongs to <em>katharsis</em>, the stage of purification: the heart is emptied of its self-made offerings so the law of God can be written on it. It is also the ground of real <em>theoria</em>, which Origen describes as going from shadow to face-to-face vision.</p>
+<h3>Orthodox Practice Connection</h3>
+<p>At the Cherubic Hymn, the priest prays quietly: “For Thou art the One who offers and is offered, who receives and is distributed, O Christ our God.” This is Hebrews 10 prayed aloud. There is one Offerer and one Offering, and we enter into what He has done. In these last days of the Nativity Fast, when you attend the Liturgy, stand during the Great Entrance as the child stood before Christ. Bring no offering of your own except the body God gave you, held still in prayer. Ask to be “laid hands on” and blessed. As a catechumen you do not yet receive the Mysteries. Even so, your fasting, your bows and your waiting are a training of the body, and that body is being prepared to receive Christ.</p>
+<h2>Practical Application</h2>
+<p>You may be tempted to treat this week as a race to make yourself ready for Christmas: more prayers, more effort, more proving. Today the Church reminds you that the decisive offering is already finished. Your part is to come close often, simply and without pretense, the way a child lets itself be picked up. Keep your promises as well, especially the ones you have made to the people closest to you. The covenant you are entering is one of a faithfulness that does not walk away.</p>
+<h2>Biblical Threads</h2>
+<ul>
+<li><strong>Psalm 40:6-8 (LXX 39)</strong>: Hebrews quotes the Septuagint’s “a body You have prepared for Me,” which looks straight toward the Incarnation celebrated in two days.</li>
+<li><strong>Jeremiah 31:31-34</strong>: The new covenant written on the heart (Heb 10:16-17). Jeremiah frames God’s covenant in the language of marriage (“though I was a husband to them,” Jer 31:32), which ties it to the Lord’s teaching on marriage in Mark 10.</li>
+<li><strong>Isaiah 9:6</strong>: “For unto us a Child is born.” The Kingdom that must be received <em>as</em> a child comes to us <em>as</em> a Child.</li>
+</ul>
+</section>
+<section>
+<h1>Daily Formation Synthesis</h1>
+<blockquote>
+<p><strong>What is the Church teaching your soul today?</strong></p>
+</blockquote>
+<p>Today the Church calls you to stop bringing God substitutes for yourself. The blood of bulls and goats could not take away sin, and neither can your anxious efforts to earn your place. The Father prepared a Body in the womb of the Virgin, and the Son offered it once and sat down, His work finished. He now writes His law on your heart, and He chooses not to remember the sins you keep remembering. All that is left is to be the kind of person He can take in His arms: small, open, not defending yourself, willing to be blessed. In two days the Body prepared for Him will lie in a manger as a Child. Come to Him as a child, and give Him the only offering He has ever asked for: yourself, offered in obedience.</p>
+<p><strong>Ascetic posture for today:</strong> Whenever you catch yourself trying to earn God’s favor, stop and pray simply, “Lord, I come as a child; carry me,” then go on with your work in quiet trust.</p>
+<h2>Sources</h2>
+<ul>
+<li>Orthodox Study Bible (OSB), fetched from local Theoria DB, including study notes on Heb 10:1-18</li>
+<li>St. John Chrysostom, <em>Homilies on Hebrews</em>, Homily 17</li>
+<li>Origen of Alexandria, <em>Commentary on the Gospel of John</em> 1.39-40; <em>Commentary on the Song of Songs</em>, Book 3</li>
+<li>Pseudo-Clement, <em>Second Epistle to the Corinthians</em></li>
+<li>Theophylact of Ohrid, on Mark 10:1-12 (via Catena Aurea)</li>
+<li>Venerable Bede, <em>In Marcum</em> 3.40 (via Catena Aurea)</li>
+<li>Catena Aurea on Mark 10 (citing Chrysostom, Victor of Antioch, and others)</li>
+</ul>
+</section>
+
+</main>
+<footer>Shared from Theoria &middot; Scripture from the Orthodox Study Bible</footer>
+<script>
+document.querySelector('.theme-btn').addEventListener('click', function () {
+  var root = document.documentElement;
+  var now = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var next = now === 'dark' ? 'light' : 'dark';
+  root.dataset.theme = next;
+  try { localStorage.setItem('theoria-theme', next); } catch (e) {}
+});
+</script>
+<dialog id="passage-0" class="passage">
+<div class="passage-head"><h2>Hebrews 10:1-18</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">10</span><sup>1</sup>For the law, having a shadow of the good things to come, and not the very image of the things, can never with these same sacrifices, which they offer continually year by year, make those who approach perfect. <sup>2</sup>For then would they not have ceased to be offered? For the worshipers, once purified, would have had no more consciousness of sins. <sup>3</sup>But in those sacrifices there is a reminder of sins every year. <sup>4</sup>For it is not possible that the blood of bulls and goats could take away sins. <sup>5</sup>Therefore, when He came into the world, He said: “Sacrifice and offering You did not desire, But a body You have prepared for Me. <sup>6</sup>In burnt offerings and sacrifices for sin You had no pleasure. <sup>7</sup>Then I said, ‘Behold, I have come— In the volume of the book it is written of Me— To do Your will, O God.’ ” <sup>8</sup>Previously saying, “Sacrifice and offering, burnt offerings, and offerings for sin You did not desire, nor had pleasure in them ” (which are offered according to the law), <sup>9</sup>then He said, “Behold, I have come to do Your will, O God.” He takes away the first that He may establish the second. <sup>10</sup>By that will we have been sanctified through the offering of the body of Jesus Christ once for all . <sup>11</sup>And every priest stands ministering daily and offering repeatedly the same sacrifices, which can never take away sins. <sup>12</sup>But this Man, after He had offered one sacrifice for sins forever, sat down at the right hand of God, <sup>13</sup>from that time waiting till His enemies are made His footstool. <sup>14</sup>For by one offering He has perfected forever those who are being sanctified. <sup>15</sup>But the Holy Spirit also witnesses to us; for after He had said before, <sup>16</sup>“This is the covenant that I will make with them after those days, says the Lord : I will put My laws into their hearts, and in their minds I will write them,” <sup>17</sup>then He adds, “Their sins and their lawless deeds I will remember no more.” <sup>18</sup>Now where there is remission of these, there is no longer an offering for sin. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<dialog id="passage-1" class="passage">
+<div class="passage-head"><h2>Mark 10:11-16</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">10</span><sup>11</sup>So He said to them, “Whoever divorces his wife and marries another commits adultery against her. <sup>12</sup>“And if a woman divorces her husband and marries another, she commits adultery.” <sup>13</sup>Then they brought little children to Him, that He might touch them; but the disciples rebuked those who brought them . <sup>14</sup>But when Jesus saw it, He was greatly displeased and said to them, “Let the little children come to Me, and do not forbid them; for of such is the kingdom of God. <sup>15</sup>“Assuredly, I say to you, whoever does not receive the kingdom of God as a little child will by no means enter it.” <sup>16</sup>And He took them up in His arms, laid His hands on them, and blessed them. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<script>
+document.querySelectorAll('[data-open]').forEach(function (b) {
+  b.addEventListener('click', function () { document.getElementById(b.dataset.open).showModal(); });
+});
+document.querySelectorAll('dialog.passage').forEach(function (d) {
+  d.querySelector('.close-btn').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+});
+</script>
+
+</body>
+</html>

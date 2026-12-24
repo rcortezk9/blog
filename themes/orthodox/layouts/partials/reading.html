@@ -1,0 +1,52 @@
+{{/* One Theoria reading. Called with the reading's page. */}}
+{{ $day := .Params.day }}
+<div class="reading-wrap">
+  <article class="theoria">
+    <header class="hero">
+      <div class="kicker">Daily Readings</div>
+      <h1>Orthodox Daily Reading</h1>
+      <div class="meta">
+        <span>{{ time.Format "Monday, January 2, 2006" $day }}</span>
+        <span>{{ .Params.minutes | safeHTML }}</span>
+        <span>{{ .Params.refs }}</span>
+      </div>
+    </header>
+    {{ .Content }}
+
+    {{/* The 14 days before this one: Theoria readings, plus the older pages in static/. */}}
+    {{ $days := slice }}
+    {{ range .CurrentSection.RegularPages }}{{ $days = $days | append .Params.day }}{{ end }}
+    {{ if fileExists "static/daily-reading" }}
+      {{ range readDir "static/daily-reading" }}
+        {{ if and .IsDir (findRE `^\d{4}-\d{2}-\d{2}$` .Name) }}{{ $days = $days | append .Name }}{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ $earlier := slice }}
+    {{ range $days | uniq }}{{ if lt . $day }}{{ $earlier = $earlier | append . }}{{ end }}{{ end }}
+    {{ with $earlier }}
+    <nav class="archive" aria-label="Earlier readings">Earlier:
+      {{ range first 14 (sort . "value" "desc") }}<a href="{{ printf "daily-reading/%s/" . | relURL }}">{{ time.Format "Jan 2" . }}</a> {{ end }}
+    </nav>
+    {{ end }}
+    <p class="source">From Theoria &middot; Scripture from the Orthodox Study Bible</p>
+  </article>
+
+  <aside class="toc-sidebar">
+    <nav class="toc-inner" aria-label="Contents">
+      <div class="toc-title">Contents</div>
+      {{ range .Params.toc }}<a class="toc-{{ .level }}" href="#{{ .id }}">{{ .text | safeHTML }}</a>{{ end }}
+    </nav>
+  </aside>
+</div>
+
+{{ .Params.passages | safeHTML }}
+<script>
+  // "Read the passage" pop-ups.
+  document.querySelectorAll('[data-open]').forEach(function (b) {
+    b.addEventListener('click', function () { document.getElementById(b.dataset.open).showModal(); });
+  });
+  document.querySelectorAll('dialog.passage').forEach(function (d) {
+    d.querySelector('.close-btn').addEventListener('click', function () { d.close(); });
+    d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  });
+</script>

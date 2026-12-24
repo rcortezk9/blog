@@ -1,0 +1,47 @@
+{{/* Turns each Theoria export in /readings into a page at /daily-reading/<date>/.
+     To publish a day, add its export to /readings unchanged:
+       Orthodox_Daily_Reading_YYYY-MM-DD.html
+     Only the text and pop-ups are taken from the export; the menu, colors and
+     layout come from the site (layouts/daily-reading, css/theoria-reading.css). */}}
+{{ range readDir "readings" }}
+  {{ $name := .Name }}
+  {{ $match := findRESubmatch `^Orthodox_Daily_Reading_(\d{4}-\d{2}-\d{2})\.html$` $name 1 }}
+  {{ if not $match }}
+    {{ warnf "readings/%s ignored: expected Orthodox_Daily_Reading_YYYY-MM-DD.html" $name }}
+  {{ else }}
+    {{ $day := index $match 0 1 }}
+    {{ $html := readFile (printf "readings/%s" $name) }}
+    {{ $main := findRESubmatch `(?s)<main>(.*?)</main>` $html 1 }}
+    {{ $meta := findRESubmatch `(?s)<div class="meta"><span>(.*?)</span><span>(.*?)</span><span>(.*?)</span></div>` $html 1 }}
+    {{ if not (and $main $meta) }}
+      {{/* Stop the deploy (the live site stays as it was) rather than publish a blank page. */}}
+      {{ errorf "readings/%s: could not find the reading in this export. Has Theoria's export format changed?" $name }}
+    {{ else }}
+      {{/* Give each heading an id so the contents list can link to it. */}}
+      {{ $body := index $main 0 1 }}
+      {{ $toc := slice }}
+      {{ range $i, $h := findRESubmatch `<h([12])>(.*?)</h[12]>` $body }}
+        {{ $id := printf "part-%d" $i }}
+        {{ $body = replace $body (index $h 0) (printf `<h%s id="%s">%s</h%s>` (index $h 1) $id (index $h 2) (index $h 1)) 1 }}
+        {{ $toc = $toc | append (dict "id" $id "level" (index $h 1) "text" (index $h 2)) }}
+      {{ end }}
+      {{/* Hugo skips future-dated pages, so a reading exported early is dated "now". */}}
+      {{ $date := time.AsTime $day }}
+      {{ if $date.After now }}{{ $date = now }}{{ end }}
+      {{ $refs := index $meta 0 3 | htmlUnescape }}
+      {{ $.AddPage (dict
+        "path" $day
+        "title" (printf "Daily Reading: %s" $refs)
+        "dates" (dict "date" $date)
+        "params" (dict
+          "day" $day
+          "refs" $refs
+          "minutes" (index $meta 0 2)
+          "toc" $toc
+          "description" (printf "Orthodox daily reading for %s: %s" (time.Format "January 2, 2006" $day) $refs)
+          "passages" (delimit (findRE `(?s)<dialog.*?</dialog>` $html) "\n"))
+        "content" (dict "mediaType" "text/html" "value" $body)
+      ) }}
+    {{ end }}
+  {{ end }}
+{{ end }}

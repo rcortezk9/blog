@@ -1,0 +1,5 @@
+{{/* /daily-reading/ shows the newest reading in full. */}}
+{{ define "head" }}<link rel="stylesheet" href="{{ "css/theoria-reading.css" | relURL }}">{{ end }}
+{{ define "main" }}
+{{ with index (sort .RegularPages "Params.day" "desc") 0 }}{{ partial "reading.html" . }}{{ end }}
+{{ end }}
