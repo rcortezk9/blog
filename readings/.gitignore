@@ -1,0 +1,5 @@
+# Theoria may save other exports in this folder. This repo is public, so
+# only daily readings are ever committed.
+*
+!.gitignore
+!Orthodox_Daily_Reading_????-??-??.html

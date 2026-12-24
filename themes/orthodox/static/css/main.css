@@ -1,36 +1,40 @@
 /* ============================================================
-   Orthodox / Byzantine Aesthetic — Main Stylesheet
-   Palette: parchment bg, dark-brown text, Byzantine red heads,
-            dark gold accents, light-gold borders
+   Main stylesheet. The look comes from Theoria's daily reading
+   export: warm red on white, sans-serif headings, serif text.
    ============================================================ */
 
 :root {
-  --bg:          #F7F3E9;
-  --text:        #2C1810;
-  --heading:     #8B1A1A;
-  --accent:      #B8860B;
-  --border:      #C4A35A;
-  --scripture-bg:#FAF6EE;
-  --transcript-bg:#F0EBE0;
-  --muted:       #6B5744;
-  --italic:      #C4651A;
-  --tag-bg:      #FBF5E6;
+  --bg:          #fff;
+  --text:        #1d1b1a;
+  --heading:     #9b2335;
+  --accent:      #9b2335;
+  --on-accent:   #fff;
+  --border:      #ebe6e0;
+  --scripture-bg:#fff;     /* cards and pop-ups */
+  --transcript-bg:#f7f5f2;
+  --muted:       #6b6560;
+  --quote:       #3a3532;
   --max-width:   45rem;
-  --font-body:   'EB Garamond', Georgia, serif;
-  --font-head:   'Cinzel', 'Trajan Pro', serif;
+  --font-body:   Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --font-head:   system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme:  light;
 }
 
-html[data-theme="dark"] {
-  --bg:           #24150b;
-  --text:         #e8d5b0;
-  --heading:      #d9bc84;
-  --accent:       #c9a96e;
-  --border:       #3d2e18;
-  --scripture-bg: #221510;
-  --transcript-bg:#13100a;
-  --muted:        #9e8060;
-  --italic:       #E07B3A;
-  --tag-bg:       #221510;
+/* Screen only, so printing always uses the light colors. */
+@media screen {
+  html[data-theme="dark"] {
+    --bg:           #181614;
+    --text:         #ebe5de;
+    --heading:      #e2727f;
+    --accent:       #e2727f;
+    --on-accent:    #181614;
+    --border:       #36312d;
+    --scripture-bg: #221f1c;
+    --transcript-bg:#221f1c;
+    --muted:        #a59c93;
+    --quote:        #d6cec6;
+    color-scheme:   dark;
+  }
 }
 
 /* ---- Reset & Base ---- */
@@ -58,14 +62,14 @@ img { max-width: 100%; height: auto; }
 
 /* ---- Site Header / Nav ---- */
 .site-header {
-  border-bottom: 2px solid var(--border);
+  border-bottom: 1px solid var(--border);
   padding: 1.2rem 2rem 0.8rem;
   background: var(--bg);
 }
 
 .site-nav {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
   max-width: 64rem;
@@ -77,12 +81,12 @@ img { max-width: 100%; height: auto; }
   font-size: 1.3rem;
   font-weight: 700;
   color: var(--heading);
-  letter-spacing: 0.04em;
+  letter-spacing: -0.01em;
 }
 
 .site-name:hover { text-decoration: none; color: var(--accent); }
 
-.nav-links { display: flex; gap: 1.5rem; }
+.nav-links { display: flex; align-items: center; gap: 1.5rem; }
 .nav-links a {
   font-family: var(--font-head);
   font-size: 0.8rem;
@@ -99,8 +103,10 @@ img { max-width: 100%; height: auto; }
   cursor: pointer;
   font-size: 1rem;
   line-height: 1;
-  padding: 0.2rem 0.5rem;
-  border-radius: 4px;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  border-radius: 50%;
   transition: color 0.2s, border-color 0.2s;
 }
 .theme-toggle:hover { color: var(--heading); border-color: var(--accent); }
@@ -209,12 +215,11 @@ img { max-width: 100%; height: auto; }
 
 .post-title {
   font-family: var(--font-head);
-  font-size: 2rem;
+  font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem);
   font-weight: 700;
-  color: var(--italic);
-  line-height: 1.2;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   margin-bottom: 1rem;
-  letter-spacing: 0.02em;
 }
 
 .post-meta {
@@ -231,12 +236,9 @@ img { max-width: 100%; height: auto; }
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--border);
+  color: var(--muted);
   margin-right: 0.3rem;
 }
-
-/* --border is too dark to read as text on the dark background */
-html[data-theme="dark"] .meta-label { color: var(--muted); }
 
 /* ---- Pill badges ---- */
 .scripture-pills, .tag-pills {
@@ -268,14 +270,13 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
 .pill-scripture {
   border: 1px solid var(--accent);
   color: var(--accent);
-  background: var(--tag-bg);
+  background: transparent;
   font-style: italic;
 }
 
 .pill-tag {
-  border: 1px solid var(--accent);
-  color: var(--accent);
-  background: var(--tag-bg);
+  border: 1px solid var(--border);
+  color: var(--muted);
 }
 
 /* ---- Audio narration ---- */
@@ -336,34 +337,21 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
 }
 
 .post-body h1 {
-  font-family: var(--font-head);
-  font-size: 1.8rem;
-  color: var(--italic);
+  font: 700 1.8rem/1.2 var(--font-head);
+  letter-spacing: -0.02em;
   margin: 2.5rem 0 1rem;
-  letter-spacing: 0.02em;
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 0.5rem;
 }
 
 .post-body h2 {
-  font-family: var(--font-head);
-  font-size: 1.4rem;
-  color: var(--italic);
-  margin: 2.5rem 0 0.8rem;
-  letter-spacing: 0.02em;
-  border-top: 2px solid var(--accent);
-  padding-top: 1rem;
+  font: 650 1.4rem/1.3 var(--font-head);
+  letter-spacing: -0.01em;
+  margin: 2.6rem 0 0.8rem;
 }
 
 /* Main Point headings (### Main Point N:) */
 .post-body h3 {
-  font-family: var(--font-head);
-  font-size: 1.15rem;
-  color: var(--italic);
-  margin: 2rem 0 0.6rem;
-  border-top: 1px solid var(--accent);
-  padding-top: 0.8rem;
-  letter-spacing: 0.02em;
+  font: 600 1.12rem/1.35 var(--font-head);
+  margin: 2rem 0 0.5rem;
 }
 
 .post-body h4 {
@@ -386,19 +374,17 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
 /* Italic — Greek/Latin phrases */
 .post-body em {
   font-style: italic;
-  color: var(--italic);
+  color: var(--text);
   font-size: 0.97em;
 }
 
 /* ---- Blockquotes — Scripture callouts ---- */
 .post-body blockquote {
-  border-left: 4px solid var(--accent);
-  background: var(--scripture-bg);
+  border-left: 3px solid var(--accent);
   margin: 1.5rem 0;
-  padding: 1rem 1.4rem;
+  padding-left: 1.3rem;
   font-style: italic;
-  color: var(--text);
-  border-radius: 0 4px 4px 0;
+  color: var(--quote);
 }
 
 .post-body blockquote p { margin: 0; }
@@ -535,20 +521,31 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
   font-size: 1.1rem;
 }
 
+.home-intro p { margin-bottom: 1em; }
+
 .home-intro h1 {
-  font-family: var(--font-head);
-  font-size: 2rem;
-  color: var(--italic);
-  margin-bottom: 0.8rem;
+  font: 700 clamp(1.9rem, 1.3rem + 2vw, 2.6rem)/1.1 var(--font-head);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
 }
 
 .section-heading {
-  font-family: var(--font-head);
-  font-size: 1rem;
+  font: 700 0.75rem var(--font-head);
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--muted);
+  letter-spacing: 0.18em;
+  color: var(--accent);
   margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* The thin rule that runs on from a section label. */
+.section-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
 }
 
 /* ---- Post cards (list + homepage) ---- */
@@ -556,8 +553,7 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
 
 .post-card {
   border: 1px solid var(--border);
-  border-top: 3px solid var(--heading);
-  border-radius: 4px;
+  border-radius: 14px;
   padding: 1.5rem 1.8rem;
   background: var(--scripture-bg);
 }
@@ -569,7 +565,7 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
   line-height: 1.3;
 }
 
-.card-title a { color: var(--italic); }
+.card-title a { color: var(--text); }
 .card-title a:hover { color: var(--accent); text-decoration: none; }
 
 .card-meta {
@@ -600,12 +596,9 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
 
 /* ---- List page ---- */
 .list-title {
-  font-family: var(--font-head);
-  font-size: 1.6rem;
-  color: var(--italic);
-  margin-bottom: 1.5rem;
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 0.5rem;
+  font: 700 clamp(1.9rem, 1.3rem + 2vw, 2.6rem)/1.1 var(--font-head);
+  letter-spacing: -0.02em;
+  margin-bottom: 1.8rem;
 }
 
 /* ---- Series navigation ---- */
@@ -669,9 +662,6 @@ html[data-theme="dark"] .meta-label { color: var(--muted); }
   html { font-size: 16px; }
   .site-main { padding: 1.5rem 1rem 2rem; }
   .site-header { padding: 1rem 1rem 0.6rem; }
-  .post-title { font-size: 1.5rem; }
-  .post-body h2 { font-size: 1.2rem; }
-  .post-body h3 { font-size: 1rem; }
   .site-nav { flex-wrap: wrap; row-gap: 0.6rem; }
   .nav-links { flex-wrap: wrap; gap: 0.7rem 1rem; }
 }

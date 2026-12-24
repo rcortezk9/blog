@@ -52,3 +52,10 @@ Automating the daily reading; rewriting git history; the `my-prayer-book` repo.
   day, the Theoria page wins.
 - Type and layout scale with the window: one column on phones, a contents list
   and two-across post cards on wide screens.
+
+## Update: one theme, one export folder (2026-12-24)
+
+- The Theoria export's look (warm red on white, sans headings, serif text) is now
+  the theme for the whole site, defined in `main.css`. No web fonts are loaded.
+- `readings/` can be Theoria's export folder directly, through a symlink. Its
+  `.gitignore` lets only daily readings be committed.

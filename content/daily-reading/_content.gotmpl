@@ -6,7 +6,8 @@
 {{ range readDir "readings" }}
   {{ $name := .Name }}
   {{ $match := findRESubmatch `^Orthodox_Daily_Reading_(\d{4}-\d{2}-\d{2})\.html$` $name 1 }}
-  {{ if not $match }}
+  {{ if eq $name ".gitignore" }}
+  {{ else if not $match }}
     {{ warnf "readings/%s ignored: expected Orthodox_Daily_Reading_YYYY-MM-DD.html" $name }}
   {{ else }}
     {{ $day := index $match 0 1 }}

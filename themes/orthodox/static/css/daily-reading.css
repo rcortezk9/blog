@@ -11,15 +11,15 @@
    ============================================================ */
 
 :root {
-  --reading-bar:    rgba(247, 243, 233, 0.94);
-  --reading-word:   rgba(184, 134, 11, 0.38);
-  --reading-verse:  rgba(184, 134, 11, 0.11);
+  --reading-bar:    rgba(255, 255, 255, 0.94);
+  --reading-word:   rgba(155, 35, 53, 0.24);
+  --reading-verse:  rgba(155, 35, 53, 0.07);
 }
 
 html[data-theme="dark"] {
-  --reading-bar:    rgba(36, 21, 11, 0.94);
-  --reading-word:   rgba(201, 169, 110, 0.34);
-  --reading-verse:  rgba(201, 169, 110, 0.09);
+  --reading-bar:    rgba(24, 22, 20, 0.94);
+  --reading-word:   rgba(226, 114, 127, 0.34);
+  --reading-verse:  rgba(226, 114, 127, 0.09);
 }
 
 .reading-page {
