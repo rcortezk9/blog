@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orthodox Daily Reading — 2026-12-16</title>
+<style>
+
+/* Colors: deep red accent on white. */
+:root{--ink:#1d1b1a;--muted:#6b6560;--accent:#9b2335;--line:#ebe6e0;--bg:#fff}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;line-height:1.7}
+.hero{padding:4rem 1.5rem 2rem;max-width:44rem;margin:0 auto}
+.kicker{font:600 .72rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font:700 2.6rem/1.1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.02em;margin:.7rem 0 .8rem}
+.meta{font:400 .85rem system-ui,sans-serif;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.meta span{border:1px solid var(--accent);border-radius:99px;padding:.25rem .7rem;color:var(--accent)}
+main{max-width:44rem;margin:0 auto;padding:0 1.5rem 4rem}
+section{padding-top:1rem}main{padding-top:1rem}
+main h1{font:700 .75rem system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:3rem 0 1.2rem;display:flex;align-items:center;gap:1rem}
+main h1::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font:650 1.35rem/1.3 system-ui,sans-serif;letter-spacing:-.01em;margin:2.2rem 0 .7rem}
+h3{font:600 1.05rem system-ui,sans-serif;margin:1.8rem 0 .4rem}
+blockquote{margin:1.5rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--accent);font-size:1.12rem;font-style:italic;color:#3a3532}
+section:first-child>p:first-of-type::first-letter{float:left;font-size:3.4rem;line-height:.9;padding:.3rem .5rem 0 0;color:var(--accent);font-weight:700}
+ul{padding-left:1.2rem}li{margin:.4rem 0}li::marker{color:var(--accent)}
+footer{max-width:44rem;margin:0 auto;padding:2rem 1.5rem 4rem;border-top:1px solid var(--line);font:400 .8rem system-ui,sans-serif;color:var(--muted)}
+@media(max-width:32rem){.hero h1{font-size:2rem}}
+
+/* Paper: plain black on white, tidy page breaks. */
+@page{margin:1.8cm}
+/* "Read the passage" button and its pop-up. */
+.read-btn{font:600 .78rem system-ui,sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:99px;padding:.3rem .8rem;margin:-.1rem 0 .8rem;cursor:pointer}
+.read-btn:hover{background:var(--accent);color:#fff}
+dialog.passage{width:min(40rem,92vw);max-height:85vh;border:0;border-radius:14px;padding:0;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink)}
+dialog.passage::backdrop{background:rgba(20,15,10,.45)}
+.passage-head{position:sticky;top:0;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem .6rem;border-bottom:1px solid var(--line)}
+.passage-head h2{margin:0;font-size:1.15rem}
+.close-btn{font-size:1.6rem;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer}
+.close-btn:focus:not(:focus-visible){outline:none}
+.passage-text{padding:1rem 1.4rem .2rem}
+.passage-text sup{font:600 .62rem system-ui,sans-serif;color:var(--accent);margin-right:.15rem}
+.passage-text .ch{float:left;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);margin:.2rem .5rem 0 0}
+.passage-src{padding:0 1.4rem 1.2rem;margin:0;font:400 .75rem system-ui,sans-serif;color:var(--muted)}
+/* Opening motion: the box rises a little and grows into place while the
+   page behind it dims. Keyframes replay every time showModal() opens it,
+   because the dialog goes from display:none to shown. Short (220ms) so it
+   feels quick, not showy. */
+dialog.passage[open]{animation:passage-in .22s cubic-bezier(.2,.8,.3,1)}
+dialog.passage[open]::backdrop{animation:backdrop-in .22s ease-out}
+@keyframes passage-in{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes backdrop-in{from{opacity:0}to{opacity:1}}
+/* People who ask their system for less motion get the pop-up instantly. */
+@media(prefers-reduced-motion:reduce){dialog.passage[open],dialog.passage[open]::backdrop{animation:none}}
+
+@media print{
+  .read-btn,dialog{display:none}
+  body{background:#fff;color:#000}
+  .hero{padding:0 0 1.5rem;border-bottom:1px solid #999}
+  .meta span{border-color:#999;color:#000}main h1,.kicker{color:#000}blockquote{border-color:#000;color:#000}
+  section:first-child>p:first-of-type::first-letter{color:#000}
+  h1,h2,h3{break-after:avoid}blockquote,li{break-inside:avoid}p{orphans:3;widows:3}
+}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="kicker">Daily Readings</div>
+  <h1>Orthodox Daily Reading</h1>
+  <div class="meta"><span>Wednesday, December 16, 2026</span><span>~7 min read</span><span>Hebrews 5:11-6:8 · Mark 8:30-34</span></div>
+</header>
+<main>
+<section>
+<h1>The Readings</h1>
+<h3>Hebrews 5:11-6:8</h3>
+<button class="read-btn" type="button" data-open="passage-0">Read Hebrews 5:11-6:8 ›</button>
+<p>The author of Hebrews has just named Christ “High Priest according to the order of Melchizedek.” He stops before explaining it, because his hearers have become “dull of hearing” (νωθροί). Believers who should be teaching others by now still need milk. So he urges them on toward perfection, or maturity (τελειότης). He ends with a hard warning: people who have been enlightened and then fall away put the Son of God to open shame. He closes with an image of land. Land that drinks the rain and bears useful herbs is blessed. Land that bears thorns ends up burned.</p>
+<blockquote>
+<p>“But solid food belongs to those who are of full age, that is, those who by reason of use have their senses exercised to discern both good and evil.” (5:14)</p>
+</blockquote>
+<h3>Mark 8:30-34</h3>
+<button class="read-btn" type="button" data-open="passage-1">Read Mark 8:30-34 ›</button>
+<p>This comes right after Peter’s confession at Caesarea Philippi. Jesus tells the disciples to keep silent about Him. Then for the first time He speaks openly about His Passion and Resurrection. Peter rebukes Him for it, and Jesus rebukes Peter in turn. Then He calls the crowd and His disciples together and gives the terms of discipleship.</p>
+<blockquote>
+<p>“Then He strictly warned them that they should tell no one about Him. And He began to teach them that the Son of Man must suffer many things, and be rejected by the elders and chief priests and scribes, and be killed, and after three days rise again. He spoke this word openly. Then Peter took Him aside and began to rebuke Him. But when He had turned around and looked at His disciples, He rebuked Peter, saying, ‘Get behind Me, Satan! For you are not mindful of the things of God, but the things of men.’ When He had called the people to Himself, with His disciples also, He said to them, ‘Whoever desires to come after Me, let him deny himself, and take up his cross, and follow Me.’”</p>
+</blockquote>
+</section>
+<section>
+<h1>Unified Analysis</h1>
+<h2>The Thread</h2>
+<p>Growing up in Christ means learning to perceive the things of God, and the Cross is where that perception is trained. Peter confessed Christ rightly. Yet he could not yet stomach the “solid food” of a suffering Messiah. That is the dullness Hebrews diagnoses. The cure in both readings is the same: senses exercised by practice, and a self denied and crucified. Without that, the grace received in baptism bears thorns rather than fruit.</p>
+<h2>Deep Dive</h2>
+<h3>The Joint Argument</h3>
+<p>Hebrews holds back the “hard to explain” teaching about Christ’s Melchizedekian priesthood. The Gospel then shows the hardest teaching of all: the Son of Man <em>must</em> suffer. Peter is the case study of Hebrews’ diagnosis. He has the right confession, “the first principles,” but he is “not mindful [φρονεῖς] of the things of God, but the things of men.” His senses are not yet trained to tell divine good from human comfort. Christ’s answer is not more information. He gives a way of life: deny yourself, take up your cross, follow. These are the “exercises” by which, Hebrews says, the senses mature. Read together, the passages teach that the gift of illumination is not a possession to rest in. It is rain on a field. It produces either the fruit of a cruciform life or the thorns of a self that refuses the Cross.</p>
+<h3>How Each Reading Contributes</h3>
+<ul>
+<li><strong>Hebrews 5:11-6:8</strong> — This reading gives the framework. It names spiritual infancy and the remedy of trained senses (αἰσθητήρια). It lists the foundations of catechesis: repentance, faith, baptisms, laying on of hands, resurrection, judgment. And it warns what happens when enlightened ground stays fruitless.</li>
+<li><strong>Mark 8:30-34</strong> — This reading shows the drama. A disciple stumbles at the solid food of the Passion, and the Lord points the way to maturity. That way is self-denial (ἀπάρνησις), the Cross, and following Him.</li>
+</ul>
+<h3>Tension or Objection</h3>
+<p><em>Someone might object: “Hebrews 6:4-6 says the fallen cannot be renewed to repentance, so one serious failure ends salvation.”</em> The OSB notes say plainly that Tertullian and the Montanists read the verse this way, and the Church rejected that reading. The canons of I Nicea, St Gregory of Nyssa and Ancyra all receive back repentant apostates, even though such “second conversions” are hard and rare. Baptism cannot be repeated, but repentance (μετάνοια) can be renewed again and again. The Gospel shows this. Peter is rebuked as “Satan” today. Later he denies Christ three times. Yet he is restored. What the warning in Hebrews condemns is a settled refusal of the Cross, not stumbling on the way.</p>
+<h2>Patristic &amp; Ascetic Formation</h2>
+<h3>The Father’s Reading</h3>
+<p>St John Chrysostom (Homily 8 on Hebrews) notes that the Apostle “neither kept silence as to the doctrine altogether, nor did he utter it.” The aim was to “raise their thoughts, and persuade them to be perfect” without overwhelming their minds. This is the same pattern as Christ with His disciples: the strict silence at first, then the Passion spoken “openly,” step by step. Chrysostom also asks what produces dullness. He answers that it comes “not from sins only, but also from continual afflictions.” In other words, suffering that is not understood can numb the hearing. Christ meets exactly that danger by teaching that suffering is the road itself. In Homily 10 Chrysostom adds a pastoral detail. The Apostle “limited the dullness to the hearing,” and he frames his exhortation toward the future, “that ye may not become too slothful,” so that hearers are spurred on rather than crushed. The OSB, drawing on Chrysostom, names the primary exercise of the senses: the study and knowledge of the Scriptures. Bede, on the verses just before today’s Gospel, says Christ first asked what men thought of Him “to try the faith of the disciples, lest their confession should appear to be founded on the common opinion.” Today’s reading shows that test being deepened. Taken together, these Fathers point to a gentle but firm movement: from opinion to confession, and from confession to the Cross.</p>
+<h3>Ascetic Movement</h3>
+<p>The passion these readings expose is a slothful, comfort-seeking mind, close kin to acedia. It is “mindful of the things of men,” and it prefers milk because solid food asks something of it. The virtue they cultivate is discernment (διάκρισις). It grows through praxis: repeated exercise of the senses, watchfulness (νῆψις) over the thoughts (logismoi), and willing self-denial. This is the work of katharsis, which purifies the nous so that, in time, it can receive the “solid food” of theoria.</p>
+<h3>Orthodox Practice Connection</h3>
+<p>The Nativity Fast is under way. Let it be the “exercise” Hebrews speaks of: small, daily refusals of the self, taken up as your cross and not as a diet. Pair it with what the OSB, following Chrysostom, calls the primary exercise: read the Scriptures slowly each day, and ask of each passage, “Am I mindful of the things of God here, or of men?” When you notice yourself shrinking from what Christ asks, pray the Jesus Prayer then and there. That turns the moment of resistance into following.</p>
+<h2>Practical Application</h2>
+<p>You are being taught the “elementary principles” right now: repentance, faith, the meaning of baptism and chrismation. That is good and necessary. But do not settle into milk as a way of life. Notice where you are like Peter, confessing Christ while quietly arguing with the cross He hands you. Then let a daily, chosen self-denial train your senses to taste what is good.</p>
+<h2>Biblical Threads</h2>
+<ul>
+<li><strong>1 Corinthians 3:1-3</strong> — St Paul’s “milk, not solid food” to the Corinthians. Chrysostom compares that case directly with Hebrews: carnality caused the Corinthians’ dullness, while affliction also caused the Hebrews’.</li>
+<li><strong>Matthew 3:8-10; 7:16-20</strong> — The OSB links the fruitful and thorny land of Heb 6:7-8 to the Baptist’s and Christ’s sayings about trees and their fruit. The test of the enlightened life is fruit.</li>
+<li><strong>Genesis 3:17-18</strong> — Thorns and briers are first named in the curse on the ground. The Cross Christ takes up in Mark 8 is the remedy for that curse, and the “thorns” of Hebrews mean turning back to it.</li>
+</ul>
+</section>
+<section>
+<h1>Daily Formation Synthesis</h1>
+<blockquote>
+<p><strong>What is the Church teaching your soul today?</strong></p>
+</blockquote>
+<p>Today the Church calls you to grow up. You will not get there by learning more facts about Christ. You get there by letting Him train your senses through the Cross. Like Peter, you may already say the right words about Jesus and still shrink from the road He walks. The Lord does not cast Peter off. He turns, looks at His disciples, and calls everyone, crowd and apostles alike, to follow Him. The rain of grace keeps falling on you through the Scriptures, the services, and soon the Mysteries themselves. Let it fall on ground willing to be ploughed. Each small self-denial is exercise, each act of obedience is solid food, and each step behind Christ teaches your heart to tell the things of God from the things of men. Do not be dull of hearing. He is speaking openly.</p>
+<p><strong>Ascetic posture for today:</strong> When you feel yourself resisting something hard today, stop, say “Lord Jesus Christ, Son of God, have mercy on me,” and choose the hard thing as your cross.</p>
+<h2>Sources</h2>
+<ul>
+<li>Orthodox Study Bible (OSB), fetched from local Theoria DB</li>
+<li>St John Chrysostom, <em>Homilies on Hebrews</em>, Homilies 7, 8 and 10</li>
+<li>Catena Aurea on Mark 8:27-33 (Bede, Theophylact, Pseudo-Chrysostom)</li>
+<li>Tertullian, <em>On Monogamy</em>. Tertullian is not counted among the Fathers. His rigorist reading of Hebrews 6 was rejected by the Church, as the OSB notes say.</li>
+</ul>
+</section>
+
+</main>
+<footer>Shared from Theoria &middot; Scripture from the Orthodox Study Bible</footer>
+<dialog id="passage-0" class="passage">
+<div class="passage-head"><h2>Hebrews 5:11-6:8</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">5</span><sup>11</sup>of whom we have much to say, and hard to explain, since you have become dull of hearing. <sup>12</sup>For though by this time you ought to be teachers, you need someone to teach you again the first principles of the oracles of God; and you have come to need milk and not solid food. <sup>13</sup>For everyone who partakes only of milk is unskilled in the word of righteousness, for he is a babe. <sup>14</sup>But solid food belongs to those who are of full age, that is, those who by reason of use have their senses exercised to discern both good and evil. </p>
+<p><span class="ch">6</span><sup>1</sup>Therefore, leaving the discussion of the elementary principles of Christ, let us go on to perfection, not laying again the foundation of repentance from dead works and of faith toward God, <sup>2</sup>of the doctrine of baptisms, of laying on of hands, of resurrection of the dead, and of eternal judgment. <sup>3</sup>And this we will do if God permits. <sup>4</sup>For it is impossible for those who were once enlightened, and have tasted the heavenly gift, and have become partakers of the Holy Spirit, <sup>5</sup>and have tasted the good word of God and the powers of the age to come, <sup>6</sup>if they fall away, to renew them again to repentance, since they crucify again for themselves the Son of God, and put Him to an open shame. <sup>7</sup>For the earth which drinks in the rain that often comes upon it, and bears herbs useful for those by whom it is cultivated, receives blessing from God; <sup>8</sup>but if it bears thorns and briers, it is rejected and near to being cursed, whose end is to be burned. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<dialog id="passage-1" class="passage">
+<div class="passage-head"><h2>Mark 8:30-34</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">8</span><sup>30</sup>Then He strictly warned them that they should tell no one about Him. <sup>31</sup>And He began to teach them that the Son of Man must suffer many things, and be rejected by the elders and chief priests and scribes, and be killed, and after three days rise again. <sup>32</sup>He spoke this word openly. Then Peter took Him aside and began to rebuke Him. <sup>33</sup>But when He had turned around and looked at His disciples, He rebuked Peter, saying, “Get behind Me, Satan! For you are not mindful of the things of God, but the things of men.” <sup>34</sup>When He had called the people to Himself, with His disciples also, He said to them, “Whoever desires to come after Me, let him deny himself, and take up his cross, and follow Me. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<script>
+document.querySelectorAll('[data-open]').forEach(function (b) {
+  b.addEventListener('click', function () { document.getElementById(b.dataset.open).showModal(); });
+});
+document.querySelectorAll('dialog.passage').forEach(function (d) {
+  d.querySelector('.close-btn').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+});
+</script>
+
+</body>
+</html>
