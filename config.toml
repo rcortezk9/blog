@@ -4,8 +4,7 @@ title = "The Catechumen's Journal"
 theme = "orthodox"
 
 [taxonomies]
-  tag    = "tags"
-  series = "series"
+  tag = "tags"
 
 [params]
   tagline = "Notes from the journey into Orthodoxy"

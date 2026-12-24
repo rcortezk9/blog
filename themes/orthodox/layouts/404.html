@@ -1,0 +1,10 @@
+{{ define "main" }}
+<script>
+  // Sections retired in December 2026: send their old links to the home page.
+  if (/^\/(books|series|wiki|prayer-book)(\/|$)/.test(location.pathname)) location.replace('/');
+</script>
+<div class="list-page">
+  <h1 class="list-title">Page not found</h1>
+  <p>That page isn&rsquo;t here. Try the <a href="{{ "/" | relURL }}">home page</a>, the <a href="{{ "posts/" | relURL }}">posts</a>, or the <a href="{{ "daily-reading/" | relURL }}">daily reading</a>.</p>
+</div>
+{{ end }}

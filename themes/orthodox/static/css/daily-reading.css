@@ -237,3 +237,7 @@ html[data-theme="dark"] {
 @media (prefers-reduced-motion: reduce) {
   .reading-page .verse, .reading-page w { transition: none; }
 }
+
+/* The reading generator carries its own copy of the menu. Hide links to
+   retired sections until it is updated; then this rule can go. */
+.nav-links a:is([href="/books/"], [href="/series/"], [href="/wiki/"], [href="/prayer-book/"]) { display: none; }

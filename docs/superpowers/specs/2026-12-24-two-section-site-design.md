@@ -10,8 +10,8 @@ Pare the site down to the blog and the daily Bible reading.
 ## Design
 
 - Menu: Posts, Daily Reading, theme toggle. Nothing else.
-- Home page: intro, then a card for the newest reading (date, passage, link),
-  then posts. No book notes.
+- Home page: a card for the newest reading (date, passage, link) at the top,
+  then the intro, then posts. No book notes.
 - Removed: Books, Series, Wiki, Prayer Book, and the book-chapter audio.
   The Israel series stays as ordinary posts with its previous/next links.
 - Old URLs under the removed sections go to the home page. GitHub Pages has no
