@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orthodox Daily Reading — 2026-12-28</title>
+<script>
+try { var t = localStorage.getItem('theoria-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<style>
+
+/* Colors: deep red accent on white. */
+:root{--ink:#1d1b1a;--muted:#6b6560;--accent:#9b2335;--line:#ebe6e0;--bg:#fff;--surface:#fff;--quote:#3a3532;--on-accent:#fff;color-scheme:light}
+/* Dark mode: warm near-black with a lighter red so it stays readable.
+   Used when the system asks for dark (and the reader hasn't picked light),
+   or when the reader picked dark with the toggle. Screen only, so printing
+   always uses the light colors above. The two blocks hold the same colors. */
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+@media screen{:root[data-theme=dark]{--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;line-height:1.7}
+.hero{padding:4rem 1.5rem 2rem;max-width:44rem;margin:0 auto;position:relative}
+/* Light/dark toggle: a small round button in the header's top corner.
+   It shows a moon in light mode and a sun in dark mode. */
+.theme-btn{position:absolute;top:1.4rem;right:1.5rem;width:2.1rem;height:2.1rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--muted);font-size:1rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme-btn:hover{color:var(--accent);border-color:var(--accent)}
+.theme-btn .to-light{display:none}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme-btn .to-light{display:inline}:root:not([data-theme=light]) .theme-btn .to-dark{display:none}}
+:root[data-theme=dark] .theme-btn .to-light{display:inline}:root[data-theme=dark] .theme-btn .to-dark{display:none}
+.kicker{font:600 .72rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font:700 2.6rem/1.1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.02em;margin:.7rem 0 .8rem}
+.meta{font:400 .85rem system-ui,sans-serif;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.meta span{border:1px solid var(--accent);border-radius:99px;padding:.25rem .7rem;color:var(--accent)}
+main{max-width:44rem;margin:0 auto;padding:0 1.5rem 4rem}
+section{padding-top:1rem}main{padding-top:1rem}
+main h1{font:700 .75rem system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:3rem 0 1.2rem;display:flex;align-items:center;gap:1rem}
+main h1::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font:650 1.35rem/1.3 system-ui,sans-serif;letter-spacing:-.01em;margin:2.2rem 0 .7rem}
+h3{font:600 1.05rem system-ui,sans-serif;margin:1.8rem 0 .4rem}
+blockquote{margin:1.5rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--accent);font-size:1.12rem;font-style:italic;color:var(--quote)}
+section:first-child>p:first-of-type::first-letter{float:left;font-size:3.4rem;line-height:.9;padding:.3rem .5rem 0 0;color:var(--accent);font-weight:700}
+ul{padding-left:1.2rem}li{margin:.4rem 0}li::marker{color:var(--accent)}
+footer{max-width:44rem;margin:0 auto;padding:2rem 1.5rem 4rem;border-top:1px solid var(--line);font:400 .8rem system-ui,sans-serif;color:var(--muted)}
+@media(max-width:32rem){.hero h1{font-size:2rem}}
+
+/* Paper: plain black on white, tidy page breaks. */
+@page{margin:1.8cm}
+/* "Read the passage" button and its pop-up. */
+.read-btn{font:600 .78rem system-ui,sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:99px;padding:.3rem .8rem;margin:-.1rem 0 .8rem;cursor:pointer}
+.read-btn:hover{background:var(--accent);color:var(--on-accent)}
+dialog.passage{width:min(40rem,92vw);max-height:85vh;border:0;border-radius:14px;padding:0;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink);background:var(--surface)}
+dialog.passage::backdrop{background:rgba(20,15,10,.45)}
+.passage-head{position:sticky;top:0;background:var(--surface);display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem .6rem;border-bottom:1px solid var(--line)}
+.passage-head h2{margin:0;font-size:1.15rem}
+.close-btn{font-size:1.6rem;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer}
+.close-btn:focus:not(:focus-visible){outline:none}
+.passage-text{padding:1rem 1.4rem .2rem}
+.passage-text sup{font:600 .62rem system-ui,sans-serif;color:var(--accent);margin-right:.15rem}
+.passage-text .ch{float:left;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);margin:.2rem .5rem 0 0}
+.passage-src{padding:0 1.4rem 1.2rem;margin:0;font:400 .75rem system-ui,sans-serif;color:var(--muted)}
+/* Opening motion: the box rises a little and grows into place while the
+   page behind it dims. Keyframes replay every time showModal() opens it,
+   because the dialog goes from display:none to shown. Short (220ms) so it
+   feels quick, not showy. */
+dialog.passage[open]{animation:passage-in .22s cubic-bezier(.2,.8,.3,1)}
+dialog.passage[open]::backdrop{animation:backdrop-in .22s ease-out}
+@keyframes passage-in{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes backdrop-in{from{opacity:0}to{opacity:1}}
+/* People who ask their system for less motion get the pop-up instantly. */
+@media(prefers-reduced-motion:reduce){dialog.passage[open],dialog.passage[open]::backdrop{animation:none}}
+
+@media print{
+  .read-btn,dialog,.theme-btn{display:none}
+  body{background:#fff;color:#000}
+  .hero{padding:0 0 1.5rem;border-bottom:1px solid #999}
+  .meta span{border-color:#999;color:#000}main h1,.kicker{color:#000}blockquote{border-color:#000;color:#000}
+  section:first-child>p:first-of-type::first-letter{color:#000}
+  h1,h2,h3{break-after:avoid}blockquote,li{break-inside:avoid}p{orphans:3;widows:3}
+}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <button class="theme-btn" type="button" aria-label="Switch between light and dark mode" title="Light / dark"><span class="to-dark">&#9790;</span><span class="to-light">&#9728;</span></button>
+  <div class="kicker">Daily Readings</div>
+  <h1>Orthodox Daily Reading</h1>
+  <div class="meta"><span>Monday, December 28, 2026</span><span>~8 min read</span><span>Hebrews 11:17-31 · Luke 14:25-35</span></div>
+</header>
+<main>
+<section>
+<h1>The Readings</h1>
+<h3>Hebrews 11:17-31</h3>
+<button class="read-btn" type="button" data-open="passage-0">Read Hebrews 11:17-31 ›</button>
+<p>The author of Hebrews continues his list of the faithful of the Old Covenant. He moves from Abraham offering Isaac, through the deathbed blessings of Isaac, Jacob and Joseph, to Moses leaving Pharaoh’s court, the Passover, the crossing of the Red Sea, the fall of Jericho and the harlot Rahab. Every example opens with the same words, “By faith.” Each shows someone who gave up what they could see and hold for the sake of a promise they could not yet see.</p>
+<blockquote>
+<p>“…esteeming the reproach of Christ greater riches than the treasures in Egypt; for he looked to the reward. By faith he forsook Egypt, not fearing the wrath of the king; for he endured as seeing Him who is invisible.” (Heb 11:26-27)</p>
+</blockquote>
+<h3>Luke 14:25-35</h3>
+<button class="read-btn" type="button" data-open="passage-1">Read Luke 14:25-35 ›</button>
+<p>Christ is on the road to Jerusalem, and “great multitudes” are following Him. He turns and speaks to the crowd itself. He says that no one can be His disciple who does not “hate” family and even his own life, carry his cross, and forsake all that he has. He adds two short parables about counting the cost: a man building a tower and a king going out to war. He ends with a warning about salt that has lost its flavor.</p>
+<blockquote>
+<p>“So likewise, whoever of you does not forsake all that he has cannot be My disciple.” (Lk 14:33)</p>
+</blockquote>
+</section>
+<section>
+<h1>Unified Analysis</h1>
+<h2>The Thread</h2>
+<p>Discipleship means giving up everything visible for the Invisible One, and only faith that has counted the cost can finish what it starts. Hebrews shows the Old Testament saints who already did this. Abraham gave up his son, Moses gave up Egypt, and Rahab gave up her city, because each of them “saw Him who is invisible.” In Luke, Christ makes the same surrender the condition for every disciple. The Church puts the two side by side so you can see that the Gospel’s hard demand is not new. It is the old road of faith, and Christ Himself now walks it ahead of you, carrying the Cross.</p>
+<h2>Deep Dive</h2>
+<h3>The Joint Argument</h3>
+<p>In Luke, Christ asks for three things: put Him above every natural bond, carry your cross, and forsake all your possessions. Hebrews gives a living example of each:</p>
+<ul>
+<li><strong>Natural bonds:</strong> Abraham offers his “only begotten son,” the very child the promise depended on.</li>
+<li><strong>The cross:</strong> Moses chooses “to suffer affliction with the people of God” and accepts “the reproach of Christ.”</li>
+<li><strong>Possessions:</strong> Moses turns down the treasures of Egypt.</li>
+</ul>
+<p>Hebrews also explains the inner logic that Luke leaves unstated. These people could let go because they “looked to the reward” and were “concluding that God was able to raise him up, even from the dead.” Renouncing things is not hatred of what God made. It is trust that God gives things back, and gives them back raised. In the other direction, Luke shows what faith costs and what happens when it fails. The tower left half-built and the salt that has gone flat are the opposite of Jacob, who blessed his grandsons “when he was dying,” and Joseph, who gave instructions about his bones. Their faith lasted to the end.</p>
+<h3>How Each Reading Contributes</h3>
+<ul>
+<li><strong>Hebrews 11:17-31</strong>: Supplies the examples and the reason behind them. Real faith gives up what is precious because it trusts in the resurrection and in the reward still to come. It also shows faith lasting to the end of life.</li>
+<li><strong>Luke 14:25-35</strong>: Turns those examples into conditions binding on every disciple: “cannot be My disciple,” three times. It also says that this faith must be thought through soberly, so that it endures to the finish and does not lose its savor.</li>
+</ul>
+<h3>Tension or Objection</h3>
+<p>A common objection is that Christ’s call to “hate” father and mother, together with Abraham raising the knife over Isaac, shows a God who is against human love. The OSB note answers this: the command “is not to be taken literally.” What we are to hate is “the way our relationships with others can hinder our total dedication to the Kingdom of God.” Clement of Alexandria makes the same point. The same Lord commanded “Honour thy father and thy mother,” so the word must mean refusing to be “led astray by irrational impulses.”</p>
+<p>Hebrews finishes the answer. Abraham did not lose Isaac. He “received him [back] in a figurative sense,” as if from the dead. Whatever you give to God He returns to you, purified. Love is not destroyed by this ordering of loves. It is healed by it.</p>
+<h2>Patristic &amp; Ascetic Formation</h2>
+<h3>The Father’s Reading</h3>
+<p>Several Fathers read the two passages as one movement of the soul, from first enthusiasm to a faith that has been tested.</p>
+<ul>
+<li><strong>Theophylact</strong> (cited in the Catena Aurea) says Christ turns to the crowds because many “followed not with their whole heart, but lukewarmly.” The large crowd is not yet a gathering of disciples.</li>
+<li><strong>St Gregory the Dialogist</strong> describes the first stirring well. “The mind is kindled, when it hears of heavenly rewards,” but “great rewards cannot be reached except by great labours.”</li>
+<li><strong>Origen</strong>, on Abraham’s trial, tells those “who believe yourselves to be faithful” to see how “the faith of the faithful is proved.” In his reading, testing is the way God shows faith to be real.</li>
+<li><strong>St Ephrem</strong> says Abraham “never doubted,” even with the knife raised. In Isaac he came “to know the resurrection of the dead.”</li>
+<li><strong>Clement of Alexandria</strong> sees Isaac carrying the wood as a figure of Christ carrying His Cross. Isaac’s escape from death points to Christ leaving suffering behind in the Resurrection.</li>
+</ul>
+<p>Put together, these readings say the cross Christ asks you to carry in Luke is the same wood Isaac carried up the mountain. It ends at the Resurrection, not in loss.</p>
+<h3>Ascetic Movement</h3>
+<p>Together the readings expose a particular passion: lukewarm enthusiasm. This is excitement that “began to build and was not able to finish,” the salt that has lost its savor. The virtue that answers it is sober, enduring faith, built from discernment (<em>diakrisis</em>), which counts the cost before starting, and patient endurance (<em>hypomonē</em>), which lasts to the deathbed like Jacob and Joseph.</p>
+<p>This belongs to <em>praxis</em>, the stage of active purification (<em>katharsis</em>). Here you learn to detach from possessions and from the self-love (<em>philautia</em>) hidden inside even good loves. You also learn to bear the reproach (<em>oneidismos</em>) of Christ. Moses’s “seeing Him who is invisible” points beyond this stage, to the illumination (<em>photismos</em>) that comes to those who have let go of Egypt.</p>
+<h3>Orthodox Practice Connection</h3>
+<p>In the Divine Liturgy, during the Cherubic Hymn, the Church sings: “Let us now lay aside all earthly cares, that we may receive the King of all.” This is today’s teaching in miniature: forsake all that you have so that you may receive Him. You can practise it concretely. Before the Liturgy, or before your evening prayers, name one particular attachment (a worry, a relationship you have made into an idol, a possession) and consciously “lay it aside” as the hymn is sung. In your prayer, offer it to God the way Abraham offered Isaac, trusting that God is able to give it back raised.</p>
+<h2>Practical Application</h2>
+<p>As a catechumen, you are standing exactly where Christ asks you to “sit down first and count the cost.” Do not hurry past this stage, and do not be afraid of it. The Church has a catechumenate so that your tower is finished and not abandoned. Ask honestly what in your life is your “Egypt.” That is, what treasure, approval or comfort would you find hardest to give up for “the reproach of Christ”? Then bring that answer to your priest or sponsor.</p>
+<h2>Biblical Threads</h2>
+<ul>
+<li><strong>Genesis 22:1-14:</strong> The binding of Isaac (the <em>Akedah</em>). The son carries the wood up the mountain, and God provides the lamb. It is the root of Hebrews 11:17-19 and of Christ’s “bear his cross” in Luke 14:27.</li>
+<li><strong>Genesis 48:14 and 47:31:</strong> Jacob blesses with crossed hands and worships leaning on the top of his staff. The OSB note reads both as figures of the Cross, which ties the patriarchs directly to the cross Christ commands in Luke.</li>
+<li><strong>Both readings speak of building and of what lasts.</strong> Hebrews 11 praises those who looked for a lasting reward. Luke 14:28 uses the image of the tower, and the OSB points to 1 Corinthians 3:10-15, where each person’s work is tested by fire. Faith is a building that must survive testing.</li>
+</ul>
+</section>
+<section>
+<h1>Daily Formation Synthesis</h1>
+<blockquote>
+<p><strong>What is the Church teaching your soul today?</strong></p>
+</blockquote>
+<p>Today the Church calls you to stop following Christ simply as one of the crowd, and to walk behind Him as a disciple who has counted the cost and chosen Him anyway. You are still in the days after Christmas, kneeling at the manger, and the Church already shows you the wood that Isaac carried and the Cross the Child will carry. The One born in poverty asks you to leave your own Egypt. He does not do this because Egypt’s treasures are nothing. He does it because “the reproach of Christ” is greater riches. Abraham believed that God raises the dead, Moses saw the Invisible One, and Rahab chose the God of the strangers over her own city’s walls. None of them lost what they gave. Give Him what you are holding back. What you give He will return to you raised from the dead, and you will be salt that keeps its savor to the end.</p>
+<p><strong>Ascetic posture for today:</strong> When you notice yourself clinging to something today, quietly say, “I lay this aside, that I may receive the King of all,” and then let it go.</p>
+<h2>Sources</h2>
+<ul>
+<li>Orthodox Study Bible (OSB) — fetched from local Theoria DB</li>
+<li>Clement of Rome, <em>Letter to the Corinthians</em></li>
+<li>Clement of Alexandria, <em>The Instructor</em> Book 1; <em>The Stromata</em> Book 3</li>
+<li>Origen of Alexandria, <em>Homilies on Genesis</em> 8.1</li>
+<li>Ephrem the Syrian, <em>Commentary on the Epistle to the Hebrews</em></li>
+<li>Gregory the Dialogist and Theophylact of Ohrid, as quoted in the <em>Catena Aurea</em> of Thomas Aquinas</li>
+</ul>
+</section>
+
+</main>
+<footer>Shared from Theoria &middot; Scripture from the Orthodox Study Bible</footer>
+<script>
+document.querySelector('.theme-btn').addEventListener('click', function () {
+  var root = document.documentElement;
+  var now = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var next = now === 'dark' ? 'light' : 'dark';
+  root.dataset.theme = next;
+  try { localStorage.setItem('theoria-theme', next); } catch (e) {}
+});
+</script>
+<dialog id="passage-0" class="passage">
+<div class="passage-head"><h2>Hebrews 11:17-31</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">11</span><sup>17</sup>By faith Abraham, when he was tested, offered up Isaac, and he who had received the promises offered up his only begotten son, <sup>18</sup>of whom it was said, “In Isaac your seed shall be called,” <sup>19</sup>concluding that God was able to raise him up, even from the dead, from which he also received him in a figurative sense. <sup>20</sup>By faith Isaac blessed Jacob and Esau concerning things to come. <sup>21</sup>By faith Jacob, when he was dying, blessed each of the sons of Joseph, and worshiped, leaning on the top of his staff. <sup>22</sup>By faith Joseph, when he was dying, made mention of the departure of the children of Israel, and gave instructions concerning his bones. <sup>23</sup>By faith Moses, when he was born, was hidden three months by his parents, because they saw he was a beautiful child; and they were not afraid of the king’s command. <sup>24</sup>By faith Moses, when he became of age, refused to be called the son of Pharaoh’s daughter, <sup>25</sup>choosing rather to suffer affliction with the people of God than to enjoy the passing pleasures of sin, <sup>26</sup>esteeming the reproach of Christ greater riches than the treasures in Egypt; for he looked to the reward. <sup>27</sup>By faith he forsook Egypt, not fearing the wrath of the king; for he endured as seeing Him who is invisible. <sup>28</sup>By faith he kept the Passover and the sprinkling of blood, lest he who destroyed the firstborn should touch them. <sup>29</sup>By faith they passed through the Red Sea as by dry land, whereas the Egyptians, attempting to do so, were drowned. <sup>30</sup>By faith the walls of Jericho fell down after they were encircled for seven days. <sup>31</sup>By faith the harlot Rahab did not perish with those who did not believe, when she had received the spies with peace. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<dialog id="passage-1" class="passage">
+<div class="passage-head"><h2>Luke 14:25-35</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">14</span><sup>25</sup>Now great multitudes went with Him. And He turned and said to them, <sup>26</sup>“If anyone comes to Me and does not hate his father and mother, wife and children, brothers and sisters, yes, and his own life also, he cannot be My disciple. <sup>27</sup>“And whoever does not bear his cross and come after Me cannot be My disciple. <sup>28</sup>“For which of you, intending to build a tower, does not sit down first and count the cost, whether he has enough to finish it — <sup>29</sup>“lest, after he has laid the foundation, and is not able to finish, all who see it begin to mock him, <sup>30</sup>“saying, ‘This man began to build and was not able to finish.’ <sup>31</sup>“Or what king, going to make war against another king, does not sit down first and consider whether he is able with ten thousand to meet him who comes against him with twenty thousand? <sup>32</sup>“Or else, while the other is still a great way off, he sends a delegation and asks conditions of peace. <sup>33</sup>“So likewise, whoever of you does not forsake all that he has cannot be My disciple. <sup>34</sup>“Salt is good; but if the salt has lost its flavor, how shall it be seasoned? <sup>35</sup>“It is neither fit for the land nor for the dunghill, but men throw it out. He who has ears to hear, let him hear!” </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<script>
+document.querySelectorAll('[data-open]').forEach(function (b) {
+  b.addEventListener('click', function () { document.getElementById(b.dataset.open).showModal(); });
+});
+document.querySelectorAll('dialog.passage').forEach(function (d) {
+  d.querySelector('.close-btn').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+});
+</script>
+
+</body>
+</html>
