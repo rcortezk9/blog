@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Know the Faith: eleven lamps | The Catechumen's Journal</title>
+<meta property="og:title" content="Know the Faith: eleven lamps"><meta property="og:type" content="website"><meta property="og:url" content="https://thecatechumensjournal.com/know-the-faith/"><meta property="og:description" content="Eleven hands-on lessons on what Orthodox Christians believe, and why.">
+<meta name="description" content="An interactive introduction to the Orthodox Christian faith: eleven hands-on lessons on the Church, grace, salvation, Tradition, the Eucharist, confession, icons, the saints and the Virgin Mary.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* ---- Shared tokens: parchment page, crimson fields, gold light ---- */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3e7cb,#1c0d0e);--card:light-dark(#fbf3df,#2a1516);--ink:light-dark(#2b1512,#f4e6c8);
+--soft:light-dark(#6a4a3c,#cdb491);--line:light-dark(#cdb27c,#5d3a2c);--red:light-dark(#8c1426,#f0a08c);
+--wine:#5c0f1e;--deep:#3a0913;--gold:#e2b04a;--pale:#ffe9b0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 'EB Garamond',Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px);font-weight:700}h2{font-size:clamp(24px,3.2vw,34px)}h3{font-size:19px}
+p{margin:0 0 .7em;max-width:66ch}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border:0;background:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:44px;background:#8c1426;color:#fff3d6;padding:8px 22px;border-radius:4px;font-weight:600}.btn:hover{background:#a51b30}
+.ghost{border:1.5px solid currentColor;padding:8px 18px;border-radius:4px}
+.fz{display:block;width:100%;height:30px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!-- Shared textures and gradients, used by every picture -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".9"/><stop offset=".45" stop-color="#ffc557" stop-opacity=".35"/><stop offset="1" stop-color="#ffb63d" stop-opacity="0"/></radialGradient>
+<linearGradient id="tx-ruby" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a0f20"/><stop offset=".3" stop-color="#d2354a"/><stop offset=".62" stop-color="#a3172c"/><stop offset="1" stop-color="#4f0713"/></linearGradient>
+<linearGradient id="tx-brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f6420"/><stop offset=".3" stop-color="#ffe7a0"/><stop offset=".6" stop-color="#d9a441"/><stop offset="1" stop-color="#7d5418"/></linearGradient>
+<radialGradient id="tx-halo"><stop offset="0" stop-color="#fff0ae"/><stop offset=".7" stop-color="#fbd872"/><stop offset="1" stop-color="#e0a83c"/></radialGradient>
+<!-- gold mosaic: small tiles laid in scales -->
+<pattern id="tx-tess" width="28" height="24" patternUnits="userSpaceOnUse"><g fill="none" stroke="#8a5a12" stroke-width=".7" opacity=".34"><path d="M0 12a14 12 0 0 1 28 0M-14 24a14 12 0 0 1 28 0M14 24a14 12 0 0 1 28 0M-14 0a14 12 0 0 0 0 0M4.500 12a9.500 8 0 0 1 19 0M9 12a5 4 0 0 1 10 0M-9.500 24a9.500 8 0 0 1 19 0M18.500 24a9.500 8 0 0 1 19 0M-5 24a5 4 0 0 1 10 0M23 24a5 4 0 0 1 10 0M14 0v8M5 3.500l3 4M23 3.500l-3 4M0 12v8M28 12v8M9 15.500l-3 4M19 15.500l3 4"/></g><path d="M10 1.500l3-.8v3.500l-2 .6ZM24 6l3 3-2 1.500-2.600-2.500ZM2 13.500h3.500l-1 3.500H2ZM20 17l3 2-2 2Z" fill="#fff6cf" opacity=".5"/><path d="M16 1l3 .8-.8 3.500-2.200-.5ZM8 20l2.500-3 2 2-2 3ZM1 8l2-3 2 2-1.500 3Z" fill="#a86f16" opacity=".22"/></pattern>
+<pattern id="tx-grass" width="26" height="16" patternUnits="userSpaceOnUse"><path d="M3 15q0-7-2-10M4 15q1-7 4-9M16 9q0-5-2-7M17 9q1-5 4-6" stroke="#a9b45e" stroke-width="1.100" fill="none" opacity=".75"/><path d="M5 15q-1-5 0-9M18 9q-1-4 0-7M10 15q1-3 3-4" stroke="#35431a" stroke-width="1.100" fill="none" opacity=".7"/><circle cx="11" cy="5" r="1.300" fill="#f1d98a"/><circle cx="24" cy="13" r="1.300" fill="#d77a6c"/></pattern>
+<pattern id="tx-floor" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 24 0 48 12 24 24Z" fill="#fff" opacity=".07"/><path d="M0 12 24 0 48 12 24 24ZM0 12 24 24M48 12 24 0" fill="none" stroke="#2c1408" stroke-width="1" opacity=".5"/><path d="M14 12 24 7 34 12 24 17Z" fill="#e2b04a" opacity=".28"/><path d="M20 12 24 10 28 12 24 14Z" fill="#7a1230" opacity=".5"/></pattern>
+<pattern id="tx-soil" width="40" height="28" patternUnits="userSpaceOnUse"><path d="M4 6l3-2 2 3-3 2ZM22 17l4-1 1 3-4 1ZM33 5l2 2-2 2-2-2ZM12 21l3 1-1 3-3-1Z" fill="#d1a673" opacity=".45"/><path d="M14 8q5-2 9 0M28 23q5-2 9 0M1 16q4 2 8 0" stroke="#241206" stroke-width="1.100" fill="none" opacity=".45"/><circle cx="18" cy="3" r="1" fill="#241206" opacity=".5"/><circle cx="36" cy="14" r="1.200" fill="#241206" opacity=".5"/><circle cx="7" cy="24" r="1" fill="#241206" opacity=".5"/></pattern>
+<pattern id="tx-stone" width="44" height="36" patternUnits="userSpaceOnUse"><path d="M5 9l7-3M26 6l5 4 4-1M10 25l5 3M30 27l8-3M20 17l3 3" stroke="#4d5050" stroke-width=".9" fill="none" opacity=".6"/><path d="M6 10l7-3M31 28l8-3" stroke="#d6d8d6" stroke-width=".8" opacity=".6"/><circle cx="19" cy="9" r="1" fill="#4d5050" opacity=".5"/><circle cx="8" cy="31" r="1.100" fill="#4d5050" opacity=".5"/><circle cx="37" cy="16" r=".9" fill="#d6d8d6" opacity=".6"/></pattern>
+<pattern id="tx-wood" width="60" height="12" patternUnits="userSpaceOnUse"><path d="M0 3q15-3 30 0t30 0M0 8q12 3 26 0t34 0" stroke="#24100a" stroke-width=".9" fill="none" opacity=".5"/><path d="M4 5.500h16M34 10.500h18" stroke="#e0a868" stroke-width=".7" opacity=".4"/></pattern>
+<pattern id="tx-brocade" width="30" height="30" patternUnits="userSpaceOnUse"><g fill="none" stroke="#f1cf7c" stroke-width="1" opacity=".8"><circle cx="15" cy="15" r="9.500"/><path d="M15 8v14M8 15h14M11 11l8 8M19 11l-8 8"/><path d="M0 0l4 4M30 0l-4 4M0 30l4-4M30 30l-4-4"/></g></pattern>
+<pattern id="tx-leaves" width="30" height="26" patternUnits="userSpaceOnUse"><path d="M3 12q6-9 13-7-2 8-13 7ZM17 23q3-10 11-10 1 8-11 10Z" fill="#7da24a" opacity=".85"/><path d="M4 11.500 14 6M18 22l8-8" stroke="#24421a" stroke-width=".9"/><path d="M17 3q6-2 10 3-5 4-10-3ZM2 20q5-4 10 0-4 5-10 0Z" fill="#24421a" opacity=".6"/></pattern>
+<pattern id="tx-damask" width="44" height="52" patternUnits="userSpaceOnUse"><g fill="none" stroke="#ffd98a" stroke-width="1.200" opacity=".28"><path d="M22 3c9 10 13 16 13 23s-4 13-13 23C13 39 9 33 9 26S13 13 22 3Z"/><path d="M22 14v24M15 26h14M22 19c-4 0-5 3-4 5M22 19c4 0 5 3 4 5M22 33c-4 0-5-3-4-5M22 33c4 0 5-3 4-5M0 20c4 2 6 4 6 6s-2 4-6 6M44 20c-4 2-6 4-6 6s2 4 6 6"/><circle cx="22" cy="26" r="2"/></g></pattern>
+<!-- borders -->
+<pattern id="tx-orn" width="24" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h24v12H0Z" fill="#6d1021"/><path d="M12 1.500 18 6 12 10.500 6 6Z" fill="#e2b04a"/><path d="M12 3.800 15 6 12 8.200 9 6Z" fill="#1f3f66"/><circle cx="12" cy="6" r="1" fill="#fff3c4"/><path d="M0 2.500 3.500 6 0 9.500M24 2.500 20.500 6 24 9.500" fill="#4f7a5b" stroke="#f1cf7c" stroke-width=".8"/><path d="M0 .5h24M0 11.500h24" stroke="#f1cf7c" stroke-width="1"/></pattern>
+<pattern id="tx-ornv" width="12" height="24" patternUnits="userSpaceOnUse"><path d="M0 0h12v24H0Z" fill="#6d1021"/><path d="M6 6 10.500 12 6 18 1.500 12Z" fill="#e2b04a"/><path d="M6 9 8.200 12 6 15 3.800 12Z" fill="#1f3f66"/><circle cx="6" cy="12" r="1" fill="#fff3c4"/><path d="M2.500 0 6 3.500 9.500 0M2.500 24 6 20.500 9.500 24" fill="#4f7a5b" stroke="#f1cf7c" stroke-width=".8"/><path d="M.5 0v24M11.500 0v24" stroke="#f1cf7c" stroke-width="1"/></pattern>
+<!-- running vine frieze for the page itself -->
+<pattern id="tx-fz" width="72" height="30" patternUnits="userSpaceOnUse"><path d="M0 0h72v30H0Z" fill="#3a0913"/><path d="M0 1.500h72M0 28.500h72" stroke="#e2b04a" stroke-width="1.500"/><path d="M0 4.500h72M0 25.500h72" stroke="#e2b04a" stroke-width=".7" stroke-dasharray="2 2"/><path d="M0 15C9 5 27 5 36 15S63 25 72 15" stroke="#e2b04a" stroke-width="1.700" fill="none"/><path d="M18 8c-1 6 4 11 9 9s3-8-1-7M54 22c1-6-4-11-9-9s-3 8 1 7" stroke="#e2b04a" stroke-width="1.300" fill="none"/><path d="M9 11q-5 3-5 9 6-1 7-7ZM63 19q5-3 5-9-6 1-7 7ZM36 15q-5-2-6-7 6 0 8 5ZM36 15q5 2 6 7-6 0-8-5Z" fill="#4f7a5b" stroke="#f1cf7c" stroke-width=".6"/><circle cx="21" cy="14" r="2.200" fill="#c4304a"/><circle cx="51" cy="16" r="2.200" fill="#c4304a"/></pattern>
+</defs></svg>
+
+
+<!-- ================= HOME: the eleven lamps ================= -->
+<main id="home">
+<style>
+#nave{background:radial-gradient(ellipse at 50% 0,#8a1b2f 0,var(--wine) 45%,var(--deep) 100%);color:var(--pale);text-align:center;padding-bottom:28px}
+#nave p{margin:.5em auto 0;color:#f3d9b0}
+#lamps{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));margin:26px auto 8px;max-width:1040px}
+#lamps>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.lamp{color:inherit;text-decoration:none;grid-column:span 2;display:flex;flex-direction:column;align-items:center;padding:0 2px 14px;position:relative;font-size:17px;line-height:1.15}
+.lamp:nth-of-type(7){grid-column:2/span 2}
+.lamp:nth-of-type(even){padding-top:26px}
+.lamp svg{width:74px;height:112px;overflow:visible}
+.lamp .fl,.lamp .gl{opacity:0;transition:opacity .5s}.lamp.on .fl,.lamp.on .gl{opacity:1}
+.lamp b{font-weight:600;color:#dcb98d;transition:color .5s}.lamp.on b{color:#fff}.lamp:hover b{color:#fff;text-decoration:underline}
+.lamp small{font-size:14px;color:var(--gold);margin-top:3px}
+#chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+#chips button{border:1px solid #b98a45;border-radius:99px;padding:6px 16px;font-size:17px;color:var(--pale)}
+#chips [aria-pressed=true]{background:var(--gold);color:#32080f;font-weight:600}
+@media(max-width:640px){#lamps{grid-template-columns:repeat(4,minmax(0,1fr))}.lamp,.lamp:nth-of-type(7){grid-column:auto;font-size:15px}.lamp svg{width:56px;height:88px}.lamp:nth-of-type(n){padding-top:0}.lamp:nth-of-type(4n+2),.lamp:nth-of-type(4n+3){padding-top:14px}#chips button{font-size:16px;padding:5px 12px}}
+</style>
+<svg class="fz" aria-hidden="true"><rect width="100%" height="100%" fill="url(#tx-fz)"/></svg>
+<section id="nave" class="band">
+  <div class="in">
+    <h1>Know the Faith</h1>
+    <p>Eleven lamps, one for each chapter. Pick a thread to see where it runs, or tap a lamp to learn that chapter. <span id="tally"></span></p>
+    <div id="lamps"></div>
+    <div id="chips" role="group" aria-label="Threads through the book"></div>
+  </div>
+</section>
+<svg class="fz" aria-hidden="true"><rect width="100%" height="100%" fill="url(#tx-fz)"/></svg>
+<style>
+#info{scroll-margin-top:12px}
+#info .run{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px 28px;margin:22px 0 0;padding:0;list-style:none}
+#info .run li{border-top:2px solid var(--gold);padding-top:10px}
+#info .run a{text-decoration:none;font:600 19px/1.2 Cinzel,serif;color:var(--red);text-align:left}
+#info .run a:hover{text-decoration:underline}
+</style>
+<section class="band"><div class="in" id="info" aria-live="polite"></div></section>
+</main>
+
+<!-- ================= LESSON: one frame for all eleven ================= -->
+<main id="lesson" hidden>
+<style>
+#top{background:linear-gradient(#7a1629,var(--wine));color:var(--pale);padding-bottom:30px}
+#top .back{color:var(--gold);padding:0;margin-bottom:6px}
+#top h1{font-size:clamp(27px,4vw,40px)}#top{padding-top:18px}#top p{color:#f3d9b0;margin:.5em 0 0}
+#stage{max-width:940px;margin:16px auto 0}
+.wide{width:100%;display:block;border:5px solid #d9a441;outline:2px solid #4a2408;border-radius:3px;background:#d9a441}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,4vw,56px)}
+.pair h3{font-size:clamp(17px,2.6vw,25px);text-align:center;min-height:1.7em;display:grid;place-content:center}
+.pair svg{width:100%;max-height:430px;display:block}
+#now{text-align:center;font-size:23px;color:#fff;margin:18px 0 8px}
+#cap{max-width:820px;margin:auto;font-size:18px;line-height:1.4;min-height:7.2em}
+#cap p{margin:0 auto;color:#f3d9b0}#cap.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,4vw,56px)}
+#cap b{display:block;color:var(--gold);font-weight:600;font-size:1.1em}
+.grow{stroke-dasharray:100;transition:stroke-dashoffset 1.1s ease}
+.flow{stroke-dasharray:2 15;animation:fl .9s linear infinite}@keyframes fl{to{stroke-dashoffset:-17}}
+#stage [data-x]{cursor:pointer}
+.picks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.picks button{border:1px solid #b98a45;border-radius:99px;padding:6px 16px;font-size:17px;color:var(--pale)}
+.picks [aria-current],.picks [aria-pressed=true]{background:var(--gold);color:#32080f;font-weight:600}
+.verb,#rl{color:var(--gold)!important;margin:0 auto!important;display:block}
+#rng{width:min(100%,560px);height:44px;accent-color:#e2b04a}
+.mv{transition:transform .8s ease,opacity .8s ease}
+#ctl{max-width:860px;margin:18px auto 0;text-align:center}
+#steps{display:grid;grid-template-columns:repeat(var(--n),1fr);position:relative;margin:12px 0 14px}
+#steps::before{content:'';position:absolute;top:21px;left:calc(50%/var(--n));right:calc(50%/var(--n));height:3px;background:#a9743a}
+#steps button{position:relative;padding:44px 2px 0;font-size:16px;line-height:1.15;color:#e9c99b;display:flex;justify-content:center}
+#steps button::before{content:'';position:absolute;top:11px;left:calc(50% - 11px);width:22px;height:22px;border-radius:50%;background:var(--wine);border:3px solid var(--gold);transition:background .3s}
+#steps button.done::before{background:var(--gold)}
+#steps [aria-current=step]{color:#fff;font-weight:600}#steps [aria-current=step]::before{background:#fff;box-shadow:0 0 0 6px #e2b04a66}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+@media(max-width:520px){#cap{font-size:17px;min-height:9em}#steps button{font-size:14px}#ctl .row{flex-wrap:nowrap}#ctl .row button{padding-inline:10px;font-size:16px}.pair h3{min-height:2.3em}}
+</style>
+<svg class="fz" aria-hidden="true"><rect width="100%" height="100%" fill="url(#tx-fz)"/></svg>
+<section id="top" class="band">
+  <div class="in">
+    <button class="back" id="back">← All lamps</button>
+    <h1 id="ttl"></h1>
+    <p id="intro"></p>
+    <div id="ctl"></div>
+    <div id="stage"></div>
+    <h2 id="now"></h2>
+    <div id="cap" aria-live="polite"></div>
+  </div>
+</section>
+<svg class="fz" aria-hidden="true"><rect width="100%" height="100%" fill="url(#tx-fz)"/></svg>
+
+<style>
+#saw{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px;margin-top:18px}
+#saw h3{color:var(--red);margin-bottom:6px}
+.note{color:var(--soft);font-size:17px}
+@media(max-width:640px){#saw{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="in">
+  <h2>What you just saw</h2>
+  <div id="saw"></div>
+</div></section>
+
+<style>
+#sort{background:light-dark(#e9d3a0,#34191a)}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px;margin:20px 0}
+.c{background:var(--card);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.c p{margin:0}.c .row{justify-content:flex-start;margin-top:auto}
+.c .ghost{padding:5px 13px;font-size:16px;color:var(--red)}
+#again{padding:4px 14px;margin-left:4px}.c .ans{font-size:17px}.c .ans b{color:var(--red)}
+</style>
+<section class="band" id="sort"><div class="in">
+  <h2 id="sq"></h2>
+  <p id="sp" style="margin-top:10px"></p>
+  <div id="cards"></div>
+  <p id="score" aria-live="polite"></p>
+</div></section>
+
+<style>
+#src{display:grid;grid-template-columns:1fr 1fr;gap:8px 56px;margin-top:16px}
+#src dl{margin:10px 0}#src dt{font-weight:600;margin-top:12px}#src dd{margin:0;color:var(--soft)}
+#src dt span{font-weight:400;color:var(--red)}
+@media(max-width:640px){#src{grid-template-columns:1fr}}
+#but details{border-bottom:1px solid var(--line)}
+#but summary{cursor:pointer;padding:14px 0;font-size:21px;font-weight:600;list-style-position:outside;margin-left:22px}
+#but details p{margin-left:22px}#but{margin-top:12px}
+</style>
+<section class="band"><div class="in">
+  <h2>Scripture and the Fathers</h2>
+  <div id="src"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="in">
+  <h2>"But what about…?"</h2>
+  <div id="but"></div>
+</div></section>
+
+<style>
+#say{background:linear-gradient(var(--wine),var(--deep));color:var(--pale)}
+#say p{color:#f3d9b0;margin-top:10px}
+#mine{width:100%;max-width:760px;display:block;min-height:110px;padding:14px;font:19px/1.45 'EB Garamond',Georgia,serif;background:#fbf3df;color:#2b1512;border:2px solid var(--gold);border-radius:6px;margin:14px 0}
+#cmp{margin-top:24px;max-width:760px}#cmp blockquote{margin:8px 0 18px;padding:0;font-size:23px;line-height:1.35;color:#fff}
+#cmp label{display:flex;gap:12px;align-items:center;min-height:44px}#cmp input{width:22px;height:22px;accent-color:#e2b04a;flex:none}
+</style>
+<section class="band" id="say"><div class="in">
+  <h2>Now say it in one sentence</h2>
+  <p id="ask"></p>
+  <label for="mine" class="note" style="color:var(--gold)">Your answer, from memory</label>
+  <textarea id="mine" placeholder="Yes, and…"></textarea>
+  <button class="btn" id="compare" style="background:#e2b04a;color:#32080f">Compare with one answer</button>
+  <div id="cmp" hidden>
+    <h3>One way to say it</h3>
+    <blockquote id="model"></blockquote>
+    <h3>Did yours include these?</h3>
+    <div id="keys"></div>
+    <p id="done"></p>
+    <div class="row" style="justify-content:flex-start"><a class="btn" id="nextL"></a><button class="ghost" id="home2">Back to the lamps</button></div>
+  </div>
+</div></section>
+</main>
+<footer class="band" style="padding-block:22px"><div class="in note"><p style="max-width:76ch"><b>This is a demo.</b> A layman made it from his study notes, and a priest hasn't reviewed it yet. If something looks wrong, or you have questions, your local Orthodox parish is the best place to ask.</p><p style="max-width:76ch">Based on Rev. Michael Shanbour, <i>Know the Faith</i> (Ancient Faith Publishing, 2016), a book worth reading in full. Page numbers refer to it. The wording and artwork here are not from the book, and some notes on Catholic and Protestant views were added. Your answers stay in your own browser.</p><p><a href="/" style="color:var(--red)">Back to The Catechumen's Journal</a></p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const lampSVG=`<svg viewBox="0 0 74 112" aria-hidden="true"><circle class="gl" cx="37" cy="56" r="46" fill="url(#gl)"/>
+<path d="M37-8V14M36 19 12 62M38 19 62 62M37 20V58" stroke="#7d5418" stroke-width="2.200" fill="none"/><path d="M37-8V14M36 19 12 62M38 19 62 62M37 20V58" stroke="#ffe7a0" stroke-width="1.500" stroke-dasharray="2.200 1.500" fill="none"/>
+<path d="M37 9l4 4-4 5-4-5Z" fill="url(#tx-brass)"/><circle cx="37" cy="19" r="3.200" fill="url(#tx-brass)" stroke="#6b4312" stroke-width=".6"/><path d="M37-1v6M34.500 2h5" stroke="#ffe7a0" stroke-width="1.400"/>
+<g class="fl"><path d="M37 34c10 12 11 25 0 30-11-5-10-18 0-30Z" fill="#ffb52e" opacity=".85"/><path d="M37 41c7 9 7 18 0 22-7-4-7-13 0-22Z" fill="#fff0a8"/><path d="M37 51c3 4 3 9 0 11-3-2-3-7 0-11Z" fill="#fff"/></g>
+<path d="M12 66h50c0 18-10 28-25 28S12 84 12 66Z" fill="url(#tx-ruby)"/><path d="M20 68c1 12 5 19 10 23M37 68v26M54 68c-1 12-5 19-10 23" stroke="#4f0713" stroke-width=".8" fill="none" opacity=".8"/><path d="M16 70c1 8 4 14 8 18" stroke="#ff9aa6" stroke-width="1.600" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M35.500 72h3l-.6 4.500h4.600v3h-4.600l.6 7h-3l.6-7h-4.600v-3h4.600Z" fill="#ffe28a" stroke="#6b4312" stroke-width=".5"/><circle cx="25" cy="78" r="1.400" fill="#ffe28a"/><circle cx="49" cy="78" r="1.400" fill="#ffe28a"/>
+<path d="M9 60h56l-2 8H11Z" fill="url(#tx-brass)" stroke="#6b4312" stroke-width=".7"/><path d="M12 64h50" stroke="#8c1426" stroke-width="2.200" stroke-dasharray=".1 4.150" stroke-linecap="round"/><path d="M10 61.200h54M11.500 67h51" stroke="#fff3c4" stroke-width=".7"/>
+<path d="M29 92h16l-3 5h-10Z" fill="url(#tx-brass)" stroke="#6b4312" stroke-width=".6"/><circle cx="37" cy="99.500" r="2.600" fill="url(#tx-brass)" stroke="#6b4312" stroke-width=".5"/><path d="M37 102v8M35.500 102l-1.500 7.500M38.500 102l1.500 7.500" stroke="#c4304a" stroke-width="1.100"/></svg>`;
+/* Threads: name, meaning, {chapter: what it does there} */
+const TH=[
+['Sin as sickness','Sin is an illness to be healed more than a crime to be paid for.',{2:'We inherit a wounded, mortal nature, not Adam\'s personal guilt.',3:'A man with cancer wants remission, not only forgiveness.',4:'So a verdict alone can\'t cure him.',8:'Confession is a hospital, and penance is the prescription.',11:'With no inherited guilt, the Immaculate Conception has nothing to fix.'}],
+['Working with God','God leads and we answer. The book calls this synergy: all of God and all of us.',{2:'Paul labored, "yet not I, but the grace of God" (1 Cor. 15:10).',3:'100% God and 100% man, not half and half.',4:'God works with willing souls and forces no one.',11:'Mary\'s yes was freely given.'}],
+['God\'s own life','Grace is God Himself at work, not a created thing.',{2:'His essence is beyond us; His energies truly reach us.',3:'Salvation is sharing in that life.',4:'Justification opens us to it.',6:'The Eucharist gives it to us as food.',9:'It can fill matter, even wood and paint.'}],
+['One Body','The Church is Christ\'s real Body, so its members belong to each other.',{1:'We are grafted into it.',5:'Tradition is its living memory.',6:'The Eucharist makes it one.',7:'Its order serves the whole Body.',10:'Death doesn\'t divide it.'}],
+['Faith you can touch','God took flesh, so He works through visible, physical things.',{1:'A visible Church.',2:'Cloths that touched Paul carried healing (Acts 19:12).',6:'Bread and wine.',9:'Wood and paint.',11:'Christ\'s flesh came from Mary.'}],
+['The legal picture','The book argues that Rome and the Reformers disagree inside one shared frame: guilt, debt and payment.',{3:'Salvation as release from punishment.',4:'Satisfaction, and righteousness credited.',8:'Confession as a tribunal.',10:'Merits kept in a treasury.'}],
+['What the Reformers kept','The first Reformers were often closer to the old faith than many of their heirs.',{3:'Luther and Calvin kept baptism central.',6:'Luther defended the Real Presence.',11:'Luther, Calvin and Zwingli honored Mary.'}]];
+const WK=[
+['Being circumcised to belong to God\'s people','Gal. 5:2–6',1,'This was the heart of the fight in Galatia.'],
+['Loving your neighbor as yourself','Gal. 5:14',0,'In the same letter, Paul says this fulfills the whole law.'],
+['Refusing to eat with Gentile believers','Gal. 2:11–14',1,'Paul confronted Peter over exactly this.'],
+['Observing required days, months and seasons','Gal. 4:10',1,'Paul fears his work among them was wasted.'],
+['Doing the good works God prepared for you','Eph. 2:10',0,'This comes right after "not of works."'],
+['Faith working through love','Gal. 5:6',0,'Paul sets this against circumcision by name.']];
+const SRC=[['Scripture',[
+['Romans 5–6','p. 111','Paul argues for faith, then goes straight to baptism into Christ\'s death and a new life.'],
+['1 Corinthians 6:11','pp. 107, 110','Washed, sanctified, justified: three words together. The Orthodox baptism service still uses them.'],
+['Galatians 3:24–27','p. 109','The Law was a tutor. Those baptized into Christ have put on Christ.'],
+['Luke 18:13–14','p. 118','The tax collector humbles himself and goes home justified.'],
+['James 2:24','p. 112','The only verse with the phrase "faith only," and it says "not by."']]],
+['The Fathers',[
+['St. Clement of Rome','p. 120','Abraham was blessed because he did what is right, through faith.'],
+['St. Polycarp of Smyrna','p. 128','Says we are saved by grace, not works, and also that God will raise us if we do His will.'],
+['St. Justin Martyr','pp. 113–114','Rejects the idea that God overlooks sin in people who stay in it. Forgiveness goes with repentance.'],
+['St. Irenaeus of Lyons','pp. 127–129','To believe in Christ is to do His will.'],
+['Clement of Alexandria','p. 119','God works with willing souls. He doesn\'t save by force.']]]];
+const BUT=[
+['So you think you can earn it?','No. Nobody earns salvation. The book borrows a story from David Bercot, an evangelical when he studied the early Church: a king asks his son to fetch a basket of apples, then gives him half the kingdom. The son did what was asked, but no one would say he earned it. A gift can have a condition and still be a gift. (pp. 120–121)'],
+['Doesn\'t Ephesians 2:8–9 settle it?','We believe every word of it: saved by grace, through faith, not of works. Then read verse 10, where we are created in Christ for good works. Paul rules out boasting, not obedience. (pp. 122, 125–126)'],
+['Didn\'t Clement of Rome teach faith alone?','He does say we are not justified by our own works but by faith (1 Clement 32). It\'s a fair passage to raise. In the very next chapter he asks whether we should then stop doing good, and answers: by no means. He holds both together.'],
+['Then how can you have any assurance?','Our confidence is in Christ, who never stops seeking us. We don\'t live in anxiety about it, but in humility: we know the path we are on and how far there is to go. (p. 81)'],
+['Doesn\'t "faith of Christ" prove your point?','Be careful with this one. The book says English Bibles mistranslate Romans 3:22 as "faith in Christ." Scholars, Protestants included, are divided on the Greek, so call it debated, not a mistake. (p. 111)']];
+/* ---------- Justification: the two icons ---------- */
+const icon=(k,robe)=>{const arm=s=>`<g class="mv" id="${k}a${s}" style="transform-origin:${s=='l'?112:188}px 196px"><g ${s=='r'?'transform="translate(300 0) scale(-1 1)"':''}>
+<path d="M126 178C98 184 82 222 70 268l25 10c8-24 18-44 32-54Z" fill="#a83a2c"/><path d="M112 190C98 206 88 236 81 268" stroke="#f0b58a" stroke-width="2" fill="none"/><path d="M120 192C104 210 94 238 88 270M106 196C94 212 84 238 77 264" stroke="#6f1d1b" stroke-width="1.700" fill="none"/>
+<path d="M68 264l29 11-3 10-29-11Z" fill="#d9a441" stroke="#6b4312"/><path d="M69 271l25 9" stroke="#8c1426" stroke-width="3.500" stroke-dasharray=".1 6" stroke-linecap="round"/><path d="M69 278c-5 12-8 24-3 32 3 4 6-1 7-6 0 8 4 11 8 9 5-2 9-14 10-26Z" fill="#c58a57" stroke="#5e3219"/><path d="M69 292l-1 12M74 292l1 12M79 291l1 10" stroke="#5e3219" fill="none"/></g></g>`;
+return`<svg viewBox="0 0 300 440" role="img" aria-label="${robe?'Icon of a man with a white robe laid over him and a scroll reading Righteous':'Icon of a man with light from heaven falling on him'}">
+<defs><linearGradient id="${k}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cd6b"/><stop offset="1" stop-color="#c78f32"/></linearGradient>
+<linearGradient id="${k}r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe3"/><stop offset="1" stop-color="#fff3b8" stop-opacity=".15"/></linearGradient>
+<clipPath id="${k}c"><path d="M20 430V150C20 66 78 20 150 20s130 46 130 130v280Z"/></clipPath></defs>
+<path d="M8 440V150C8 58 70 8 150 8s142 50 142 142v290Z" fill="#7b4a1c"/><path d="M14 440V150C14 62 74 14 150 14s136 48 136 136v290Z" fill="#d9a441"/><path d="M11 440V150C11 60 72 11 150 11s139 49 139 139v290" fill="none" stroke="#6d1021" stroke-width="4.500"/><path d="M11 440V150C11 60 72 11 150 11s139 49 139 139v290" fill="none" stroke="#ffe7a0" stroke-width="2.600" stroke-dasharray=".1 7" stroke-linecap="round"/>
+<g clip-path="url(#${k}c)"><path d="M0 0h300v440H0Z" fill="url(#${k}g)"/><path d="M0 0h300v440H0Z" fill="url(#tx-tess)"/>
+<path d="M0 372c60-22 96-10 150-14s96-12 150 8v80H0Z" fill="#5f6b35"/><path d="M0 372c60-22 96-10 150-14s96-12 150 8v80H0Z" fill="url(#tx-grass)"/><path d="M0 398c70-16 220-20 300-4v50H0Z" fill="#434d27"/><path d="M0 398c70-16 220-20 300-4v50H0Z" fill="url(#tx-grass)"/>
+<circle cx="150" cy="8" r="66" fill="#7fa3bd"/><circle cx="150" cy="8" r="50" fill="#3f6c93"/><circle cx="150" cy="8" r="33" fill="#1f3f66"/><circle cx="150" cy="8" r="58" fill="none" stroke="#e8f2f7" stroke-width="2" stroke-dasharray=".1 9" stroke-linecap="round"/><circle cx="150" cy="8" r="42" fill="none" stroke="#ffe28a" stroke-width="2" stroke-dasharray=".1 7" stroke-linecap="round"/><path d="M150 14l2.500 7 7 .5-5.500 4.500 2 7-6-4-6 4 2-7-5.500-4.500 7-.5Z" fill="#ffe28a"/>
+<g class="mv" id="${k}ray"><path d="M138 40 40 430h70Z" fill="url(#${k}r)"/><path d="M144 40 106 430h88Z" fill="url(#${k}r)"/><path d="M162 40 190 430h70Z" fill="url(#${k}r)"/></g>
+<g><g class="mv" id="${k}halo"><circle cx="150" cy="122" r="47" fill="url(#tx-halo)" stroke="#8c1426" stroke-width="3"/><circle cx="150" cy="122" r="36" fill="none" stroke="#b57d22" stroke-width="10" stroke-dasharray=".9 3" opacity=".7"/><circle cx="150" cy="122" r="43" fill="none" stroke="#fffbe0" stroke-width="2.200" stroke-dasharray=".1 5" stroke-linecap="round"/></g>
+<path d="M126 396l-5 16c8 5 18 4 24 0l1-18ZM174 396l5 16c-8 5-18 4-24 0l-1-18Z" fill="#c58a57"/>
+<path d="M124 176c-16 4-22 14-20 34 2 40-10 130-16 188 40 10 84 10 124 0-6-58-18-148-16-188 2-20-4-30-20-34Z" fill="#a83a2c"/>
+<path d="M150 180v224M128 226c-4 60-10 120-18 172M172 226c4 60 10 120 18 172M140 250c-2 50-4 100-10 152M160 250c2 50 4 100 10 152" stroke="#6f1d1b" stroke-width="3" fill="none"/>
+<path d="M120 236c-4 54-10 104-16 160M166 240c4 60 8 110 14 158" stroke="#e09a68" stroke-width="2.200" fill="none"/><path d="M124 176c-16 4-22 14-20 34 2 40-10 130-16 188l16 3c6-70 12-150 14-222ZM176 176c16 4 22 14 20 34-2 40 10 130 16 188l-12 3c-8-70-16-150-22-222Z" fill="#6f1d1b" opacity=".5"/><path d="M144 284l-10 116 14 2ZM168 284l2 118 14-3ZM118 284l-10 112 10 3Z" fill="#5a1412" opacity=".55"/><path d="M134 200l-3 28 4 6-3 24M158 196l3 30-4 7 4 24M128 292l-6 44 4 8-8 46M152 292l1 50-4 9 2 46M176 290l5 48-3 9 8 44M192 300l6 40 6 46M112 300l-6 40-5 44" stroke="#f0b58a" stroke-width="1.700" fill="none"/><path d="M136 204l-2 22M160 200l2 22M126 300l-5 32M154 300v36M179 300l4 34" stroke="#fff0d8" stroke-width="1" fill="none"/><path d="M104 210c1 20-4 60-8 100M196 210c-1 20 4 60 8 100" stroke="#3a0b0a" stroke-width="1.300" fill="none"/>
+<path d="M100 262h100l2 16H98Z" fill="#d9a441" stroke="#6b4312"/><path d="M102 265.500h97M100 275h101" stroke="#fff0b8" stroke-width="1"/><path d="M106 270.300h92" stroke="#8c1426" stroke-width="5" stroke-dasharray=".1 9" stroke-linecap="round"/><path d="M110.500 270.300h84" stroke="#fffbe8" stroke-width="2.600" stroke-dasharray=".1 9" stroke-linecap="round"/><path d="M126 177q24 20 48 0l4 8q-28 24-56 0Z" fill="#d9a441" stroke="#6b4312"/><path d="M129 185q21 15 42 0" stroke="#8c1426" stroke-width="3" stroke-dasharray=".1 5.500" stroke-linecap="round" fill="none"/><path d="M88 382c42 11 82 11 124 0l1 16c-42 10-84 10-126 0Z" fill="#d9a441" stroke="#6b4312"/><path d="M89 385c42 11 80 11 122 0" stroke="#fff0b8" stroke-width="1" fill="none"/><path d="M92 392c40 9 76 9 116 0" stroke="#8c1426" stroke-width="6" stroke-dasharray=".1 10" stroke-linecap="round" fill="none"/><path d="M97 393c36 8 70 8 106 0" stroke="#fffbe8" stroke-width="3" stroke-dasharray=".1 10" stroke-linecap="round" fill="none"/>
+${arm('l')}${arm('r')}
+<g class="mv" id="${k}head" style="transform-origin:150px 178px"><path d="M137 150h26v26c-6 12-20 12-26 0Z" fill="#a66f42"/>
+<path d="M150 76c-26 0-34 20-31 46 2 24 14 44 31 48 17-4 29-24 31-48 3-26-5-46-31-46Z" fill="#a9713f" stroke="#5e3219" stroke-width="1.200"/><path d="M150 86c-18 0-22 12-20 22 7-5 14-4 17 2v20c-4 4-3 7 3 7s7-3 3-7v-20c3-6 10-7 17-2 2-10-2-22-20-22Z" fill="#dcae79"/><path d="M127 127c4-4 11-4 16-1-1 9-5 14-9 16-4-3-7-8-7-15ZM173 127c-4-4-11-4-16-1 1 9 5 14 9 16 4-3 7-8 7-15Z" fill="#dcae79"/><path d="M137 91q13-6 26 0-4 5-13 5t-13-5ZM132 129c3-2 6-2 9 0-1 5-3 7-5 8-2-2-4-5-4-8ZM168 129c-3-2-6-2-9 0 1 5 3 7 5 8 2-2 4-5 4-8ZM148.300 108h3.400v20h-3.400Z" fill="#f3d3a4"/>
+<path d="M150 72c-32-2-40 26-35 56 3-8 5-22 10-30 14-8 36-8 50 0 5 8 7 22 10 30 5-30-3-58-35-56Z" fill="#3d2214"/><path d="M149 76c-16 0-27 8-30 34M149 80c-14 0-22 7-26 24M148 85c-10 0-16 4-20 12M151 76c16 0 27 8 30 34M151 80c14 0 22 7 26 24M152 85c10 0 16 4 20 12" stroke="#a9764a" stroke-width="1.200" fill="none"/>
+<path d="M121 134c4 26 14 48 29 52 15-4 25-26 29-52-6 10-12 12-18 12-4-4-18-4-22 0-6 0-12-2-18-12Z" fill="#4c2c1a"/><path d="M127 146c4 16 12 28 20 36M132 148c4 14 10 24 16 30M138 156c2 10 6 16 11 22M173 146c-4 16-12 28-20 36M168 148c-4 14-10 24-16 30M162 156c-2 10-6 16-11 22M150 162v20" stroke="#a9764a" stroke-width="1.100" fill="none"/><path d="M142 151c5 3 11 3 16 0" stroke="#a83a2c" stroke-width="3.4" fill="none"/>
+<path d="M126 113c5-6 13-6 18-1M156 112c5-5 13-5 18 1" stroke="#3d2214" stroke-width="2.6" fill="none"/>
+<path d="M127 121c5-6 13-6 17 0-4 5-12 5-17 0ZM156 121c4-6 12-6 17 0-5 5-13 5-17 0Z" fill="#fff4dc" stroke="#3d2214" stroke-width="1.6"/><circle cx="136" cy="121" r="3.4" fill="#2a150c"/><circle cx="164" cy="121" r="3.4" fill="#2a150c"/>
+<path d="M150 114c-1 10-5 18-5 23 3 3 7 3 10 0" stroke="#7a4a28" stroke-width="2.2" fill="none"/>
+<g class="mv" id="${k}s2"><path d="M150 72c-32-2-40 30-34 62 4 28 16 48 34 52 18-4 30-24 34-52 6-32-2-64-34-62Z" fill="#a9a79c" opacity=".66"/><path d="M122 92l12 14-5 12 10 16-4 14M172 100l-8 12 7 14-9 14" fill="none" stroke="#4b4a45" stroke-width="2.6"/></g></g>
+<g class="mv" id="${k}s1"><path d="M124 176c-16 4-22 14-20 34 2 40-10 130-16 188 40 10 84 10 124 0-6-58-18-148-16-188 2-20-4-30-20-34Z" fill="#a9a79c" opacity=".7"/><path d="M112 200l18 26-8 22 20 30-6 26 14 24M188 216l-16 24 10 26-18 30 12 34-8 30M104 340l18 14-4 22" fill="none" stroke="#4b4a45" stroke-width="3"/></g>
+${robe?`<g class="mv" id="${k}robe"><path d="M126 172C84 176 62 220 48 300c-4 40-6 74-8 108 72 14 148 14 220 0-2-34-4-68-8-108-14-80-36-124-78-128-10 16-38 16-48 0Z" fill="#fbf8ec" stroke="#8f979b" stroke-width="1.200"/><path d="M196 178c32 14 48 58 56 122 4 40 6 74 8 108-18 4-36 6-54 8 8-80 6-160-10-238Z" fill="#cfd3d2"/><path d="M118 190c-14 60-26 140-32 222M146 196c-4 70-6 150-6 222M176 190c10 70 16 150 18 228" stroke="#8f9aa0" stroke-width="2" fill="none"/><path d="M104 196c-18 60-34 140-42 212M90 200c-18 50-32 130-38 206M132 200c-10 70-16 140-18 210M160 200c2 70 4 140 2 212M200 196c16 60 28 140 34 210M212 206c14 50 24 120 30 196" stroke="#c3cacc" stroke-width="1.500" fill="none"/><path d="M150 214v60M130 244h40" stroke="#d9a441" stroke-width="8"/><path d="M150 214v60M130 244h40" stroke="#8c1426" stroke-width="3" stroke-dasharray=".1 7" stroke-linecap="round"/><path d="M41 392c72 14 146 14 218 0l1 16c-72 14-148 14-220 0Z" fill="#d9a441" stroke="#6b4312"/><path d="M46 402c70 13 138 13 208 0" stroke="#8c1426" stroke-width="6" stroke-dasharray=".1 11" stroke-linecap="round" fill="none"/><path d="M51.500 403c66 12 130 12 197 0" stroke="#fffbe8" stroke-width="3" stroke-dasharray=".1 11" stroke-linecap="round" fill="none"/><path d="M126 172c10 16 38 16 48 0l8 4c-14 26-50 26-64 0Z" fill="#d9a441"/></g>
+<g transform="translate(0 270)"><g class="mv" id="${k}scr"><path d="M62 28h176v36H62Z" fill="#fff6dc" stroke="#8c1426" stroke-width="2"/><circle cx="62" cy="46" r="20" fill="#ead29a" stroke="#8c1426" stroke-width="2"/><circle cx="238" cy="46" r="20" fill="#ead29a" stroke="#8c1426" stroke-width="2"/><text x="150" y="53" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-weight="700" font-size="20" fill="#8c1426">RIGHTEOUS</text></g></g>`:''}
+</g></g></svg>`};
+const pose=(k,h,light)=>{const o=(i,v)=>$(k+i).style.opacity=v;o('s1',1-h);o('s2',1-h);o('halo',Math.max(0,h*1.15-.15));o('ray',light);
+ $(k+'head').style.transform=`rotate(${(1-h)*13}deg)`;
+ const up=k=='R'?h*118:h*8;$(k+'al').style.transform=`rotate(${up}deg)`;$(k+'ar').style.transform=`rotate(${-up}deg)`};
+const ST=[
+['Before','He lives far from God',['No verdict yet','He stands guilty before the Judge and can\'t change that himself.'],['Covered, not destroyed','God\'s image is still in him under the dust and cracks. He needs healing, not only a pardon.'],0,0,.12,0],
+['He believes','He hears the Gospel and believes',['"Righteous," at once','Christ\'s own righteousness is credited to him. The case is closed.'],['Turned to the light','Faith puts him where grace can reach him. The change begins.'],.05,.18,.45,1],
+['Baptism','He is baptized',['The verdict was already in','Many see baptism as a sign of it. Lutherans say God gives the gift through it.'],['Joined to Christ','He is buried and raised with Christ and washed. A new life starts here.'],.25,.5,.9,1],
+['He falls','He falls into serious sin',['The verdict stands','So the Reformed teach. Lutherans and Wesleyans say faith can be lost.'],['He turns from the light','Grace isn\'t withdrawn, but he has closed himself to it, and the wound is real.'],.12,.24,.4,1],
+['He repents','He comes back in tears',['Nothing added to the verdict','Repentance is the fruit of the faith he has.'],['He goes home justified','Like the tax collector in Luke 18, his humility opens him to grace again.'],.35,.62,.95,1],
+['A life of faith','He grows old in prayer, struggle and love',['The same verdict as day one','He has changed, but his standing never rested on that.'],['Christ is formed in him','What God calls righteous has become so, by grace. (Gal. 4:19)'],.72,.95,1,1]];
+
+/* ================= DRAWING HELPERS ================= */
+/* Mix two colors: t of the second into the first. Shades and highlights of every robe come from this. */
+const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.slice(i,i+2),16)*(1-t)+parseInt(b.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
+const L=(d,c,w,x='')=>`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
+const F=(d,c,x='')=>`<path d="${d}" fill="${c}" ${x}/>`;
+const both=b=>b+`<g transform="scale(-1 1)">${b}</g>`;
+/* A small standing figure, painted in layers as an icon is: base, shadow, light, then line.
+   x,y = feet; s = scale; o = robe, mantle, halo, cross (in the halo), veil, star, long (hair), hair, beard, arms, book, extra */
+const fig=(x,y,s,o={})=>{
+ const r=o.robe||'#a83a2c',D='#120408',W='#fff3d2',d=mix(r,D,.45),dd=mix(r,D,.72),l=mix(r,W,.42),ll=mix(r,W,.78),m=o.mantle,sk='#c98f5b',ol='#5e3219',a=o.arms||'down';
+ const hem=`M-39-14C-14-8 14-8 39-14L40 0C14 6-14 6-40 0Z`,beads=[-33,-26,-19,-12,-5,2,9,16,23,30].map((b,i)=>`<circle cx="${b+1.5}" cy="${-1.8-(b/40)**2*4.5}" r="1.7" fill="${i%2?'#a3172c':'#fffbe8'}"/>`).join('');
+ const hair=o.long||o.hair||'#3d2214',hl=mix(hair,W,.38),hd=mix(hair,D,.5);
+ const down=F('M-22-132C-36-120-40-90-42-66l12 3c4-20 10-32 16-40Z',r,`stroke="${dd}" stroke-width="1.3"`)+F('M-24-124C-33-108-36-88-38-66l5 1c4-20 8-32 14-42Z',d,'opacity=".5"')+L('M-30-117l-5 24-3 22M-25-112l-5 20',l,1.5)+F('M-43-72l13 3-1.500 7-13-3Z','#e2b04a',`stroke="#6b4312" stroke-width=".7"`)+L('M-41-68l9 2','#a3172c',1.4,'stroke-dasharray=".1 3"')+F('M-42-63c-2 6-3 12-1 17 1 3 3 2 3.500-1 .5 4 3 4 3.500 1 2 2 3 0 3.500-3 1-4 1-8 .5-12Z',sk,`stroke="${ol}" stroke-width=".8"`)+L('M-39.500-54v6M-36-54v7',ol,.6);
+ const pray=F('M-22-132C-40-130-52-146-58-170l13-4c5 16 14 24 27 28Z',r,`stroke="${dd}" stroke-width="1.3"`)+F('M-22-133C-38-132-49-146-54-164l-3 1C-51-144-40-129-22-131Z',d,'opacity=".7"')+L('M-26-139c-10-5-17-14-20-27M-32-135c-8-5-13-11-16-20',l,1.5)+F('M-60-170l14-5 2.500 7-14 5Z','#e2b04a',`stroke="#6b4312" stroke-width=".7"`)+L('M-56-168l10-3.500','#a3172c',1.4,'stroke-dasharray=".1 3"')+F('M-58-174c-4-7-6-14-5-20 .5-3 3-2 4 2-1-6 0-10 2-10s2.500 4 3 9c.5-5 1.500-8 3.500-7s1.500 5 1 9c2-3 4-3 4 0-.5 6-3 12-4.500 14Z',sk,`stroke="${ol}" stroke-width=".8"`)+L('M-57-190l2 8M-53.500-191l.5 9',ol,.6);
+ const give=F('M18-134C36-128 56-118 72-112l-4 13c-20-4-38-8-54-14Z',r,`stroke="${dd}" stroke-width="1.3"`)+F('M16-116c16 5 33 9 52 13l1-4c-18-4-36-9-52-15Z',d,'opacity=".6"')+L('M26-125c13 6 26 10 38 14M24-119c12 4 24 8 36 11',l,1.5)+F('M65-115l7 2.500-4 14-7-2Z','#e2b04a',`stroke="#6b4312" stroke-width=".7"`)+F('M71-111c6-3 10-6 14-6 2 0 2 2-1 4 4-1 8-1 8 1s-4 2-7 2.500c3 0 5 1 4.500 2.500S85-102 82-102c-5 1-9 0-13-2Z',sk,`stroke="${ol}" stroke-width=".8"`)+L('M77-109l8-1M77-106l7 .5',ol,.6);
+ const flip=b=>`<g transform="scale(-1 1)">${b}</g>`;
+ const arms=a=='pray'?pray+flip(pray):a=='give'?down+give:down+flip(down);
+ return`<g transform="translate(${x} ${y}) scale(${s})">
+${o.halo?`<circle cy="-170" r="34" fill="url(#tx-halo)" stroke="#8c1426" stroke-width="2.4"/><circle cy="-170" r="26" fill="none" stroke="#b57d22" stroke-width="7" stroke-dasharray=".7 2.4" opacity=".7"/><circle cy="-170" r="31" fill="none" stroke="#fffbe0" stroke-width="1.8" stroke-dasharray=".1 3.9" stroke-linecap="round"/>${o.cross?`<path d="M-4-203h8l-2 16h-4ZM-33-174v8l14-2v-4ZM33-174v8l-14-2v-4Z" fill="#a3172c" stroke="#5a0d18" stroke-width=".7"/>`:''}`:''}
+${o.veil?F('M0-206C-31-206-28-168-34-134-46-104-48-70-48-44H48C48-70 46-104 34-134 28-168 31-206 0-206Z',o.veil,`stroke="${mix(o.veil,D,.7)}" stroke-width="1.4"`)+both(L('M-36-124c-6 26-8 52-8 78M-30-120c-6 26-9 48-9 74',mix(o.veil,D,.5),1.6)+L('M-33-122c-6 26-8 50-8 74',mix(o.veil,W,.42),1.3))+L('M-46.500-47H46.500','#e2b04a',2.4):''}
+${o.long?F('M0-204C-28-204-24-168-28-134-32-116-30-104-24-98H24C30-104 32-116 28-134 24-168 28-204 0-204Z',hair,`stroke="${hd}" stroke-width="1.2"`)+both(L('M-23-150c-4 18-5 34-1 50M-19-146c-3 16-3 30 0 46',hl,.9)+L('M-26-146c-3 18-4 30-1 44',hd,1)):''}
+${both(F('M-13-1q-2 8-13 7.500 1 2.500 5 2.500h9l4-9Z',sk,`stroke="${ol}" stroke-width=".8"`)+L('M-22 7l8-6',ol,1.3))}
+${F('M-20-142C-38-136-30-80-40 0-14 6 14 6 40 0 30-80 38-136 20-142Z',r,`stroke="${dd}" stroke-width="1.4"`)}
+${F('M-20-142C-37-136-30-80-40 0l12 3C-24-60-28-100-14-141Z',d,'opacity=".62"')}${F('M20-142C38-136 30-80 40 0L31 2C27-50 28-100 15-141Z',d,'opacity=".45"')}${F('M-4-98-13 4 1 5ZM11-92 9 4 20 3.500ZM-20-60-26 3-18 4Z',d,'opacity=".7"')}
+${L('M-15-118l-4 32 3 8-6 44 1 30M-9-112l-3 24 2 7-5 40M6-124l3 28-3 9 6 50 1 34M14-116l4 28-2 8 6 46M25-98l2 36-1 8 4 46M-28-76l-3 30-3 40',l,1.7)}${L('M-13-116l-3 27M7-121l3 24M26-94l1 28M-19-72l-4 32M12-62l4 42M17-108l3 20M-10-76l-4 32',ll,.9)}${L('M-24-104l-3 42-5 56M2-110l1 60-2 54M22-112l3 44 4 60',dd,.9,'opacity=".7"')}
+${F(hem,'#d9a441','stroke="#6b4312" stroke-width=".8"')}${L('M-39-11.500C-14-5.500 14-5.500 39-11.500','#fff0b8',.8)}${beads}
+${m?'':F('M-13-144Q0-133 13-144l2.500 5Q0-126-15.500-139Z','#e2b04a','stroke="#6b4312" stroke-width=".7"')+L('M-11-139.500Q0-130.500 11-139.500','#8c1426',1.5,'stroke-dasharray=".1 3"')}
+${arms}
+${m?F('M-22-142C-44-128-34-60-44-2-26 4-10 4 0 2-4-50 10-100 28-138 14-148-10-148-22-142Z',m,`stroke="${mix(m,D,.72)}" stroke-width="1.4"`)+F('M-22-142C-44-128-34-60-44-2l10 2.500C-28-60-34-110-15-144ZM-12-120-20 3-8 3.500ZM6-128-6-60-4-30Z',mix(m,D,.45),'opacity=".6"')+L('M-32-120l-2 38 2 9-5 62M-23-132l-3 40 3 10-5 72M-11-134l-6 40 3 10-4 62M3-138l-10 38 2 9-3 30M16-142l-12 26',mix(m,W,.42),1.7)+L('M-30-116l-1 28M-21-128l-2 32M-9-130l-5 32M5-136l-8 28M-27-66l-3 44M-13-74l-2 40',mix(m,W,.8),.9)+L('M-37-90l-4 82M-18-90l-4 92M-3-84l-4 82',mix(m,D,.72),.9)+L('M0 2C-4-50 10-100 28-138','#e2b04a',2.4)+L('M0 2C-4-50 10-100 28-138','#fff3c4',1,'stroke-dasharray=".1 3.5"'):''}
+${o.book&&a=='give'?`<g transform="rotate(-8 -36 -74)">${F('M-50-92h26v34h-26Z','#8c1426','stroke="#3a0913" stroke-width="1.2"')}${F('M-24-91l3 2v33l-3 1Z','#fff3d2')}${L('M-47-89h20v28h-20ZM-37-86v22M-44-75h14','#e2b04a',1.4)}<circle cx="-37" cy="-75" r="2.4" fill="#3f8a6a" stroke="#ffe7a0" stroke-width=".8"/><circle cx="-44" cy="-86" r="1.2" fill="#fff"/><circle cx="-30" cy="-86" r="1.2" fill="#fff"/><circle cx="-44" cy="-64" r="1.2" fill="#fff"/><circle cx="-30" cy="-64" r="1.2" fill="#fff"/></g>`:''}
+${F('M-7-153h14v15q-7 8-14 0Z','#a66f42',`stroke="${ol}" stroke-width=".7"`)}${F('M-7-150q7 9 14 0v-3H-7Z','#7a4a28','opacity=".7"')}
+${o.veil?'':both(F('M-16-176c-5-2-6 3-4 7s4 5 5 3Z','#b87b4b',`stroke="${ol}" stroke-width=".7"`))}
+${F('M0-198C-20-198-20-172-15-160-11-148-5-144 0-144S11-148 15-160C20-172 20-198 0-198Z','#a9713f',`stroke="${ol}" stroke-width="1"`)}
+${F('M0-191C-13-191-15-181-13-176-9-179-4-178-2-174V-161C-5-158-4-156 0-156S5-158 2-161V-174C4-178 9-179 13-176 15-181 13-191 0-191Z','#dcae79')}${both(F('M-14-167c2-3 7-3 10-1-1 5-3 9-6 10-3-2-4-5-4-9Z','#dcae79')+F('M-11-166c2-1 4-1 6 0-1 3-2 4-3 5-2-1-3-3-3-5Z','#f3d3a4'))}${F('M-9-187q9-4 18 0-3 3-9 3t-9-3ZM-1.200-174h2.400v11h-2.400Z','#f3d3a4')}
+${both(F('M-12-171.500q5-5 10 0-5 4-10 0Z','#fffaf0',`stroke="${ol}" stroke-width=".5"`)+'<circle cx="-6.6" cy="-171.8" r="2.1" fill="#2a150c"/><circle cx="-7.2" cy="-172.6" r=".6" fill="#fff"/>'+L('M-13-172q6-5.500 11.500-.5','#2a150c',1.1)+L('M-13-177.500q6-4 11-.5',hd,1.5)+L('M-11-168q5 2.500 9 0','#8a5630',.7))}
+${L('M-2.500-176c1 5 .5 9-1 13q-1 2 1.500 2.500h4q2.500-.5 1.500-2.500','#7a4a28',1)}
+${o.veil?F('M0-206C-29-206-28-172-24-146L-15-158C-18-176-14-192 0-192S18-176 15-158L24-146C28-172 29-206 0-206Z',o.veil,`stroke="${mix(o.veil,D,.7)}" stroke-width="1"`)+both(L('M-4-203c-14 3-19 18-20 44M-3-199c-11 2-16 14-17 32',mix(o.veil,W,.42),1.1)+L('M-10-201c-10 8-13 22-13 40',mix(o.veil,D,.5),1))+L('M-15-158C-18-176-14-192 0-192S18-176 15-158','#e2b04a',1.8)+L('M-15-158C-18-176-14-192 0-192S18-176 15-158','#fff3c4',.8,'stroke-dasharray=".1 2.6"')+(o.star?[[0,-199],[-31,-112],[31,-112]].map(p=>`<path d="M${p[0]} ${p[1]-5}v10M${p[0]-5} ${p[1]}h10M${p[0]-3.2} ${p[1]-3.2}l6.400 6.400M${p[0]+3.200} ${p[1]-3.200}l-6.400 6.400" stroke="#ffe28a" stroke-width="1.300"/>`).join(''):'')
+:F('M0-202C-24-202-22-176-17-166-16-178-12-186 0-187S16-178 17-166C22-176 24-202 0-202Z',hair,`stroke="${hd}" stroke-width="1"`)+both(L('M-1-200c-10 1-17 8-18 24M-1-197c-9 1-14 7-16 18M-2-193.500c-7 1-11 5-13 11',hl,.9)+L('M-1-198.500c-10 1-15 7-17 22M-1.500-195c-8 1-13 6-15 15',hd,.8))}
+${o.beard?F('M-15-164C-12-146-7-133 0-130 7-133 12-146 15-164 11-157 7-156 0-157-7-156-11-157-15-164Z',o.beard,`stroke="${mix(o.beard,D,.5)}" stroke-width=".9"`)+both(L('M-12-156c2 9 5 17 9 22M-9-154c2 8 4 14 7 18M-5-150c1 6 2 10 4 14',mix(o.beard,W,.4),.8)+L('M-10.500-155c2 9 5 16 8 20M-3-150c0 6 1 11 2 16',mix(o.beard,D,.45),.7)+F('M0-159.500c-4-1.500-8 0-11 4 4 0 8-.5 11-2Z',o.beard)):''}
+${F('M-4-155.500q2-1.800 4-.8 2-1 4 .8-4 3.500-8 0Z','#a83a2c')}${L('M-4.500-155.300q4.500 1.300 9 0','#6b1d18',.7)}
+${o.extra||''}</g>`};
+const CHRIST={robe:'#8c1f2b',mantle:'#28508a',halo:1,cross:1,beard:'#4c2c1a',arms:'give',book:1};
+const MAN={robe:'#4f7a5b',beard:'#3d2214'};
+/* Any flat field of these colors also gets its texture: mosaic, grass, marble floor, earth, stone, wood, leaves */
+const TEX={'url(#gold)':'tess','#6d7a38':'grass','#7d8a4a':'grass','#8a5a33':'floor','#3a0913':'floor','#80562f':'soil','#633f20':'soil','#7a5a34':'soil','#5e4224':'soil','#6b4a2a':'floor','#8b8d8c':'stone','#4a2c14':'wood','#5a3719':'wood','#c69a5e':'damask','#6e1526':'damask','#3f6a2c':'leaves','#9a9c94':''};
+const texture=b=>b.replace(/<path d="([^"]+)" fill="([^"]+)"( opacity="[^"]+")?\/>/g,(m,d,f)=>TEX[f]?m+`<path d="${d}" fill="url(#tx-${TEX[f]})"/>`:m);
+const svg=(label,body,h=400)=>`<svg class="wide" viewBox="0 0 640 ${h}" role="img" aria-label="${label}"><defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9dc8c"/><stop offset=".55" stop-color="#e6b552"/><stop offset="1" stop-color="#c98f32"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#fff7d0"/><stop offset=".5" stop-color="#ffe28a" stop-opacity=".6"/><stop offset="1" stop-color="#ffd35c" stop-opacity="0"/></radialGradient></defs>${texture(body)}
+<path d="M0 0h640v12H0ZM0 ${h-12}h640v12H0Z" fill="url(#tx-orn)"/><path d="M0 12h12v${h-24}H0ZM628 12h12v${h-24}h-12Z" fill="url(#tx-ornv)"/><path d="M12.500 12.500h615v${h-25}h-615Z" fill="none" stroke="#3a0913" stroke-width="1.500"/></svg>`;
+const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-weight="700" font-size="22" fill="#4a0d18" ${o}>${t}</text>`;
+const cross=(x,y,s,c='#5a2f14')=>{const p='M-6 0V-110H6V0ZM-34-84H34v12H-34ZM-17-106h34v8h-34ZM-20-34l40 14v10l-40-14Z';return`<g transform="translate(${x} ${y}) scale(${s})"><path d="${p}" fill="${mix(c,'#120408',.5)}" stroke="${mix(c,'#120408',.6)}" stroke-width="2.500"/><path d="${p}" fill="${c}"/><path d="M-3-4V-68M3-10V-60M-30-80H-8M10-76H30M-13-103H13M-15-30l12 4M3-22l14 5" stroke="${mix(c,'#fff3d2',.45)}" stroke-width="1.300"/><circle cx="-28" cy="-78" r="1.800" fill="#d8d4cc"/><circle cx="28" cy="-78" r="1.800" fill="#d8d4cc"/><circle cy="-23" r="1.800" fill="#d8d4cc"/></g>`};
+const show=(id,v)=>{const e=$(id);if(e)e.style.opacity=v===true?1:v||0};
+const move=(id,x,y=0,s=1)=>{const e=$(id);if(e)e.style.transform=`translate(${x}px,${y}px) scale(${s})`};
+const g=(id,b)=>`<g class="mv" id="${id}">${b}</g>`;
+
+/* ================= SCENES =================
+   path:  stages in order, with a Next button      [label, headline, caption…]
+   pick:  choose any one                           [label, headline, caption…]
+   flip:  switches turned on and off               [label, …]
+   art(): the picture.  draw(s): s.step, s.on, s.val → pose the picture and return [headline, caption…] */
+const SCENE={
+/* ---------- 1 The Church: one vine through time ---------- */
+1:{path:[['c. 40','What church did Cornelius join?',['One, and you could find it','He met it in people he could name: the apostles\' teaching, the breaking of bread and the prayers. (Acts 2:42)']],
+['107','Ignatius writes to the churches',['Whole in every city','He is the first we know to call the Church "catholic," meaning whole, and he applies it to each church gathered around its bishop. (p. 31)']],
+['1054','East and West part ways',['A thousand years, then a break','There had been one communion with an agreed faith. Rome took on new teachings and new claims of authority. The date is customary; the drift was slow. (p. 26)']],
+['1517','The Reformation',['Many branches follow','Luther protests real abuses. Many separate bodies follow in time. (p. 26)']],
+['Today','Where is that first Church now?',['The East kept the same communion','Constantinople, Alexandria, Antioch, Jerusalem and others: the Orthodox say this is simply that historical Church. (p. 26)']],
+['Grafted in','How do you become part of it?',['You are joined, not self-planted','A branch doesn\'t start its own vine. You enter by baptism and chrismation and stay in communion with the faithful and their bishop. (pp. 21–22)']]],
+ art:()=>{const leaf=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0 0C2-8 7-9 8-15 12-13 15-16 19-19 20-14 26-15 30-14 28-9 34-6 36-3 30-1 31 4 28 8 23 6 20 9 15 12 14 7 7 8 0 0Z" fill="#4e7a35" stroke="#21401a" stroke-width="1"/><path d="M1-1Q16-6 33-3M10-3 9-12M17-5l3-11M12-3l3 12M20-4l7 10" stroke="#a9c97a" stroke-width="1" fill="none"/><path d="M14-4l1-8M23-4l5-8M16-3l3 8" stroke="#21401a" stroke-width=".7" fill="none"/></g>`;
+ const gr=(x,y)=>[[0,0],[11,0],[5,9],[16,9],[10,18]].map(p=>`<circle cx="${x+p[0]}" cy="${y+p[1]}" r="6.5" fill="#7a2145" stroke="#3d0b20" stroke-width="1"/><path d="M${x+p[0]-4} ${y+p[1]+1}a4.500 4.500 0 0 0 6 3" stroke="#b5527c" stroke-width="1" fill="none"/><circle cx="${x+p[0]-2}" cy="${y+p[1]-2}" r="1.8" fill="#d48aa8"/>`).join('');
+ const P=(id,d,w,c)=>`<path class="grow" id="${id}" d="${d}" pathLength="100" stroke="${c||'#6b4423'}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+ return svg('A vine growing through history, with branches leaving it',`<path d="M0 0h640v400H0Z" fill="url(#gold)"/><path d="M0 342c160-22 420-22 640 0v58H0Z" fill="#7a5a34"/><path d="M0 358c200-14 400-14 640 4v38H0Z" fill="#5e4224"/>
+${P('b1','M300 238C340 190 380 120 450 100S580 78 628 70',13,'#8a6239')}${P('b2','M446 100C490 60 540 40 628 28',6,'#a07a50')}${P('b3','M452 100C510 100 570 124 628 118',6,'#a07a50')}${P('b4','M470 97C520 118 570 156 628 160',5,'#a07a50')}
+${P('tr','M34 400C30 330 40 268 100 254S240 262 300 240 480 252 640 236',20)}${P('tr2','M30 400C26 330 36 264 98 250S238 257 298 236 480 247 640 231',1.6,'#c79a68')}${P('tr3','M37 400C33 332 45 272 102 257S242 266 302 244 480 256 640 240',1.4,'#2f1a0c')}${P('tr4','M41 400C38 334 48 277 104 261S242 270 303 248 480 259 640 243',1,'#c79a68')}
+${[[70,268,-30],[140,248,20],[190,262,-160],[236,250,-20]].map((l,i)=>g('l'+i,leaf(...l)+(i%2?gr(l[0]+4,l[1]+10):''))).join('')}
+${[[340,240,-30],[430,250,30],[520,244,-25],[590,244,20]].map((l,i)=>g('m'+i,leaf(...l)+(i%2?gr(l[0],l[1]+12):''))).join('')}
+${g('cor',fig(300,372,1.05,{robe:'#a3172c',mantle:'#f1e6cc'})+T(300,146,'Cornelius'))}${g('ign',fig(400,372,1.05,{robe:'#7a3a6b',beard:'#d8d0c0',hair:'#8a8378',halo:1,extra:'<path d="M-30-138C-12-120 12-120 30-138L26-124C12-108-4-106-8-108V-20H6V-106L-26-122Z" fill="#fff8e4" stroke="#8f7a4a" stroke-width="1.100"/><path d="M-27-134C-10-118 10-118 27-134M-6-104V-23M4-104V-23" stroke="#e2b04a" stroke-width="1.100" fill="none"/><path d="M-1-60v14M-6-55H4M-1-90v14M-6-85H4M-1-34v10M-5-30H3M-19-126l6 6M-13-127l-5 7M14-120l6-6M20-120l-6-6" stroke="#a3172c" stroke-width="2.200"/>'})+T(400,134,'Ignatius'))}${g('t1',T(520,300,'The East'))}${g('t2',T(362,96,'Rome'))}${g('t3',T(520,196,'Reformation'))}${g('t0',T(150,220,'One Church'))}
+${g('cut',`<path d="M0 0c-10-30-6-50 12-76" stroke="#6b4423" stroke-width="9" fill="none" stroke-linecap="round"/>`+g('dry',`<path d="M4-40c-16-8-24 2-30 10 14 4 24 0 30-10ZM8-62c14-10 24-2 30 6-12 6-22 4-30-6Z" fill="#a08a5c"/>`)+g('liv',leaf(4,-40,190)+leaf(8,-62,-20)+leaf(10,-76,-80)+gr(10,-50)))}`)},
+ draw:s=>{const p=[24,40,53,74,100,100][s.step],d=(i,v)=>{$(i).style.strokeDashoffset=100-v;$(i).style.opacity=v?1:0},k=s.step;['tr','tr2','tr3','tr4'].forEach(t=>d(t,p));d('b1',k<2?0:k==2?42:100);[ 'b2','b3','b4'].forEach(b=>d(b,k<3?0:k==3?45:100));
+ show('cor',k==0);show('ign',k==1);[0,1,2,3].forEach(i=>show('l'+i,i<[1,3,4,4,4,4][k]));show('m0',k>2);show('m1',k>2);show('m2',k>3);show('m3',k>3);show('t0',k>0);show('t1',k>3);show('t2',k>1);show('t3',k>3);
+ show('cut',k>3);k==5?move('cut',400,246):move('cut',250,372);show('dry',k<5);show('liv',k==5)}},
+
+/* ---------- 2 Grace: the shutters ---------- */
+2:{range:['Open the shutters',0,100,20],
+ art:()=>svg('A man in a dark room beside a shuttered window, with the sun outside',`<path d="M0 0h640v400H0Z" fill="#c69a5e"/><path d="M0 330h640v70H0Z" fill="#8a5a33"/><path d="M0 330h640M0 352h640M0 378h640M160 330 100 400M330 330v70M500 330l60 70" stroke="#6d4425" stroke-width="2"/>
+<path d="M60 60h170v190H60Z" fill="#9fcbe0"/><path d="M60 214c50-26 110-20 170-4v40H60Z" fill="#6f9b52"/><circle cx="145" cy="124" r="96" fill="url(#glow)"/><path d="M180 214v-26M176 200l4-14 4 14ZM196 216v-32M191 202l5-18 5 18ZM84 214v-24M80 202l4-14 4 14Z" stroke="#24421a" stroke-width="2" fill="#3f6a2c"/><circle cx="145" cy="124" r="46" fill="none" stroke="#ffd35c" stroke-width="12" stroke-dasharray="2.500 7.100"/><circle cx="145" cy="124" r="36" fill="#fff3b0" stroke="#e9a92f" stroke-width="3"/><circle cx="145" cy="124" r="29" fill="none" stroke="#f3c04e" stroke-width="1.300" stroke-dasharray="3 2"/>
+<path d="M250 60h378v26H250Z" fill="url(#tx-orn)" opacity=".8"/><path d="M500 120h84v110h-84Z" fill="#7b4a1c" stroke="#3a1d0a" stroke-width="2"/><path d="M507 127h70v96h-70Z" fill="#f0cc70"/><g clip-path="url(#cl2)">${fig(542,292,.72,CHRIST)}</g><clipPath id="cl2"><path d="M507 127h70v96h-70Z"/></clipPath><path d="M503 123h78v104h-78Z" fill="none" stroke="#e2b04a" stroke-width="1.500" stroke-dasharray="3 2"/>${g('beam','<path d="M60 60H230L640 330V400H270Z" fill="#fff1b0" opacity=".62"/>')}
+<path d="M456 330c-4-22-2-44 4-62" stroke="#4e7a35" stroke-width="0"/>
+${fig(430,372,1.15,{robe:'#4f7a5b',beard:'#3d2214',arms:'down'}).replace('<g ','<g id="mA" class="mv0" ')}${fig(430,372,1.15,{robe:'#4f7a5b',beard:'#3d2214',arms:'pray',halo:1}).replace('<g ','<g id="mB" class="mv0" ')}
+<path d="M548 326h56l-8 46h-40Z" fill="#a83a2c" stroke="#4a130d" stroke-width="1.500"/><path d="M544 322h64v9h-64Z" fill="#c9553f" stroke="#4a130d" stroke-width="1.200"/><path d="M553 346h46" stroke="#f1cf7c" stroke-width="4" stroke-dasharray="4 3"/><path d="M552 338h48M556 354h41" stroke="#4a130d" stroke-width="1"/>${g('plant','<path d="M0 0C-4-30 2-60 0-92" stroke="#3f6a2c" stroke-width="6" fill="none"/><path d="M0-34c-26-2-36-18-38-34 22 0 36 12 38 34ZM0-54c24-4 34-20 36-38-22 2-34 16-36 38ZM0-90c-14-10-14-26 0-40 14 14 14 30 0 40Z" fill="#4e7a35"/>')}
+<path id="dark" class="mv0" d="M0 0H640V400H0ZM60 60V250H230V60Z" fill="#150a1c" fill-rule="evenodd"/>
+<g id="shL" class="mv0" style="transform-origin:60px 0"><path d="M60 60h85v190H60Z" fill="#7b4a1c"/><path d="M70 72h65v74H70ZM70 164h65v74H70Z" fill="#935c28" stroke="#5a3413" stroke-width="3"/><path d="M78 80h49v58H78ZM78 172h49v58H78Z" fill="none" stroke="#d99a56" stroke-width="1"/><path d="M102 86l18 23-18 23-18-23ZM102 178l18 23-18 23-18-23Z" fill="#7b4a1c" stroke="#d99a56" stroke-width="1"/><circle cx="137" cy="156" r="3.500" fill="#e2b04a"/></g><g id="shR" class="mv0" style="transform-origin:230px 0"><path d="M145 60h85v190h-85Z" fill="#7b4a1c"/><path d="M155 72h65v74h-65ZM155 164h65v74h-65Z" fill="#935c28" stroke="#5a3413" stroke-width="3"/></g>
+<path d="M52 52h186v206H52ZM60 60v190h170V60Z" fill="#5a3413" fill-rule="evenodd"/>`),
+ draw:s=>{const v=s.val/100;show('beam',v);$('dark').style.opacity=.82*(1-v);['shL','shR'].forEach(i=>$(i).style.transform=`scaleX(${1-v*.88})`);show('mB',Math.max(0,v*1.6-.6));show('mA',1-Math.max(0,v*1.6-.6));$('plant').style.transform=`translate(576px,328px) scale(${.35+v*.65})`;
+ return v<.05?['The room is dark',['The sun hasn\'t changed','It isn\'t angry and it hasn\'t gone out. The light just can\'t reach him. Sin is like that: it shuts us in. (pp. 56–58)']]:v<.5?['A little light gets in',['He opened it, but he didn\'t make the light','Prayer, repentance and obedience don\'t earn grace. They open us to it. (p. 56)']]:v<.95?['The room fills',['The light does real work','It warms, it shows, it makes things grow. Grace is that kind of real: God\'s own life, not just His opinion of us. (pp. 52–53)']]:['Wide open',['More grace, more human','He doesn\'t turn into the sun. He becomes what a man was made to be, by sharing a life that isn\'t his own. (pp. 50, 59)']]}},
+
+/* ---------- 3 Salvation: the buried treasure ---------- */
+3:{path:[['He hears','Someone tells him where treasure is buried'],['He travels','He makes the journey'],['He digs','He breaks the ground'],['He finds','He opens the chest']],flip:[['shovel','Throw away the shovel','Give the shovel back']],
+ art:()=>svg('A man looking for treasure buried in a field',`<path d="M0 0h640v400H0Z" fill="url(#gold)"/><path d="M0 210C90 150 180 170 260 200S480 160 640 196v80H0Z" fill="#c9a04c"/><path d="M0 250c200-16 440-16 640 0v150H0Z" fill="#6d7a38"/><path d="M0 268c200-14 440-14 640 0v132H0Z" fill="#80562f"/><path d="M0 330c200-10 440-6 640 6v64H0Z" fill="#633f20"/>
+${[[60,300],[150,360],[250,310],[330,372],[600,300],[400,300]].map(p=>`<ellipse cx="${p[0]}" cy="${p[1]}" rx="13" ry="8" fill="#a37a4c"/>`).join('')}
+<path d="M42 262C160 248 300 262 440 256" stroke="#f3dca0" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round" fill="none"/>
+<path d="M20 206c14-30 24-30 38 0ZM590 198c10-24 18-24 28 0Z" fill="#a88437"/><path d="M96 196v-30M92 180l4-18 4 18ZM112 198v-40M106 182l6-26 6 26ZM470 182v-34M465 168l5-22 5 22Z" stroke="#2f4a20" stroke-width="2" fill="#4e7a35"/>${g('hole','<path d="M446 252h140l-14 118H462Z" fill="#3a2412"/>')}${g('shine','<circle cx="516" cy="318" r="130" fill="url(#glow)"/>')}
+${g('chest','<path d="M478 320h78v44h-78Z" fill="#8c1f2b"/><path d="M478 336h78M478 350h78" stroke="#4a0d18" stroke-width="1.200"/><path d="M478 320h78v8h-78ZM510 320h14v44h-14ZM478 320h6v44h-6ZM550 320h6v44h-6ZM478 359h78v5h-78Z" fill="#e2b04a" stroke="#6b4312" stroke-width=".8"/><path d="M487 324h60" stroke="#6b4312" stroke-width="2.400" stroke-dasharray=".1 6" stroke-linecap="round"/><path d="M512 332h10v13h-10Z" fill="#fff0b3" stroke="#6b4312"/><circle cx="517" cy="337" r="1.800" fill="#3a0913"/><path d="M516.300 338h1.400v4h-1.400Z" fill="#3a0913"/>'+g('coins','<path d="M480 320c4-22 70-22 74 0Z" fill="#ffdf7e"/><circle cx="496" cy="312" r="7" fill="#fff0b3"/><circle cx="518" cy="306" r="8" fill="#ffe89a"/><circle cx="538" cy="313" r="7" fill="#fff0b3"/><g fill="none" stroke="#a8791f" stroke-width="1"><circle cx="496" cy="312" r="7"/><circle cx="518" cy="306" r="8"/><circle cx="538" cy="313" r="7"/><circle cx="518" cy="306" r="5"/><path d="M518 302v8M514 306h8M496 309v6M538 310v6M486 317h8M506 317h9M526 317h8"/></g><path d="M506 300l4 5-4 5-4-5Z" fill="#c4304a" stroke="#5a0d18"/><path d="M528 302l4 4-4 5-4-5Z" fill="#3f8a6a" stroke="#123d2a"/>')+g('lid','<path d="M476 320c0-32 82-32 82 0Z" fill="#a3172c"/><path d="M482 312c6-14 64-14 70 0M488 303c10-8 48-8 58 0" stroke="#4a0d18" stroke-width="1.200" fill="none"/><path d="M510 296h14v24h-14ZM476 313h82v7h-82Z" fill="#e2b04a" stroke="#6b4312" stroke-width=".8"/><path d="M481 316.500h74" stroke="#6b4312" stroke-width="2.400" stroke-dasharray=".1 6" stroke-linecap="round"/>'))}
+${g('soil','<path d="M440 256c50-8 100-8 150 0v62c-50 6-100 6-150 0Z" fill="#80562f"/><path d="M440 256c50-8 100-8 150 0v10c-50-8-100-8-150 0Z" fill="#6d7a38"/><ellipse cx="480" cy="290" rx="12" ry="7" fill="#a37a4c"/><ellipse cx="548" cy="300" rx="12" ry="7" fill="#a37a4c"/>')}
+${g('heap','<path d="M396 256c10-34 40-34 52 0Z" fill="#80562f"/>')}
+${g('walk',fig(0,0,1,{robe:'#28508a',beard:'#3d2214',arms:'give',extra:g('spade','<path d="M74-150V-20" stroke="#7b4a1c" stroke-width="6"/><path d="M64-24h20v20q-10 14-20 0Z" fill="#9aa4a8"/>')}))}`),
+ draw:s=>{const k=s.step,no=s.on.shovel,dug=k>1&&!no,open=k==3&&!no;move('walk',[70,360,372,360][k],258);show('hole',dug);show('soil',!dug);show('heap',dug);show('chest',dug);show('shine',open);show('coins',open);$('lid').style.transform=open?'translate(-30px,-22px) rotate(-14deg)':'none';$('lid').style.transformOrigin='478px 320px';show('spade',!no);
+ if(no)return[k>1?'He stands on top of it':'He sets out empty-handed',['The gift is still there','The digging never made anyone rich. But if you throw the shovel away because some people brag about digging, you never reach the treasure. (p. 93)']];
+ return[SCENE[3].path[k][1],[['Is he rich yet? No.','Hearing is where it starts, and it matters. Faith comes first. But he hasn\'t got the treasure. (pp. 92–93)'],['Is he rich yet? No.','Nobody gets rich by walking. Still, he won\'t get there without it.'],['Is he rich yet? No.','Prayer, fasting, humility and love are the digging. They are needed, but they aren\'t what makes him rich.'],['Now he is rich.','Not from walking or digging, but from the treasure. Grace is the treasure: God\'s own life, received and lived in. (p. 93)']][k]]}},
+
+/* ---------- 5 Tradition: the tapestry ---------- */
+5:{flip:[['a','Scripture'],['b','The Liturgy'],['c','The Councils'],['d','The Fathers'],['e','Lives of the saints'],['f','Icons and hymns']],act:[['only','Keep only Scripture'],['all','Weave it back']],verb:'Tap a thread to pull it out',
+ info:{a:['Scripture','The most honored written part. It was written in the Church, by the Church and for the Church. (p. 138)'],b:['The Liturgy','Much of it is older than the New Testament books, and it shaped them. (p. 138)'],c:['The Councils','They guarded what was already believed, and councils of bishops settled the list of New Testament books. (pp. 138–139)'],d:['The Fathers','Witnesses to how the first Christians read and lived the faith. (p. 138)'],e:['Lives of the saints','The faith seen in people who actually lived it. (p. 138)'],f:['Icons and hymns','The same faith, sung and painted. (p. 138)']},
+ art:()=>{const C={a:'#e9cf8f',b:'#7c1c28',c:'#254672',d:'#46684f',e:'#69345c',f:'#a35b2b'},X=4,Y=4.6,out={};
+ /* what color the picture has at x,y; null = plain cloth */
+ const pic=(x,y)=>{const dx=x-320,ax=Math.abs(dx),R=Math.hypot(dx,y-165),at=Math.atan2(y-165,dx);
+  if(x<46||x>594||y<44||y>358){const u=Math.abs((x+600)%24-12)+Math.abs((y+600)%24-12);return u<4?'#fff3c4':u<9?'#e2b04a':u<11?'#1f3f66':'#8c1426'}
+  if(x<52||x>588||y<50||y>352)return'#e2b04a';
+  const cr=(ax<9&&y>58&&y<304)||(ax<25&&y>80&&y<90)||(ax<70&&y>122&&y<140)||(ax<33&&Math.abs(y-240-dx*.32)<5.500);
+  if(cr)return(ax<3&&y>62)||(y>128&&y<133&&ax<66)?'#fff6cf':'#f0b93c';
+  if((ax<13&&y>54&&y<306)||(ax<30&&y>76&&y<94)||(ax<75&&y>117&&y<145)||(ax<38&&Math.abs(y-240-dx*.32)<9.500))return'#3a1408';
+  if(y>352-(Math.max(0,90-ax*.62))){const k=Math.hypot(dx,(y-334)*1.100);if(k<9)return ax>2&&ax<6&&y>329&&y<334?'#1b0a06':'#f4ead2';if(k<16)return'#1b0a06';return(x*1.700+y*3)%26<8?'#a87a46':'#6b4423'}
+  if(R<92)return Math.cos(at*16)>.72?'#f0cc70':R>74&&R<79?'#dcecf3':'#1d3c66';if(R<97)return'#fff3c4';if(R<104)return Math.sin(at*36)>0?'#8c1426':'#e2b04a';if(R<108)return'#fff3c4';
+  const S=Math.hypot(x-120,y-104),M=Math.hypot(x-520,y-104);if(S<19)return'#ffd45c';if(S<31&&Math.cos(Math.atan2(y-104,x-120)*10)>.3)return'#f0a030';if(M<24&&Math.hypot(x-511,y-99)>19)return'#e8eef2';
+  if(ax>96&&ax<256){const b=Math.floor(ax/40),tw=b%2,top=(tw?238:264)-((ax/8|0)%2?7:0);if(y>top){if(ax%40>15&&ax%40<25&&y>top+20&&y<top+38)return'#2a1012';return y<top+14?'#a3172c':(y|0)%14<4?'#b98a4e':'#e0bd84'}}
+  if((x*7+y*13)%211<5&&y<230)return'#ffe9a6';return null};
+ let i=0;for(let y=26;y<380;y+=Y){const k='abcdef'[i++%6];let c0=null,x0=24;const put=(x1,c)=>{const key=c||C[k];(out[k]=out[k]||{})[key]=(out[k][key]||'')+`M${x0} ${y.toFixed(1)}H${x1}`};
+  for(let x=24;x<=616;x+=X){const c=x>=616?'end':pic(x+2,y);if(x==24)c0=c;else if(c!==c0){put(x,c0);x0=x;c0=c}}}
+ return svg('A woven tapestry of the Cross, made of six threads',`<path d="M0 0h640v400H0Z" fill="#1d0a0c"/>${Array.from({length:99},(_,n)=>`<path d="M${26+n*6} 18V384" stroke="#8d7a5c" stroke-width=".8"/>`).join('')}${Object.keys(out).map(k=>g('th'+k,Object.entries(out[k]).map(([c,d])=>`<path d="${d}" stroke="${c}" stroke-width="4.200" stroke-dasharray="3.500 .5"/>`).join(''))).join('')}<path d="M14 13h612v11H14Z" fill="url(#tx-brass)" stroke="#5a3413"/>${Array.from({length:50},(_,n)=>`<path d="M${26+n*12} 380v10" stroke="#e2b04a" stroke-width="3" stroke-dasharray="1.500 1"/>`).join('')}`)},
+ draw:s=>{const out='abcdef'.split('').filter(k=>s.on[k]);'abcdef'.split('').forEach(k=>{show('th'+k,!s.on[k]);move('th'+k,s.on[k]?160:0)});const n=out.length,I=SCENE[5].info;
+ if(!n)return['One cloth, six threads',['Scripture is in the cloth','Orthodoxy doesn\'t set the Bible against Tradition, or add Tradition to the Bible. The Bible is the brightest thread in it. (pp. 138, 143)']];
+ if(n==5&&!s.on.a)return['Only Scripture is left',['Every word is still true, but the picture is hard to make out','It was woven to be read with the rest. Alone, each reader has to guess at the missing parts. (p. 136)'] ];
+ if(n==6)return['Nothing left but the frame',['No cloth at all','']];const l=s.last&&s.on[s.last]?s.last:out[n-1];return[n==1?'One thread gone':n+' threads gone',[I[l][0]+' pulled out',I[l][1]]]}},
+
+/* ---------- 6 The Eucharist: one table ---------- */
+6:{pick:[['A memory','We look back at something long past'],['A repeat','The sacrifice happens again each time'],['Made present','Every Liturgy comes to the one sacrifice']],
+ art:()=>{const P=[['160',{robe:'#8c1f2b',beard:'#3d2214'}],['400',{robe:'#7a3a6b',beard:'#8a8378',hair:'#8a8378'}],['1000',{robe:'#4f7a5b',veil:'#28508a'}],['Today',{robe:'#28508a',beard:'#3d2214'}]];
+ return svg('Christians from four centuries and the Cross',`<path d="M0 0h640v400H0Z" fill="url(#gold)"/><path d="M0 330c200-20 440-20 640 0v70H0Z" fill="#8a5a33"/>
+${g('lines','<path d="M92 176C150 120 190 120 226 180M92 170C190 80 290 80 340 180M92 166C240 40 400 50 454 180M92 160C280 0 500 20 568 180" stroke="#6b2a1c" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round" fill="none"/>')}
+${g('halo6','<circle cx="320" cy="170" r="210" fill="url(#glow)"/>')}${g('big','<path d="M-60 0c16-34 104-34 120 0Z" fill="#6b4a2a"/>'+cross(0,-20,1.35))}
+${P.map((p,i)=>g('q'+i,fig(0,0,.82,{...p[1],arms:'pray'})+g('c'+i,cross(0,-190,.72,'#7a1f1c'))+T(0,42,p[0],'fill="#fff0c8"').replace('#4a0d18','#fff0c8'))).join('')}
+${g('table','<path d="M244 286h152v16H244Z" fill="#f1cf7c" stroke="#6b4312" stroke-width="1.500"/><path d="M252 302h136v62H252Z" fill="#8c1f2b"/><path d="M252 302h136v62H252Z" fill="url(#tx-brocade)"/><path d="M296 304h48v58h-48Z" fill="#6d1021" stroke="#f1cf7c" stroke-width="1.500"/><path d="M252 362h136" stroke="#e2b04a" stroke-width="5" stroke-dasharray="1.500 2.200"/><path d="M246 294h148" stroke="#8c1426" stroke-width="4" stroke-dasharray=".1 7" stroke-linecap="round"/><path d="M320 312v40M304 326h32" stroke="#f1cf7c" stroke-width="5"/><path d="M302 238h36c0 22-8 30-18 30s-18-8-18-30ZM317 266h6v14h-6ZM306 280h28v6h-28Z" fill="#fff0b3" stroke="#8f6420" stroke-width="1.500"/><path d="M305 250h30M308 258h24M320 243v12M316 247h8" stroke="#a8791f" stroke-width="1.200"/><circle cx="310" cy="254" r="1.800" fill="#c4304a"/><circle cx="330" cy="254" r="1.800" fill="#3f8a6a"/><circle cx="320" cy="273" r="3" fill="#c4304a" stroke="#8f6420"/><path d="M308 283h24" stroke="#a8791f" stroke-width="1.500" stroke-dasharray="1.500 2"/><ellipse cx="320" cy="238" rx="18" ry="4.5" fill="#7a1230"/>')}`)},
+ draw:s=>{const k=s.step;show('lines',k==0);show('halo6',k==2);show('table',k==2);show('big',k!=1);k==2?move('big',320,232,1):move('big',72,322,.72);
+ [0,1,2,3].forEach(i=>{k==2?move('q'+i,[70,176,464,570][i],342):move('q'+i,[226,340,454,568][i],342);show('c'+i,k==1)});
+ return[SCENE[6].pick[k][1],[['Common among evangelicals today','The bread and cup help us think about the Cross, which stays in the past. It guards something true: Christ died once. (p. 185)'],['What the Reformers feared','If each Mass were a new sacrifice, the Cross wouldn\'t be enough. Orthodoxy rejects this too. (pp. 175, 183)'],['What the Orthodox believe','One Cross, one Supper, never repeated. In the Liturgy we are brought to it, with Christians of every age, and receive Christ\'s true Body and Blood. (pp. 175–176)']][k]]}},
+
+/* ---------- 7 The Priesthood: whose ministry is it? ---------- */
+7:{pick:[['The people','Every baptized Christian'],['The deacon','The deacon serves'],['The priest','The priest offers'],['The bishop','The bishop watches over']],flip:[['no','Take Christ away','Bring Christ back']],
+ art:()=>{const beam=(i,x)=>g('r'+i,`<path d="M306 92 ${x-52} 380h104L334 92Z" fill="#fff3b8" opacity=".8"/>`);const st='<path d="M-9-140-13-10h10L0-128 3-10h10L9-140Z" fill="#f4e6b8"/><path d="M-10-100h8M2-100h8M-11-60h8M3-60h8" stroke="#a3172c" stroke-width="3"/>';
+ return svg('Christ above, with the people, a deacon, a priest and a bishop below',`<path d="M0 0h640v400H0Z" fill="url(#gold)"/><path d="M0 344c200-12 440-12 640 0v56H0Z" fill="#8a5a33"/>${beam(0,90)}${beam(1,250)}${beam(2,390)}${beam(3,540)}
+${g('lord','<circle cx="320" cy="82" r="76" fill="#28508a"/><circle cx="320" cy="82" r="68" fill="#5f8bab"/><circle cx="320" cy="82" r="56" fill="none" stroke="#dcecf3" stroke-width="16" stroke-dasharray="1 6.330" opacity=".7"/><g clip-path="url(#cl7)">'+fig(320,236,.95,{...CHRIST,arms:'pray'})+'</g><clipPath id="cl7"><circle cx="320" cy="82" r="68"/></clipPath><circle cx="320" cy="82" r="72" fill="none" stroke="#6d1021" stroke-width="9"/><circle cx="320" cy="82" r="72" fill="none" stroke="#f1cf7c" stroke-width="3.500" stroke-dasharray=".1 8.200" stroke-linecap="round"/><circle cx="320" cy="82" r="76.500" fill="none" stroke="#e2b04a" stroke-width="1.500"/><circle cx="320" cy="82" r="67.500" fill="none" stroke="#e2b04a" stroke-width="1.500"/>')}
+${g('f0',fig(58,374,.72,{robe:'#4f7a5b',veil:'#7a3a6b'})+fig(126,374,.72,{robe:'#28508a',beard:'#3d2214'})+fig(92,384,.72,{robe:'#b8662f',arms:'pray'}))}
+${g('f1',fig(250,380,.9,{robe:'#f1e6cc',beard:'#3d2214',extra:'<path d="M-20-142-30-4h12L-10-140Z" fill="#a3172c"/><path d="M-23-100h8M-25-60h9" stroke="#ffe28a" stroke-width="3"/>'}))}
+${g('f2',fig(390,380,.9,{robe:'#a3172c',beard:'#6b5a4a',hair:'#6b5a4a',extra:st}))}
+${g('f3',fig(540,380,.94,{robe:'#7a3a6b',beard:'#d8d0c0',hair:'#d8d0c0',extra:'<path d="M-22-187C-32-208-22-232 0-234 22-232 32-208 22-187 8-182-8-182-22-187Z" fill="#8c1426" stroke="#3a0913" stroke-width="1.200"/><path d="M-10-184C-16-206-10-226 0-233 10-226 16-206 10-184" stroke="#e2b04a" stroke-width="2.200" fill="none"/><path d="M-23-196C-8-190 8-190 23-196L22-187C8-182-8-182-22-187Z" fill="#e2b04a" stroke="#6b4312" stroke-width=".8"/><path d="M-18-189C-6-185.500 6-185.500 18-189" stroke="#1f3f66" stroke-width="3.400" stroke-dasharray=".1 6" stroke-linecap="round" fill="none"/><circle cy="-208" r="6" fill="#28508a" stroke="#ffe7a0" stroke-width="1.300"/><path d="M0-212v8M-3.500-209h7M0-243v10M-4-239h8" stroke="#ffe7a0" stroke-width="1.700"/><circle cx="-19" cy="-207" r="1.800" fill="#fff"/><circle cx="19" cy="-207" r="1.800" fill="#fff"/><path d="M-30-138C-12-120 12-120 30-138L26-124C12-108-4-106-8-108V-20H6V-106L-26-122Z" fill="#fff8e4" stroke="#8f7a4a" stroke-width="1.100"/><path d="M-27-134C-10-118 10-118 27-134M-6-104V-23M4-104V-23" stroke="#e2b04a" stroke-width="1.100" fill="none"/><path d="M-1-60v14M-6-55H4M-1-90v14M-6-85H4M-1-34v10M-5-30H3M-19-126l6 6M-13-127l-5 7M14-120l6-6M20-120l-6-6" stroke="#a3172c" stroke-width="2.200"/><path d="M-6-60H4M-1-66v12M-6-32H4M-1-38v12" stroke="#a3172c" stroke-width="3"/>'}))}`)},
+ draw:s=>{const k=s.step,no=s.on.no;show('lord',!no);[0,1,2,3].forEach(i=>{show('r'+i,!no&&i==k);show('f'+i,i==k?(no?.75:1):(no?.3:.5))});
+ if(no)return['Without Christ',['A title and a job','None of these four has anything of his own to give. If the Church is only an organization, ordination can only be a hiring. (pp. 195–196)']];
+ return[SCENE[7].pick[k][1],[['Christ is the one Priest','At baptism and chrismation all His people share in His priesthood. They offer their whole lives and join in offering the Eucharist. (pp. 207–208)'],['Christ is the Servant','"Not to be served, but to serve" (Mark 10:45). The deacon carries grace from the altar to the people, above all to the sick and the poor. (pp. 201–202)'],['Christ is the High Priest','The priest lends his tongue and hands. Christ is always the one who really celebrates. (pp. 200, 202)'],['Christ is the Overseer','Peter calls Him the Shepherd and Overseer of your souls. The bishop guards the faith, keeps unity and ordains. (pp. 198, 202)']][k]]}},
+
+/* ---------- 8 Confession: courtroom to hospital ---------- */
+8:{flip:[['j','The judge'],['c','The crime'],['o','The official'],['s','The sentence'],['p','The accused']],act:[['all8','Turn them all'],['none','Back to court']],verb:'Tap each one to see what it becomes',
+ info:{j:['The judge becomes the Physician','You face Christ. He is the one who hears your confession. (p. 218)','You face a judge. You are there to be sentenced or let off.'],c:['The crime becomes a wound','Sin isn\'t mainly a broken rule. It is sickness, and you show it so it can heal. (pp. 231–234)','The charge is read out. Its guilt has to be answered for.'],o:['The official becomes a witness','The priest stands beside you, not over you. God forgives through him, not by him, and he goes to confession too. (pp. 218–223)','He pronounces the judgment and hands down the sentence.'],s:['The sentence becomes a prescription','A penance is matched to the person: something humbling for pride, acts of kindness for anger. (p. 219)','A penalty to be paid before you are clear.'],p:['The accused becomes a son','The book compares it to coming home from college. You leave free and give thanks. (pp. 218, 233)','He stands alone in the dock.']},
+ art:()=>svg('A courtroom that turns into a place of healing, piece by piece',`<path d="M0 0h640v400H0Z" fill="#8b8d8c"/><path d="M0 60h640M0 120h640M0 180h640M0 240h640M80 0v60M240 0v60M400 0v60M560 0v60M160 60v60M320 60v60M480 60v60M80 120v60M240 120v60M400 120v60M560 120v60M160 180v60M480 180v60" stroke="#5f6261" stroke-width="2.5"/><path d="M0 62h640M0 122h640M0 182h640M0 242h640" stroke="#b9bcba" stroke-width="1"/>${g('bg8','<path d="M0 0h640v400H0Z" fill="url(#gold)"/><path d="M40 330V120a70 70 0 0 1 140 0V330ZM460 330V120a70 70 0 0 1 140 0V330Z" fill="#e9c062"/><path d="M40 330V120a70 70 0 0 1 140 0V330M460 330V120a70 70 0 0 1 140 0V330" fill="none" stroke="#8c1426" stroke-width="7"/><path d="M40 330V120a70 70 0 0 1 140 0V330M460 330V120a70 70 0 0 1 140 0V330" fill="none" stroke="#ffe7a0" stroke-width="3" stroke-dasharray=".1 9" stroke-linecap="round"/><path d="M530 176v112M492 212h76" stroke="#8c1426" stroke-width="9"/><path d="M530 176v112M492 212h76" stroke="#ffe7a0" stroke-width="2" stroke-dasharray=".1 6" stroke-linecap="round"/>')}<path d="M0 326h640v74H0Z" fill="#6b4a2a"/>
+<g data-x="j">${g('jA','<path d="M232 160h176v170H232Z" fill="#4a2c14"/><path d="M222 150h196v18H222Z" fill="#633d1d"/>'+fig(320,264,.95,{robe:'#1f1a1c',hair:'#d8d4cc'})+'<path d="M232 170h176v150H232Z" fill="#4a2c14"/><path d="M222 156h196v18H222Z" fill="#633d1d"/><path d="M320 194v66M286 206h68M286 206l-14 34h28ZM354 206l-14 34h28Z" stroke="#c9a04c" stroke-width="3" fill="none"/><path d="M272 240q14 10 28 0ZM340 240q14 10 28 0ZM312 260h16l5 8h-26Z" fill="#c9a04c" stroke="#5a3413"/><circle cx="320" cy="190" r="4" fill="#ffe7a0"/><path d="M242 182h30v126h-30ZM368 182h30v126h-30Z" fill="none" stroke="#a36b34" stroke-width="1.500"/><path d="M257 188l10 57-10 57-10-57ZM383 188l10 57-10 57-10-57Z" fill="none" stroke="#a36b34" stroke-width="1.200"/><path d="M226 161h188" stroke="#d99a56" stroke-width="3" stroke-dasharray="6 3"/>')}${g('jB','<path d="M236 326V110C236 40 404 40 404 110V326Z" fill="#7b4a1c"/><path d="M246 320V112C246 54 394 54 394 112V320Z" fill="#f3cf72"/><path d="M246 320V112C246 54 394 54 394 112V320Z" fill="url(#tx-tess)"/><path d="M241 322V111C241 47 399 47 399 111V322" stroke="#e2b04a" stroke-width="3" stroke-dasharray=".1 7" stroke-linecap="round" fill="none"/>'+fig(316,314,1.12,CHRIST))}</g>
+<g data-x="o">${g('oA',fig(500,372,1,{robe:'#33292b',hair:'#6b5a4a',arms:'give'})+'<path d="M534 244h22v12h-22ZM542 256h6v34h-6Z" fill="#7b4a1c"/>')}${g('oB',fig(214,382,1,{robe:'#2c2a3a',beard:'#8a8378',hair:'#8a8378',extra:'<path d="M-9-140-13-10h10L0-128 3-10h10L9-140Z" fill="#e2b04a"/>'}))}</g>
+<g data-x="p">${g('pA',fig(120,372,1,{robe:'#7d7a70',beard:'#3d2214'})+'<path d="M64 278h112v96H64Z" fill="#4a2c14"/><path d="M56 268h128v14H56Z" fill="#633d1d"/><path d="M84 282v92M106 282v92M134 282v92M156 282v92" stroke="#633d1d" stroke-width="6"/><path d="M60 275h120" stroke="#d99a56" stroke-width="2" stroke-dasharray="5 3"/><path d="M95 290v76M120 290v76M145 290v76" stroke="#a36b34" stroke-width="1.200"/>')}${g('pB',fig(120,382,1,{robe:'#28508a',beard:'#3d2214',arms:'pray'}))}</g>
+<g data-x="c">${g('cA','<path d="M28 30h96v116H28Z" fill="#f2ead6" stroke="#4a4a48" stroke-width="3"/><path d="M42 74h68M42 90h68M42 106h50M42 122h60" stroke="#7a776e" stroke-width="4"/>'+T(76,60,'Charge','font-size="17"').replace('font-size="22"',''))}${g('cB','<circle cx="76" cy="88" r="56" fill="#fbf3df" stroke="#6d1021" stroke-width="7"/><circle cx="76" cy="88" r="56" fill="none" stroke="#ffe7a0" stroke-width="3" stroke-dasharray=".1 7.040" stroke-linecap="round"/><path d="M76 40v10M76 126v10M28 88h8M116 88h8M42 54l7 7M103 115l7 7M110 54l-7 7M49 115l-7 7" stroke="#d9a441" stroke-width="2.500"/><path d="M76 122C36 96 40 58 62 58c8 0 13 6 14 12 1-6 6-12 14-12 22 0 26 38-14 64Z" fill="#b5342f"/><path d="M58 74l18 14-10 8 16 14" stroke="#4a0d18" stroke-width="4" fill="none"/><path d="M50 104l52-32" stroke="#fff" stroke-width="13"/><path d="M50 104l52-32" stroke="#b9ab8c" stroke-width="12" stroke-dasharray=".8 3"/><path d="M47 99l52-32M53 109l52-32" stroke="#8f7a4a" stroke-width="1"/><path d="M50 70c2-6 7-9 12-8" stroke="#ff9f92" stroke-width="2.500" fill="none"/>')}</g>
+<g data-x="s">${g('sA','<path d="M500 36h112v80H500Z" fill="#f2ead6" stroke="#4a4a48" stroke-width="3"/>'+T(556,70,'Penalty','font-size="17"').replace('font-size="22"','')+'<path d="M518 86h76M518 100h50" stroke="#7a776e" stroke-width="4"/>')}${g('sB','<circle cx="556" cy="84" r="58" fill="#fbf3df" stroke="#6d1021" stroke-width="7"/><circle cx="556" cy="84" r="58" fill="none" stroke="#ffe7a0" stroke-width="3" stroke-dasharray=".1 7.020" stroke-linecap="round"/><path d="M534 62h44v8h-44Z" fill="#7b4a1c"/><path d="M536 70h40c8 12 8 40 0 52h-40c-8-12-8-40 0-52Z" fill="#4f7a5b" stroke="#1f3a28" stroke-width="1.500"/><path d="M534 76h44M532 114h48" stroke="#e2b04a" stroke-width="3" stroke-dasharray="2 1.500"/><path d="M537 82c-3 8-3 20 0 28" stroke="#b5dcc0" stroke-width="2.500" fill="none"/><path d="M556 84v24M544 96h24" stroke="#fff" stroke-width="6"/><path d="M590 56c-8 10-8 30-6 46M590 56c-6 0-8 4-7 9M588 70c5-3 6-7 5-11M585 84c6-2 8-6 8-11" stroke="#3f6a2c" stroke-width="2" fill="none"/>')}</g>`),
+ draw:s=>{const K='jcosp'.split('');K.forEach(k=>{show(k+'A',!s.on[k]);show(k+'B',!!s.on[k])});const n=K.filter(k=>s.on[k]).length;show('bg8',n/5);if(n==5&&s.last!=='x5')s.full=1;
+ if(!n&&!s.last)return['A courtroom',['Is this what you picture?','Many people think of confession as a trial: charges, a verdict and a penalty.']];const I=SCENE[8].info[s.last];
+ if(n==5)return['A hospital',['Same sins, a completely different room','You came to be healed. Christ is the Physician, the priest is His assistant, and you go home well.']];
+ return I?[n+' of 5 turned',s.on[s.last]?[I[0],I[1]]:[SCENE[8].flip.find(f=>f[0]==s.last)[1],I[2]]]:['A courtroom',['Back where we started','']]}},
+
+/* ---------- 9 Icons: where does the honor go? ---------- */
+9:{pick:[['An idol','He bows to an idol'],['A photo','He kisses a photo of his mother'],['A saint\'s icon','He venerates an icon of St. Nicholas'],['Christ\'s icon','He venerates an icon of Christ']],
+ art:()=>{const frame=b=>`<path d="M262 118h116v150H262Z" fill="#7b4a1c"/><path d="M270 126h100v134H270Z" fill="#f0cc70"/><path d="M270 126h100v134H270Z" fill="url(#tx-tess)"/><g clip-path="url(#cl9)">${b}</g><path d="M266 122h108v142H266Z" fill="none" stroke="#e2b04a" stroke-width="3.500" stroke-dasharray=".1 6" stroke-linecap="round"/><path d="M262.700 118.700h114.600v148.600H262.700ZM270 126h100v134H270Z" fill="none" stroke="#3a1d0a" stroke-width="1.300"/>`;const NIC={robe:'#a3172c',beard:'#eee6d6',hair:'#eee6d6',halo:1,extra:'<path d="M-30-138C-12-120 12-120 30-138L26-124C12-108-4-106-8-108V-20H6V-106L-26-122Z" fill="#fff8e4" stroke="#8f7a4a" stroke-width="1.100"/><path d="M-27-134C-10-118 10-118 27-134M-6-104V-23M4-104V-23" stroke="#e2b04a" stroke-width="1.100" fill="none"/><path d="M-1-60v14M-6-55H4M-1-90v14M-6-85H4M-1-34v10M-5-30H3M-19-126l6 6M-13-127l-5 7M14-120l6-6M20-120l-6-6" stroke="#a3172c" stroke-width="2.200"/>'},MOM={robe:'#7a3a6b',long:'#6b5a4a'};
+ return svg('A man bowing before an image, and where the honor goes',`<clipPath id="cl9"><path d="M270 126h100v134H270Z"/></clipPath><path d="M0 0h640v400H0Z" fill="#6e1526"/><path d="M400 0h240v400H400Z" fill="url(#gold)"/><path d="M0 350h640v50H0Z" fill="#3a0913"/><path d="M400 350h240v50H400Z" fill="#8a5a33"/><path d="M396 0h8v400h-8Z" fill="#e2b04a"/>
+${g('void','<path d="M404 0h236v400H404Z" fill="#241014"/>'+T(522,206,'No one there').replace('#4a0d18','#cdb491'))}
+<path d="M308 268h24v84h-24ZM284 350h72v12h-72Z" fill="url(#tx-brass)" stroke="#5a3413"/><path d="M302 284h36v7h-36ZM302 330h36v7h-36Z" fill="url(#tx-brass)" stroke="#5a3413"/><path d="M314 294v34M320 294v34M326 294v34" stroke="#7d5418" stroke-width="1.200"/><path d="M288 356h64" stroke="#8c1426" stroke-width="4" stroke-dasharray=".1 7" stroke-linecap="round"/>
+<g transform="rotate(16 110 360)">${fig(110,362,1.15,{robe:'#28508a',beard:'#3d2214',arms:'give'})}</g>
+${g('o0','<path d="M286 268h68l-6-18h-56ZM300 250c-14-40-10-70 0-90h40c10 20 14 50 0 90Z" fill="#a9a79c"/><path d="M296 118h48l6 44h-60Z" fill="#c2c0b4"/><path d="M304 134h12M324 134h12M306 150h28" stroke="#4b4a45" stroke-width="5"/><path d="M296 118l-10-20 18 8 16-14 16 14 18-8-10 20Z" fill="#8d8a82" stroke="#4b4a45"/><path d="M302 172h36M301 184h38M301 232h38M303 242h34" stroke="#5f5d57" stroke-width="1.500"/><path d="M308 190l12 18 12-18M308 212l12 16 12-16" stroke="#5f5d57" stroke-width="1.500" fill="none"/><path d="M300 126l6 30M341 124l-3 20 4 12" stroke="#5f5d57" stroke-width="1" fill="none"/>')}
+${g('o1','<path d="M262 118h116v150H262Z" fill="#fffaf0"/><path d="M272 128h96v112h-96Z" fill="#9fcbe0"/><g clip-path="url(#cl9)">'+fig(320,330,1.05,MOM)+'</g><path d="M262 240h116v28H262Z" fill="#fffaf0"/>')}${g('o2',frame(fig(320,326,1.02,NIC)))}${g('o3',frame(fig(320,326,1.02,CHRIST)))}
+<path class="flow" d="M196 196H254" stroke="#ffe28a" stroke-width="9" stroke-linecap="round"/>${g('pass','<path class="flow" d="M386 196H458" stroke="#a3172c" stroke-width="9" stroke-linecap="round"/>')}
+${g('w1',fig(530,362,1.15,MOM))}${g('w2',fig(530,366,.98,NIC)+'<path class="flow" d="M530 160V118" stroke="#a3172c" stroke-width="8" stroke-linecap="round"/><clipPath id="cl92"><circle cx="530" cy="60" r="50"/></clipPath><circle cx="530" cy="60" r="54" fill="#7fa3bd" stroke="#a3172c" stroke-width="5"/><g clip-path="url(#cl92)">'+fig(530,186,.75,{...CHRIST,arms:'pray'})+'</g>')}${g('w3',fig(502,366,1.3,CHRIST))}`)},
+ draw:s=>{const k=s.step;[0,1,2,3].forEach(i=>{show('o'+i,i==k);show('w'+i,i==k)});show('pass',k>0);show('void',k==0);
+ return[SCENE[9].pick[k][1],[['It stops at the statue','The idol stands in for a false god and is worshipped as one. This is what the Second Commandment forbids. (p. 246)'],['It goes to her','Nobody thinks he loves the paper. The picture carries his love to a person. (p. 253)'],['It goes to the saint, and on to Christ','The saint is honored because Christ lives in him. The book says every true icon is an icon of Christ. (pp. 248–249)'],['It goes to Christ Himself','He was seen and touched, so He can be painted. Honor given to the image passes to the One it shows. (pp. 247–248, 259)']][k]]}},
+
+/* ---------- 10 The Saints: the wall of death ---------- */
+10:{path:[['Before Easter','Death stands between them',['A wall no one can cross','The living are on one side and the departed on the other. Death reigned over everyone. (Rom. 5:14)']],
+['Christ dies','Christ goes in',['He enters death as a man','Death takes hold of Him and finds it has taken hold of God.']],
+['Christ rises','The wall comes down',['Death can\'t divide His Body now','Those who die in Christ are alive in Him. He is the God of the living. (Matt. 22:32; pp. 263–264)']],
+['Ask a friend','"Pray for me," he asks a friend',['We do this every week','His friend prays to Christ for him. Nobody thinks the friend replaces Christ. (pp. 275–277)']],
+['Ask a saint','"Pray for me," he asks St. Paul',['The same request, the same Lord','Paul is a member of the same Body, closer to Christ than either of them. The prayer still goes to Christ. (pp. 275–277)']]],
+ art:()=>{const L=(id,d)=>g(id,`<path class="flow" d="${d}" stroke="#a3172c" stroke-width="7" fill="none" stroke-linecap="round"/>`);let w='';for(let r=0;r<8;r++)for(let c=0;c<2;c++)w+=`<path class="mv st" data-r="${r}" data-k="${c}" d="M${286+c*36-(r%2)*8} ${88+r*36}h34v34h-34Z" fill="${(r+c)%2?'#6d6a68':'#807d7a'}" stroke="#2c2a29" stroke-width="1.600"/>`;
+ return svg('The living and the departed, divided by a wall that falls',`<path d="M0 0h640v400H0Z" fill="url(#gold)"/>${g('nite','<path d="M320 0h320v400H320Z" fill="#1d1524"/>')}<path d="M0 366c200-12 440-12 640 0v34H0Z" fill="#6d7a38"/>
+${g('up','<circle cx="320" cy="96" r="150" fill="url(#glow)"/>'+fig(320,214,1,{...CHRIST,arms:'pray'}))}${g('inn',fig(500,360,1,{...CHRIST,robe:'#f4ecd8',mantle:'#e9d9b0'}))}
+${fig(70,380,.95,MAN)}${g('fr',fig(190,380,.95,{robe:'#b8662f',veil:'#7a3a6b'}))}${g('dep',fig(570,380,.95,{robe:'#28508a',mantle:'#8c1f2b',beard:'#3d2214'}))}${g('sa',fig(570,380,.95,{robe:'#28508a',mantle:'#8c1f2b',beard:'#3d2214',halo:1,arms:'pray'}))}
+${w}${L('la','M84 200Q180 120 262 110')}${L('lb','M112 268H150')}${L('lc','M200 190Q240 150 270 134')}${L('ld','M112 300C240 350 420 350 528 290')}${L('le','M556 184Q480 130 376 116')}`)},
+ draw:s=>{const k=s.step;document.querySelectorAll('.st').forEach(e=>{const r=+e.dataset.r,c=+e.dataset.k,d=k>1;e.style.transformOrigin='320px 380px';e.style.transform=d?`translate(${c?20+r*4:-(6+r*2)}px,${(7-r)*36-4}px) rotate(${(c?1:-1)*(r*9)}deg)`:'none';e.style.opacity=d?(r>4?.9:0):1});
+ show('nite',k==0?1:k==1?.7:0);show('inn',k==1);show('up',k>1);show('dep',k<2);show('sa',k>1);show('fr',1);show('la',k>2);show('lb',k==3);show('lc',k==3);show('ld',k==4);show('le',k==4)}},
+
+/* ---------- 11 The Virgin Mary: untying the knot ---------- */
+11:{path:[['The knot','Eve\'s choice ties a knot',['Eve','She was free, and so was Adam. Their choice brought death on everyone after them.'],['Mary','She is a daughter of Adam like us, mortal and in need of a Savior. (pp. 290–293)']],
+['A word','Someone speaks to each of them',['A fallen angel speaks','Eve takes in the serpent\'s word and believes it.'],['Gabriel speaks','Mary is troubled by the greeting, thinks it over and asks how. (Luke 1:29, 34)']],
+['An answer','Each is free to answer',['She reaches for it','She eats, to have life without God.'],['"Let it be to me"','No one forced her. She risked her life by saying yes. (Luke 1:38; pp. 281–282)']],
+['A child','See what comes of it',['Death','What Eve took in brought death to all her children. (p. 282)'],['Life Himself','God takes His flesh from her. The knot is undone by going back through it. (pp. 282–283)']]],
+ art:()=>{const kn=(i,x)=>g('k'+i,`<path d="M${x-34} 250c30-46 58-10 34 12s-52-2-30-24 66-12 66 12" stroke="#7a2f1c" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M${x-34} 250c30-46 58-10 34 12s-52-2-30-24 66-12 66 12" stroke="#d98a5c" stroke-width="3" fill="none" stroke-dasharray="6 7"/>`)+g('n'+i,`<path d="M${x-36} 250h72" stroke="#a3172c" stroke-width="10"/><path d="M${x-36} 250h72" stroke="#ffe28a" stroke-width="3" stroke-dasharray="6 7"/>`);
+ return svg('Eve and Mary joined by a knotted cord',`<path d="M0 0h640v400H0Z" fill="url(#gold)"/><path d="M0 0h210v400H0Z" fill="#7d8a4a"/><path d="M208 0h12v400h-12ZM420 0h12v400h-12Z" fill="url(#tx-ornv)"/><path d="M0 356h640v44H0Z" fill="#6b4a2a"/>
+<path d="M40 356C52 260 30 200 48 130" stroke="#5a3413" stroke-width="18" fill="none"/><path d="M-10 120C-10 40 40 20 70 40 120 40 130 100 96 126 60 150 0 160-10 120Z" fill="#3f6a2c"/><path d="M40 340C50 260 34 200 48 146M48 340C56 270 40 210 52 150" stroke="#b58350" stroke-width="1.300" fill="none"/>${[[86,106],[34,70],[64,58],[24,120],[104,74]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="8" fill="#b5342f" stroke="#5a0d18"/><path d="M${p[0]-4} ${p[1]-2}a5 5 0 0 1 4-3" stroke="#ffc9b8" stroke-width="1.400" fill="none"/><path d="M${p[0]} ${p[1]-8}l2-5" stroke="#3a1d0a" stroke-width="1.500"/>`).join('')}${g('snake','<path d="M34 320c40-14 30-40 0-46s-20-40 14-44 40-30 34-52" stroke="#1d2912" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M34 320c40-14 30-40 0-46s-20-40 14-44 40-30 34-52" stroke="#6f8a3c" stroke-width="7" fill="none" stroke-dasharray="3 2.500"/><path d="M34 320c40-14 30-40 0-46s-20-40 14-44 40-30 34-52" stroke="#d9c25a" stroke-width="1.500" fill="none" stroke-dasharray="2 6"/><circle cx="82" cy="174" r="10" fill="#2f3f1f"/><circle cx="85" cy="171" r="2.5" fill="#ffe28a"/><path d="M90 178l14 5-8 3 6 6" stroke="#b5342f" stroke-width="2.5" fill="none"/>')}
+${g('ev0',fig(156,372,1.08,{robe:'#c9a06a',long:'#5a2f14'}))}${g('ev1','<g transform="translate(312 0) scale(-1 1)">'+fig(156,372,1.08,{robe:'#c9a06a',long:'#5a2f14',arms:'give'})+'</g>')}${g('dust','<path d="M0 0h210v400H0Z" fill="#9a9c94" opacity=".55"/>')}
+${g('ray11','<path d="M560 0 470 380h110L620 0Z" fill="#fffbe3" opacity=".75"/>')}<g transform="translate(-16 0)">${g('ang','<path d="M612 130c-30-60-10-110 30-124v150ZM600 150c-30 0-44 40-36 90 20-30 40-50 76-60Z" fill="#e9d9b0" stroke="#a8791f" stroke-width="1.500"/><path d="M632 20c-22 18-28 52-20 92M634 40c-14 16-18 42-14 72M634 66c-8 12-10 28-8 46M592 158c-14 8-22 30-20 62M596 164c-10 10-16 28-16 48M604 162c-10 12-14 24-16 40" stroke="#8c1426" stroke-width="1.300" fill="none"/>'+fig(604,250,.64,{robe:'#f4ecd8',halo:1,hair:'#7b4a1c'}))}</g>
+<g transform="translate(-22 0)">${g('ma0',fig(508,372,1.12,{robe:'#28508a',veil:'#8c1f2b',halo:1,star:1}))}${g('ma1',fig(508,372,1.12,{robe:'#28508a',veil:'#8c1f2b',halo:1,star:1,arms:'pray'}))}${g('kid','<circle cx="508" cy="262" r="33" fill="#5f8bab" stroke="#6d1021" stroke-width="5"/><circle cx="508" cy="262" r="26" fill="none" stroke="#dcecf3" stroke-width="9" stroke-dasharray=".8 3.500"/><clipPath id="clk"><circle cx="508" cy="262" r="31"/></clipPath><g clip-path="url(#clk)">'+fig(508,342,.48,{robe:'#fff3d2',mantle:'#d9a441',halo:1,cross:1,hair:'#7b4a1c',arms:'pray'})+'</g><circle cx="508" cy="262" r="33" fill="none" stroke="#ffe7a0" stroke-width="2.200" stroke-dasharray=".1 5.750" stroke-linecap="round"/>')}</g>
+<path d="M196 250h30M414 250h36" stroke="#a3172c" stroke-width="10"/>${kn(0,255)}${kn(1,320)}${kn(2,385)}`)},
+ draw:s=>{const k=s.step;[0,1,2].forEach(i=>{const un=2-i<k;show('k'+i,!un);show('n'+i,un)});show('snake',k>0);show('ang',k>0);show('ray11',k>1);show('ev0',k<2);show('ev1',k>1);show('dust',k==3);show('ma0',k!=2);show('ma1',k==2);show('kid',k==3)}}
+};
+
+/* ================= LESSONS =================
+   h: the question   i: how to play   lamp: name on the home screen
+   saw: [heading, teaching, side note] twice
+   sort: {q, p, o: answers, c: [card, reference, right answer, why], e: closing word}
+   src: SRC-style lists   but: [objection, answer]   say: {ask, mine, keys} */
+const YN=['Not Orthodox teaching','Orthodox teaching'];
+const LESSON={
+1:{lamp:'The Church',h:'Which church did the apostles leave behind?',i:'Follow one vine through two thousand years. This is the story as the Orthodox tell it.',
+saw:[['A Body, not a club','Paul calls the Church Christ\'s Body. Christ asks Saul, "Why are you persecuting Me?" (Acts 9:4). A body is something you can see, and it has a history. (pp. 23–25)','Its unity comes from God, so a schism doesn\'t shrink it. (p. 31)'],
+['Others tell it differently','Catholics see Rome as the trunk. Many Protestants say the true Church is invisible: every real believer, wherever they worship. (pp. 20–22)','That view often comes from love for Christ and a wish not to judge other Christians. Say so first.']],
+sort:{q:'Is this what the Orthodox believe?',p:'Some of these are common misunderstandings.',o:YN,c:[
+['Only Orthodox Christians can be saved','1 Cor. 5:12–13',0,'Being in the Church is the normal path. God judges those outside it. (p. 32)'],
+['Every Orthodox Christian will be saved','Matt. 7:21',0,'A body can have living and dead cells. (p. 32)'],
+['Christians who have died are still part of the Church','pp. 33–34',1,'The Church is on earth and in heaven, and it is one.'],
+['When Christians split, the Church gets smaller','1 John 2:19',0,'Its fullness comes from God. (p. 31)'],
+['One small parish at the Liturgy is the whole Church','Matt. 18:20',1,'"Catholic" means whole, whether there are three hundred people or three. (p. 31)'],
+['Communion means belonging to the family','pp. 32–33',1,'The book compares it to marriage. It is open to anyone ready to share the faith.']],e:'If your friend hears "you\'re going to hell," clear that up before anything else.'},
+src:[['Scripture',[['Ephesians 1:22–23; 5:30','pp. 13, 23','The Church is His Body, of His flesh and bones.'],['1 Timothy 3:15','pp. 34–36','The Church is the pillar and ground of the truth.'],['Acts 2:42','pp. 34–36','What the first Christians kept: teaching, communion, the bread, the prayers.'],['1 Corinthians 10:16–17','p. 24','One bread makes many people one body.']]],
+['The Fathers',[['St. Clement of Rome','pp. 36–38','Christ sent the apostles; they appointed bishops and deacons and provided for successors.'],['St. Ignatius of Antioch','p. 31','Where Christ is, there is the whole Church.'],['St. Irenaeus of Lyons','pp. 29–30','The Church and the Spirit are found together. He asked heretics to show their line of bishops.'],['St. Cyprian of Carthage','pp. 36–38','Christ\'s seamless robe was never torn, and the Church is one.']]]],
+but:[['Isn\'t the Church invisible?','Part of it is: the departed, who are one with us. But Paul calls the Church a body, and the risen Christ ate food and let Thomas touch Him. We don\'t know of any invisible bodies. (pp. 25, 33–34)'],
+['Didn\'t the Church fall away after the apostles?','The book says few reputable scholars hold this now. Liturgy, incense, vestments and priesthood trace back to Jewish worship and the apostles, not to paganism. (pp. 26–27)'],
+['Why can\'t I take Communion in your church?','For the same reason marriage is closed. Receiving means "I belong to this family and share its faith." Anyone who wants that is welcome to it. (pp. 32–33)'],
+['Aren\'t you saying I\'m not a Christian?','No. The book never says that. We say where Christ has promised to be found, and we leave everyone else to God. (p. 32)']],
+say:{ask:'So what is the Church, if it isn\'t all believers?',mine:'For the Orthodox, the Church isn\'t a club of believers. It\'s Christ\'s actual Body, visible and continuous since the apostles, and we believe that Body continues in the Orthodox Church.',keys:['It is Christ\'s own Body','You can see it, and it has a history','It continues today']}},
+
+2:{lamp:'Grace',h:'What is grace, really?',i:'A man sits in a dark room on a bright day. Drag the slider to open his shutters.',
+saw:[['The rays and the core','The sun\'s rays really touch you, but no one could stand in its core. In the same way God\'s essence is beyond us, while His energies truly reach us. Grace is those energies: God Himself at work. (pp. 47, 52–53)','St. Gregory Palamas defended this against Barlaam, who said we can only know God by reason or through created things. (pp. 46–49)'],
+['Favor, and more than favor','Many Protestants define grace as God\'s unmerited favor. That protects something true: nobody earns it. We agree, and add that grace is also His life coming into us. (pp. 60–62)','To be fair: most Protestants also believe the Holy Spirit lives in them and changes them.']],
+sort:{q:'Essence or energies?',p:'God\'s essence is what no creature can know. His energies are God as He reaches us.',o:['His energies','His essence'],c:[
+['The light on Mount Tabor','p. 48',0,'The apostles really saw God\'s uncreated glory shining from Christ.'],
+['God\'s "face," which Moses could not see','Ex. 33:20',1,'The book reads the face as the essence and the "back" as the energies. (pp. 48–49)'],
+['The fire in the burning bush','Ex. 3:2',0,'God\'s own glory, present and not consuming.'],
+['Power going out to the woman who touched Christ\'s hem','Mark 5:30',0,'Something real left Him, not just a kind opinion. (p. 55)'],
+['What God is in Himself','John 1:18',1,'No one has seen this, not even the angels. (p. 52)'],
+['Healing through cloths that had touched Paul','Acts 19:12',0,'Grace can be carried by physical things. (p. 54)']],e:'With a friend, start with the sun. Save the words "essence" and "energies" for later.'},
+src:[['Scripture',[['2 Peter 1:4','p. 62','We become partakers of the divine nature.'],['1 Corinthians 15:10','pp. 68–70','Paul worked hard, yet it was God\'s grace working with him.'],['Mark 5:30','p. 55','Christ feels power go out from Him.'],['Genesis 2:7; John 20:22','pp. 49–50','God\'s breath gives life at creation, and Christ breathes the Spirit on the apostles.']]],
+['The Fathers',[['St. Gregory Palamas','pp. 47–48','God is unknowable in essence, truly known in His energies.'],['St. Basil the Great','p. 52','We know God by His energies, not His essence.'],['St. Maximos the Confessor','pp. 57–58','Christ is present in each commandment, so whoever keeps one receives Him.'],['St. Seraphim of Sarov','pp. 70–72','The aim of Christian life is to acquire the Holy Spirit. Prayer and fasting are the means.']]]],
+but:[['Isn\'t grace just God\'s unmerited favor?','It is a free gift, and we agree completely on that. But when the woman touched Christ\'s garment, power went out of Him. That is more than an attitude. (pp. 55, 60–61)'],
+['Aren\'t you teaching works?','You don\'t earn a tan. You go outside, where the sun can reach you. Good works don\'t buy grace; they put us where it can reach us. (pp. 56–57)'],
+['Are you saying we become God?','Not by nature. Iron left in a fire glows and burns, but it never turns into fire. We share God\'s life by grace. (p. 59)'],
+['Isn\'t grace something supernatural, added on?','For us it is what human beings were made to live by. More grace makes a person more human, not less. (p. 50)']],
+say:{ask:'What do you mean by grace?',mine:'For us, grace isn\'t just God deciding to like us. It\'s God sharing His own life with us. We don\'t earn it, but we can open ourselves to it or block it.',keys:['It is a gift nobody earns','It is God\'s own life, not only His attitude','We can open to it or block it']}},
+
+3:{lamp:'Salvation',h:'Is it grace, or is it works?',i:'A man hears of treasure buried in a field. Move him along, and at each stop ask: is he rich yet? Then take away his shovel.',
+saw:[['Healing, not only pardon','A man with cancer isn\'t helped by hearing that it is forgiven. He wants it gone. The Greek word for salvation, soteria, means health and rescue. (pp. 79, 81–82)','Christ came to free us from sin and death themselves. (p. 86)'],
+['All of God and all of us','God takes the lead and keeps seeking us. We answer freely. The book says the ratio isn\'t half and half but 100% and 100%. (p. 89)','The life of salvation moves through purification, illumination and theosis, which is lasting union with God. (pp. 90–92)']],
+sort:{q:'"Are you saved?" In which tense?',p:'The New Testament uses all three. Sort these verses. (p. 77)',o:['Have been','Being','Will be'],c:[
+['By grace you have been saved through faith','Eph. 2:8',0,'Something has truly begun.'],
+['To us who are being saved, the cross is God\'s power','1 Cor. 1:18',1,'It is going on now.'],
+['Whoever endures to the end','Matt. 10:22',2,'"Will be saved." There is still a road ahead. (p. 81)'],
+['We are Christ\'s fragrance among those being saved','2 Cor. 2:15',1,'Paul speaks of it as still under way.'],
+['He saved us through the washing of rebirth','Titus 3:5',0,'Here it is tied to baptism.'],
+['Salvation is nearer than when we first believed','Rom. 13:11',2,'We are still moving toward it.']],e:'So a good answer to "Are you saved?" is: I have been, I am being, and I hope to be.'},
+src:[['Scripture',[['1 Corinthians 1:18','p. 75','We are "being saved."'],['Philippians 2:12–13','pp. 68–70','Work it out, because God is at work in you.'],['1 Peter 3:21','pp. 97–101','Baptism now saves us.'],['Hebrews 2:15','p. 86','Christ frees those enslaved by the fear of death.'],['1 Timothy 2:4','p. 89','God wants everyone to be saved.']]],
+['The Fathers',[['St. Maximos the Confessor','pp. 79–80','We are born of God by faith, then by turning our whole will to Him.'],['St. Macarius the Great','p. 91','The Spirit\'s light can\'t shine while we cling to the passions.'],['St. Seraphim of Sarov','pp. 93–94','Prayer and fasting are needed, but only as means, and only for Christ\'s sake.'],['St. Mark of Ephesus','p. 83','Rejected purgatory and indulgences at Florence.']]]],
+but:[['What about the thief on the cross?','He was saved by grace, as everyone is. His heart turned to Christ in true faith. If he had lived, he would have gone on to baptism and a life of repentance. (pp. 101–102)'],
+['Romans 10:9 says confess and believe','It does, and that is how the life of grace begins. When a crowd asked Peter what to do, he said to repent and be baptized and receive the Holy Spirit (Acts 2:38). (pp. 102–103)'],
+['So you believe in works salvation?','No. The book is blunt that the Orthodox have never believed we are saved by works. (p. 87) The treasure makes you rich, not the digging.'],
+['Isn\'t it once saved, always saved?','Hebrews 6:4–6 warns people who had already tasted the gift. Many Protestants, such as Methodists and Pentecostals, agree with us here, so ask what your friend believes first. (p. 96)']],
+say:{ask:'Are you saved?',mine:'We\'re saved by grace through faith, just like you say. We just see salvation as God healing us and uniting us to Himself, which starts at baptism and keeps growing for the rest of our lives.',keys:['By grace, through faith','It is healing and union with God','It begins at baptism and keeps growing']}},
+
+4:{lamp:'Justification',h:'What happens when God justifies you?',i:'Orthodox and Protestants both say we are justified by faith. Move through one man\'s life and watch where each side puts his righteousness.',
+saw:[['The verdict changes his standing','In the classic Reformation teaching, God credits Christ\'s righteousness to the believer. The verdict is complete at once and rests on Christ alone, never on how much the man has changed. (pp. 112–113)','To be fair: most Protestants also teach that real change follows. They call it sanctification, and they keep it separate from justification.'],
+['The light changes the man','In the Orthodox teaching, faith opens him to Christ\'s grace, and that grace makes him righteous. It begins by faith, deepens through baptism and life in the Church, and keeps growing. (p. 118)','The Fall darkened God\'s image in him but never destroyed it, so there is someone there to answer God. The light is all God\'s. The opening up is his. (pp. 117–119)']],
+sort:{q:'Which works was Paul arguing against?',p:'Paul says we are justified apart from "works of the law." Sort these six and see what he had in mind.',o:['Good work','Work of the law'],c:WK,e:'In Galatians the works in dispute are marks of the Law of Moses, so the contrast is faith and the Law, not faith and love. (pp. 109, 111–112) Many Protestants read Paul more broadly, as ruling out any deed done to earn God\'s favor. We agree nobody earns it.'},
+src:SRC,but:BUT,
+say:{ask:'So do you believe in justification by faith?',mine:'We\'re justified by faith, but for us that means faith joins us to Christ and His grace actually makes us righteous, starting at baptism and growing for life. It\'s not only a verdict while we stay the same.',keys:['I agreed first: yes, justified by faith','Grace really changes the person','It starts at baptism and keeps growing']}},
+
+5:{lamp:'Tradition and Scripture',h:'Why isn\'t the Bible enough on its own?',i:'Tradition is one cloth, and Scripture is part of it. Pull out a thread and see what happens to the picture.',
+saw:[['One source, not two','The old question is "Scripture or Tradition?" The Orthodox answer is that Scripture is Tradition, written down. Paul tells the Thessalonians to hold what he taught by word and by letter. (2 Thess. 2:15; pp. 141–145)','Tradition isn\'t secret, and nothing new is added to it. Each generation says the same faith again. (p. 137)'],
+['Why your friend is wary','Church authorities in the medieval West did at times forbid people the Bible in their own language, and used "tradition" to control them. The Reformers had reason to object. (pp. 134–135)','To be fair: Luther and Calvin still valued the creeds and quoted the Fathers. They ranked them below Scripture.']],
+sort:{q:'Holy Tradition, or the tradition of men?',p:'Jesus condemns one (Mark 7:8). Paul commands the other.',o:['Tradition of men','Holy Tradition'],c:[
+['What Paul taught by word of mouth','2 Thess. 2:15',1,'He tells them to hold it as firmly as his letters.'],
+['A rule used to dodge God\'s commandment','Mark 7:8–13',0,'This is exactly what Jesus was angry about.'],
+['The Lord\'s Supper, "delivered" and "received"','1 Cor. 11:23',1,'Paul uses the word for handing on a tradition. (p. 142)'],
+['Teaching built on human ideas, not on Christ','Col. 2:8',0,'Paul warns against being taken captive by it.'],
+['Facing east to pray','St. Basil, pp. 147–149',1,'Basil lists it among the unwritten customs from the apostles.'],
+['Banning people from reading the Bible in their own language','pp. 134–135',0,'Councils in the West did this in 1229 and 1234. St. John Chrysostom urged everyone to read it. (p. 151)']],e:'Agree with your friend about man-made rules. Then ask what Paul\'s "by word" teachings were.'},
+src:[['Scripture',[['2 Thessalonians 2:15','p. 132','Hold the traditions, taught by word or by letter.'],['1 Corinthians 15:3','p. 142','Paul hands on what he had received.'],['Acts 8:30–31','p. 154','The Ethiopian can\'t understand unless someone guides him.'],['2 Peter 1:20–21','p. 149','Scripture isn\'t a matter of private interpretation.'],['Acts 15:28','p. 145','The council decides with the Holy Spirit.']]],
+['The Fathers',[['St. Basil the Great','pp. 147–149','Names practices handed down unwritten, such as the sign of the cross.'],['St. Irenaeus of Lyons','p. 139','The apostles stored the whole truth in the Church, like a treasury.'],['St. Vincent of Lérins','pp. 149–150','Hold what has been believed everywhere, always and by all.'],['St. John Chrysostom','p. 151','Scripture is an ever-flowing spring, and not knowing it causes great harm.']]]],
+but:[['Doesn\'t Jesus condemn tradition?','He condemns traditions that cancel God\'s word (Mark 7:8). So do we. But Paul praises people for keeping the traditions he gave them (1 Cor. 11:2). (pp. 137, 141)'],
+['I just follow the Bible, not a tradition','Ask gently who decided which books are in it. Councils of bishops settled the list over centuries, by asking what matched the faith the Church already lived. (p. 139)'],
+['So the Church is above the Bible?','No. The Church serves the word and is bound by it. No bishop or council can change what was handed down. (pp. 137, 150)'],
+['Do the Orthodox even read the Bible?','We should. Chrysostom pressed everyone to. The warning is only against reading it cut off from the Church. (pp. 151–152)']],
+say:{ask:'Why isn\'t the Bible enough for you?',mine:'For us the Bible isn\'t separate from Tradition. It\'s the most important part of it, written within the Church, put together by the Church, and best understood within the Church that lives it.',keys:['Scripture is part of Tradition','The Church wrote and gathered it','It is best read inside that life']}},
+
+6:{lamp:'The Eucharist',h:'What happens at the altar?',i:'Christians in four centuries and one Cross. Choose how they are connected.',
+saw:[['Remembering makes it present','In the Bible, remembrance isn\'t just thinking back. It brings a past event into the present, as Passover does. The hymns say, "Today Christ is born." (pp. 175–176)','The Church says the change is real, by the Holy Spirit, and declines to explain how. (p. 184)'],
+['Medicine, not magic','St. Ignatius calls it the medicine of immortality. Like strong medicine, it is received with repentance, faith and struggle. (pp. 177–178)','To be fair: Catholics also teach that the Mass makes the one sacrifice present and doesn\'t repeat it. The Reformers were reacting to the piety and abuses of their time.']],
+sort:{q:'Who says it is truly His Body?',p:'Your friend may be surprised by where some of these fall.',o:['A sign or memorial','Truly His Body'],c:[
+['St. Ignatius of Antioch, about 107','p. 188',1,'He says the heretics are the ones who deny it.'],
+['Martin Luther','pp. 184, 190',1,'He insisted on it, and said no Father ever called it only bread and wine.'],
+['Ulrich Zwingli','p. 185',0,'He taught it was mostly a memorial.'],
+['St. Justin Martyr, about 150','pp. 188–190',1,'He calls it the flesh and blood of the incarnate Jesus.'],
+['The Anabaptists of the 1500s','p. 185',0,'For them it was a symbol, not a sacrament.'],
+['St. Cyril of Jerusalem, about 350','pp. 188–190',1,'Bread and wine before the prayer; the Body and Blood after it.']],e:'Calvin stands in between: a sign, but one by which the Spirit truly feeds us. (p. 185)'},
+src:[['Scripture',[['John 6:53–56','pp. 186–187','Without eating His flesh and drinking His blood, we have no life in us.'],['1 Corinthians 10:16–17','p. 172','Communion with Christ, and with each other.'],['1 Corinthians 11:27–30','p. 178','Receiving unworthily made some in Corinth sick.'],['Hebrews 10:10','p. 175','The sacrifice is once for all.'],['Acts 13:2','p. 170','They were "serving the liturgy" when the Spirit spoke.']]],
+['The Fathers',[['St. Ignatius of Antioch','p. 177','One loaf, the medicine of immortality.'],['St. Justin Martyr','pp. 168–169','Describes a service around 160 with the same shape as today\'s Liturgy.'],['St. Irenaeus of Lyons','pp. 188–190','After the invocation it is no longer common bread.'],['St. John Chrysostom','pp. 175–176','The sacrifice offered then is the one we offer now.']]]],
+but:[['Aren\'t you sacrificing Christ again?','No. His sacrifice is once for all, and we reject any re-sacrifice. We are brought to the one that happened. (p. 175)'],
+['Didn\'t Jesus say "in remembrance of Me"?','Yes, and at Passover Jews still say, "This is what the Lord did for me." Biblical remembering makes you a part of it. (pp. 175–176)'],
+['Wasn\'t He speaking figuratively in John 6?','Read it slowly together. When many walked away over this, He didn\'t call them back to explain it was a figure. (John 6:60–66)'],
+['Why such a formal service?','The Last Supper was itself a liturgical meal with a set order. The apostles were Jews, and set worship is what they knew. (pp. 166–169)']],
+say:{ask:'Isn\'t Communion just a symbol?',mine:'For us, Communion isn\'t a symbol that reminds us of the Cross. It\'s Christ\'s real Body and Blood, which makes His one sacrifice present to us, unites us to Him and to each other, and heals us when we receive it with repentance.',keys:['It is truly His Body and Blood','One sacrifice, made present and never repeated','It unites and heals us']}},
+
+7:{lamp:'Priesthood',h:'If every Christian is a priest, why have priests?',i:'Choose who you want to look at, and see whose ministry they share. Then take Christ away.',
+saw:[['Both, not either','Israel was a kingdom of priests and also had Aaron\'s sons. The Church keeps both too: the royal priesthood of all the baptized, and the ordained priests who serve within it. (pp. 207–208)','The Reformers recovered the first and dropped the second.'],
+['A gift, not a job title','Paul tells Timothy to stir up the gift that is in him through the laying on of hands. (2 Tim. 1:6) Ordination gives a real grace and changes the man. (pp. 196–197)','It isn\'t magic. He has to live up to it, and the Church can take the ministry away. (p. 205)']],
+sort:{q:'Whose work is it?',p:'Three orders, each a share in what Christ does.',o:['Deacon','Priest','Bishop'],c:[
+['Ordains new clergy','p. 199',2,'A priest can\'t ordain.'],
+['Takes Communion to the sick and cares for the poor','pp. 201–202',0,'The first seven were chosen to serve. (Acts 6:3)'],
+['Leads a parish and its altar on another\'s behalf','pp. 199–200',1,'He serves as the bishop\'s delegate.'],
+['Keeps many parishes in unity','pp. 198–199',2,'The Greek word means overseer.'],
+['Leads the people\'s prayers but doesn\'t preside','p. 201',0,'The word means servant.'],
+['His title comes from the Greek for "elder"','p. 208',1,'Presbyteros became the English word "priest."']],e:'In the New Testament "bishop" and "elder" are still used for the same men (Acts 20:17, 28). By Ignatius, about 107, there are three clear orders. (pp. 199–200)'},
+src:[['Scripture',[['2 Timothy 1:6; 1 Timothy 4:14','pp. 196–197','A gift of God given through the laying on of hands.'],['1 Peter 2:9','p. 207','All the baptized are a royal priesthood.'],['Exodus 19:6','p. 207','All Israel was a kingdom of priests too.'],['Philippians 1:1','pp. 208–210','Paul greets the bishops and deacons.'],['1 Corinthians 4:15','p. 200','Paul calls himself their father in Christ.']]],
+['The Fathers',[['St. Clement of Rome','pp. 210–215','Each has his own place: high priest, priests, Levites, laypeople.'],['St. Ignatius of Antioch','p. 211','Do nothing without the bishop.'],['St. John Chrysostom','pp. 200, 204','The priest lends his tongue and hand, and Christ does the work.'],['St. Athanasius','pp. 210–215','Even St. Anthony the Great bowed his head to the clergy.']]]],
+but:[['Doesn\'t 1 Peter say we are all priests?','Yes, and we believe it. Exodus says the same of Israel, which also had ordained priests. One doesn\'t cancel the other. (pp. 207–208)'],
+['"Call no man father"','Jesus is warning against putting any man in God\'s place. Paul calls himself a father to the Corinthians, and the next verse says to call no one teacher either. (pp. 200–201)'],
+['Priests have been corrupt','Some were, and the Reformers saw terrible things. Calvin said the old canons would have removed most of them. The answer to bad priests is good priests. (pp. 206–207)'],
+['Isn\'t Jesus our only High Priest?','He is, and He is always the real celebrant. No priest has a priesthood of his own; he shares in Christ\'s. (pp. 200–203)']],
+say:{ask:'Aren\'t all believers priests?',mine:'We believe every Christian is a priest, and that from the apostles onward God has also given some men a real gift of grace, through the laying on of hands, to serve as bishops, priests and deacons, sharing in Christ\'s own ministry.',keys:['Yes, every Christian is a priest','Ordination gives a real gift of grace','It is all Christ\'s own ministry']}},
+
+8:{lamp:'Confession',h:'Why confess to a priest?',i:'Here is a courtroom. Tap the people and things in it, and see what each becomes in the Church.',
+saw:[['You confess to Christ','Priest and penitent stand side by side before the icon of Christ. The prayer asks God to forgive "through me, a sinner." (pp. 218, 223)','So when your friend says only God forgives sins, agree. That is what we believe.'],
+['Out loud, as from the beginning','The New Testament word for confessing sins means to speak them out. The first Christians did it before the whole church; later the priest stood for them all. (pp. 228–230)','To be fair: the courtroom is how the book describes the Roman model. Catholics today also call Christ the physician and speak of healing.']],
+sort:{q:'Repentance, or a counterfeit?',p:'The four steps are seeing yourself, godly sorrow, saying it aloud, and a changed life. (pp. 232–233)',o:['Counterfeit','Repentance'],c:[
+['Deciding you are beyond God\'s help','p. 232',0,'Despair is called a second victory for the devil.'],
+['Paying back what you took','Luke 19:8',1,'Zacchaeus did it fourfold, in public.'],
+['Hating yourself','p. 232',0,'Sorrow for sin turns you toward God, not against yourself.'],
+['Starting again after the thousandth fall','p. 232',1,'Chrysostom says to repent a thousand times.'],
+['Feeling terrible and changing nothing','p. 233',0,'St. Kosmas says forgiveness has to show in what you do.'],
+['Going home and saying, "Father, I have sinned"','Luke 15:18–19',1,'The prodigal said it out loud.']],e:'St. John Climacus calls true repentance a joyful sorrow. (p. 232)'},
+src:[['Scripture',[['James 5:16','pp. 234–235','Confess to one another, and be healed.'],['John 20:22–23','p. 229','Christ breathes on the apostles and gives them this ministry.'],['Matthew 3:6','p. 228','The crowds confess their sins aloud to John.'],['2 Kingdoms (2 Samuel) 12:13','p. 228','David confesses, and hears God\'s forgiveness through Nathan.'],['1 John 1:9','p. 216','If we confess, He is faithful to forgive and cleanse.']]],
+['The Fathers',[['The Didache, 1st century','p. 229','Confess in church, so your offering may be pure.'],['Origen','p. 230','Tell your sin to a priest and look for the medicine.'],['St. Basil the Great','p. 230','Confess to those entrusted with God\'s mysteries.'],['Tertullian','pp. 235–238','Those who hide from confession are like the sick who hide an illness from the doctor.']]]],
+but:[['Only God can forgive sins','Yes. The priest is a witness and Christ\'s assistant, and God forgives through him. (pp. 219, 223)'],
+['I can go straight to God','You can, and should, every day. But when David sinned, God sent Nathan. He has always used people to speak His forgiveness. (pp. 228–229)'],
+['Isn\'t penance paying for your sins?','Not for us. We reject that idea too. A penance is medicine chosen for a particular wound. (pp. 219, 233–234)'],
+['Where is this in the Bible?','People confessed aloud to John at the Jordan, and believers in Ephesus came telling what they had done (Acts 19:18). James says to confess to one another. (p. 228)']],
+say:{ask:'Why do you confess to a man?',mine:'In Orthodox confession, you tell your sins to Christ with a priest standing beside you as a witness and spiritual doctor, and God forgives you through him, not by him. It isn\'t a legal transaction. It\'s how God heals us.',keys:['You confess to Christ','God forgives through the priest, not by him','It is healing, not a trial']}},
+
+9:{lamp:'Icons',h:'Where does the honor go?',i:'The same man bows in four different places. Choose one and follow where his honor ends up.',
+saw:[['God commanded images','He told Moses to put gold cherubim on the Ark, and the Ark held the Ten Commandments. So the commandment forbids idols, not every image. (Ex. 25:18; pp. 245–246)','The nations worshipped images as gods. That is its target.'],
+['God became visible','Before Bethlehem no one had seen God, so no one could paint Him. Then the Word became flesh, and people saw and touched Him. An icon of Christ says that this really happened. (pp. 247–248)','The Seventh Ecumenical Council taught this in 787. (pp. 252–253)']],
+sort:{q:'Worship, or honor?',p:'In the Bible the same gesture can mean either. You tell by who receives it and why. (pp. 254–255)',o:['Honor','Worship'],c:[
+['Abraham bows to the people of Heth','Gen. 23:7',0,'He is being courteous to his neighbors.'],
+['Peter falls down before Jesus','Luke 5:8',1,'He knows he is in God\'s presence.'],
+['Abram falls on his face','Gen. 17:3',1,'God is speaking to him.'],
+['A Jewish man kisses the Torah scroll','pp. 253–254',0,'He loves the One who gave it.'],
+['A hand on the heart for the flag','p. 255',0,'Nobody thinks this is idolatry.'],
+['Moses bows low on Sinai','Ex. 34:8',1,'The Lord has just passed before him.']],e:'St. John of Damascus gave each its own word: latreia for God alone, proskynesis for the honor given to holy people and things. (p. 255)'},
+src:[['Scripture',[['Exodus 25:18–22','pp. 245–246','Gold cherubim, and God speaking from between them.'],['3 Kingdoms (1 Kings) 6:23–29','p. 246','The Temple carved with cherubim, palms and flowers.'],['Colossians 1:15','p. 240','Christ is the image, the eikon, of the invisible God.'],['John 1:14; 1 John 1:1','pp. 247–248','They saw Him, heard Him and touched Him.']]],
+['The Fathers',[['St. John of Damascus','p. 248','I worship the Creator of matter, who became matter for me.'],['St. Basil the Great','p. 259','The honor shown to an image passes to its prototype.'],['St. Gregory the Great','p. 251','Pictures let those who can\'t read still read.'],['St. Gregory of Nyssa','pp. 258–260','Wept at a painting of the sacrifice of Isaac.']]]],
+but:[['Doesn\'t the Second Commandment forbid this?','It forbids making images to worship as gods. The same God ordered cherubim for His own sanctuary. (pp. 245–246)'],
+['You kiss them. Isn\'t that worship?','People kiss photos of someone they miss. They love the person, not the paper. Worship we give to God alone. (p. 253)'],
+['You can\'t paint God','You can\'t paint His divine nature, and we don\'t. An icon shows a Person, Jesus Christ, who has a human face. (p. 248)'],
+['Isn\'t this a later corruption?','Christians kept Polycarp\'s bones as precious around 155, and Basil explains honoring images in the 300s. The council of 787 defended an existing practice. (pp. 252, 258–259)']],
+say:{ask:'Aren\'t icons idols?',mine:'Because God became visible in Jesus, we can paint Him, and when we kiss an icon we\'re honoring the person in it the way you\'d kiss a photo of someone you love. We worship God alone.',keys:['God became visible in Christ','Honor passes to the person shown','Worship is for God alone']}},
+
+10:{lamp:'The Saints',h:'Why ask the dead to pray for you?',i:'Start before Easter, with a wall between the living and the departed. Then move forward.',
+saw:[['It all rests on Easter','If Christ has destroyed death, then dying doesn\'t cut anyone off from His Body. The saints are alive in Him, present at the Liturgy and praying. (Heb. 12:22–23; pp. 263–265)','"Pray" here just means "ask," as in the old phrase "pray tell." (p. 269)'],
+['Be honest about the evidence','The book itself says Scripture gives very little explicit evidence for asking the departed to pray. Its case is the Resurrection, the unity of the Body, and how early Christians prayed. (pp. 269–270)','The Reformers met this practice tangled up with merits and indulgences, which we reject too. (pp. 266–267)']],
+sort:{q:'Is this what the Orthodox believe?',p:'Watch for the ones that sound right but aren\'t.',o:YN,c:[
+['Christ is the one Mediator','1 Tim. 2:5',1,'He alone is God and man, and He alone redeems. (p. 276)'],
+['We worship the saints','p. 269',0,'We ask them to pray for us.'],
+['You may always pray to God directly','pp. 275–276',1,'The Church has never discouraged it.'],
+['The saints\' extra merits can shorten purgatory','pp. 266–267',0,'We don\'t teach purgatory or a treasury of merits.'],
+['Every baptized Christian is called to be a saint','p. 269',1,'At each Liturgy the priest says, "Holy things are for the holy."'],
+['The Bible plainly commands asking the departed to pray','p. 269',0,'Don\'t claim this. The book admits the direct evidence is thin.']],e:'Start with a simple question: "Would you pray for me?"'},
+src:[['Scripture',[['Matthew 22:32','pp. 269–271','He is the God of the living, not the dead.'],['Revelation 5:8','p. 261','The elders in heaven hold bowls filled with the prayers of the saints.'],['Hebrews 12:22–23','p. 271','In worship we come to angels and the spirits of the righteous.'],['Matthew 17:1–3','pp. 269–271','Moses and Elijah speak with Christ.'],['Revelation 6:9–10','p. 265','The martyrs under the altar cry out about events on earth.']]],
+['The Fathers',[['St. Cyprian of Carthage','pp. 272–274','Whoever dies first should keep praying for the other.'],['Origen','pp. 272–274','Angels and the souls of the saints pray with us.'],['St. Cyril of Jerusalem','pp. 272–274','At the Eucharist we name the saints so that God will hear their prayers for us.'],['Catacomb inscription, about 300','p. 274','Parents write on a one-year-old\'s grave: "Pray for your parents."']]]],
+but:[['There is only one Mediator','Yes, and the saints pray to Him. If that verse ruled out their prayers, it would also rule out asking your pastor to pray for you. (pp. 276–277)'],
+['Why not just go to God?','Do. But you still ask friends to pray for you, because we need each other. The saints are friends who are closer to Him. (pp. 275–276)'],
+['The Bible forbids contacting the dead','It forbids sorcery (Deut. 18:11). We don\'t summon anyone or ask for secret knowledge. We ask people alive in Christ to pray. (p. 276)'],
+['How could they hear you?','Not by any power of their own. The martyrs in Revelation know what is happening on earth, and the book says the saints hear because Christ hears. (p. 277)']],
+say:{ask:'Why do you pray to dead people?',mine:'Because Jesus defeated death, Christians who\'ve died are still alive in Him and still part of His Body, so we ask them to pray for us the same way we\'d ask a friend, never in place of Christ.',keys:['Christ defeated death, so they are alive','We ask, as we would ask a friend','Never in place of Christ']}},
+
+11:{lamp:'The Virgin Mary',h:'Why does Mary matter so much?',i:'The first Christians called her the New Eve. Move forward and watch the knot come loose, one loop at a time.',
+saw:[['Her yes was free','She could have said no. If she had been made unable to sin, there would be no victory to honor. She is one of us, and she chose God. (pp. 292–293)','St. Irenaeus says Eve\'s knot was untied by Mary\'s obedience. (p. 282)'],
+['It is really about Jesus','He took His flesh from her. If her nature were different from ours, He would have saved some other kind of human being. (pp. 290, 293)','Many evangelicals are frightened by prayers to Mary. Speak to the fear before the doctrine. (pp. 287–288)']],
+sort:{q:'Is this what the Orthodox believe?',p:'Your friend may be surprised by how much you agree on.',o:YN,c:[
+['Mary needed a Savior','pp. 290–291',1,'She was mortal, a daughter of Adam like us.'],
+['She was conceived without original sin','p. 288',0,'That is Rome\'s 1854 dogma. The book calls it unnecessary and untrue.'],
+['We worship her','p. 253',0,'Worship belongs to God alone. We honor her above all the saints.'],
+['She was free to say no','pp. 292–293',1,'That is why her yes is her glory.'],
+['She is co-redeemer with Christ','p. 288',0,'The author calls that idea unorthodox.'],
+['She is rightly called the Mother of God','p. 290',1,'Because the child she bore is God. Theotokos means God-bearer.']],e:'Leading with what you both reject removes the biggest obstacle.'},
+src:[['Scripture',[['Luke 1:48','p. 279','All generations will call her blessed.'],['Luke 1:38','p. 281','Let it be to me according to your word.'],['Luke 1:43','pp. 295–297','Elizabeth, filled with the Spirit, calls her the mother of my Lord.'],['John 2:3–10','p. 303','At Cana she asks, and He acts.'],['John 19:26–27','pp. 295–297','From the Cross, Christ says, "Behold your mother."']]],
+['The Fathers',[['St. Justin Martyr','p. 282','Eve took in the serpent\'s word; Mary took in the Word at the angel\'s message.'],['St. Irenaeus of Lyons','pp. 282–283','Mary\'s obedience undid the knot of Eve\'s disobedience.'],['Tertullian','p. 283','What was ruined through a woman was restored through a woman.'],['St. John Maximovitch','pp. 292–293','There is no victory without an adversary.']]]],
+but:[['The Bible hardly mentions her','It says all generations will call her blessed, and an angel and Elizabeth both honor her. Ask your friend how his church keeps Luke 1:48. (pp. 301–302)'],
+['Jesus said, "Who is My mother?"','He says His family is whoever does the Father\'s will, and no one did it more fully than she did. (Matt. 12:49–50; pp. 302–303)'],
+['Didn\'t He rebuke her at Cana?','"Woman" was a respectful way to speak. And look at what He did: she asked, and He turned the water into wine. (p. 303)'],
+['Isn\'t this just Catholic?','The Reformers honored her highly too. Check any Luther or Calvin quote before you use it, since some that circulate are hard to trace. (pp. 286–287, 299–301)'],
+['Do you believe everyone inherits Adam\'s guilt?','No. We inherit mortality and a wounded nature, not guilt. That is why we never needed the Immaculate Conception. (p. 290) To be fair, Catholics today also say original sin isn\'t a personal fault.']],
+say:{ask:'Do you worship Mary?',mine:'We honor Mary because God chose her to give His Son a human body. She\'s the New Eve who said yes, the living ark who carried God. We never worship her, but we do what she said every generation would do: call her blessed.',keys:['No, we never worship her','She freely said yes, the New Eve','It is about who her Son is']}}
+};
+
+/* ================= SAVED IN THIS BROWSER ONLY ================= */
+const get=k=>{try{return JSON.parse(localStorage.getItem('ktf-'+k))}catch{return null}};
+const put=(k,v)=>{try{localStorage.setItem('ktf-'+k,JSON.stringify(v))}catch{}};
+const NAMES=['church','grace','salvation','justification','tradition','eucharist','priesthood','confession','icons','saints','mary'];
+
+/* ================= HOME ================= */
+let thread=0;
+$('lamps').innerHTML='<svg aria-hidden="true"><path id="cord" fill="none" stroke="#ffd36e" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round"/></svg>'+NAMES.map((n,i)=>`<a class="lamp" href="#${n}" data-c="${i+1}">${lampSVG}<b>${LESSON[i+1].lamp}</b><small></small></a>`).join('');
+$('chips').innerHTML=TH.map((t,i)=>`<button data-t="${i}">${t[0]}</button>`).join('');
+/* Dotted cord from flame to flame along the chosen thread */
+const cord=()=>{const box=$('lamps').getBoundingClientRect();if(!box.width)return;
+ const p=[...document.querySelectorAll('.lamp.on svg')].map(s=>{const r=s.getBoundingClientRect();return[r.x-box.x+r.width/2,r.y-box.y+r.height*.5]});
+ $('cord').setAttribute('d',p.map(([x,y],i)=>{if(!i)return`M${x} ${y}`;const[a,b]=p[i-1];return`Q${(a+x)/2} ${Math.max(b,y)+34} ${x} ${y}`}).join(''))};
+const showThread=i=>{thread=i;const t=TH[i],k=Object.keys(t[2]).map(Number);
+ document.querySelectorAll('.lamp').forEach(l=>l.classList.toggle('on',k.includes(+l.dataset.c)));
+ document.querySelectorAll('#chips button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));cord();
+ $('info').innerHTML=`<h2>${t[0]}</h2><p style="margin-top:8px;font-size:21px">${t[1]}</p><ul class="run">${k.map(c=>`<li><a href="#${NAMES[c-1]}">${LESSON[c].lamp}</a><p>${t[2][c]}</p></li>`).join('')}</ul>`};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b)showThread(+b.dataset.t)};
+const roCord=new ResizeObserver(cord);roCord.observe($('lamps'));
+const marks=()=>{let n=0;document.querySelectorAll('.lamp').forEach(l=>{const d=get('done'+l.dataset.c);n+=!!d;l.querySelector('small').textContent=d?'Finished ✓':''});
+ $('tally').textContent=n?`${n} of 11 finished.`:''};
+
+/* ================= JUSTIFICATION joins the same engine ================= */
+SCENE[4]={path:ST.map(s=>[s[0],s[1],s[2],s[3]]),flip:[['lift','Look beneath the robe','Cover him again']],
+ art:()=>`<div class="pair"><div><h3>Declared righteous</h3>${icon('L',1)}</div><div><h3>Made righteous</h3>${icon('R',0)}</div></div>`,
+ draw:s=>{const t=ST[s.step];pose('L',t[4],.12);pose('R',t[5],t[6]);show('Lscr',t[7]);show('Lrobe',t[7]?(s.on.lift?.14:1):0);$('Lscr').style.transform=t[7]?'none':'translateY(-60px)';$('Lrobe').style.transform=t[7]?'none':'translateY(-90px)'}};
+
+/* ================= LESSON ENGINE ================= */
+let cur=0;const S={};
+const fresh=n=>({step:0,on:{},val:SCENE[n].range?SCENE[n].range[3]:0,last:null,sorted:{},seen:false,mine:get('mine'+n)||'',k:[]});
+const st=n=>S[n]=S[n]||fresh(n);
+const drawScene=()=>{const s=st(cur),c=SCENE[cur],list=c.path||c.pick,r=c.draw(s)||(list[s.step].slice(1));
+ $('now').textContent=r[0];$('cap').className=r.length>2?'two':'';$('cap').innerHTML=r.slice(1).map(x=>`<p><b>${x[0]}</b>${x[1]}</p>`).join('');
+ document.querySelectorAll('#ctl [data-s]').forEach((b,i)=>{b.classList.toggle('done',!!c.path&&i<s.step);i==s.step?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ document.querySelectorAll('#ctl [data-x]').forEach(b=>{const on=!!s.on[b.dataset.x],f=c.flip.find(f=>f[0]==b.dataset.x);b.setAttribute('aria-pressed',on);if(f[2])b.textContent=on?f[2]:f[1]});
+ const nx=$('next');if(nx)nx.textContent=s.step==c.path.length-1?'Start again':'Next'};
+const drawCards=()=>{const L=LESSON[cur].sort,s=st(cur).sorted;
+ $('cards').innerHTML=L.c.map((w,i)=>`<div class="c"><p><b>${w[0]}</b> <span class="note">${w[1]}</span></p>${i in s?`<p class="ans"><b>${s[i]==w[2]?'Right.':'Not quite.'} ${L.o[w[2]]}.</b> ${w[3]}</p>`:`<div class="row">${L.o.map((o,v)=>`<button class="ghost" data-w="${i}" data-v="${v}">${o}</button>`).join('')}</div>`}</div>`).join('');
+ const n=Object.keys(s).length,r=L.c.filter((w,i)=>s[i]===w[2]).length;
+ $('score').innerHTML=n<L.c.length?`<b>${n} of ${L.c.length} sorted.</b>`:`<b>${r} of ${L.c.length} right.</b> ${L.e} <button class="ghost" id="again">Sort again</button>`};
+const openLesson=n=>{cur=n;const L=LESSON[n],c=SCENE[n],s=st(n),list=c.path||c.pick;
+ $('ttl').textContent=L.h;$('intro').textContent=L.i;$('stage').className='s'+n;$('stage').innerHTML=c.art();
+ $('ctl').innerHTML=(c.path?`<div id="steps" style="--n:${list.length}">${list.map((p,i)=>`<button data-s="${i}">${p[0]}</button>`).join('')}</div>`:c.pick?`<div class="picks">${list.map((p,i)=>`<button data-s="${i}">${p[0]}</button>`).join('')}</div>`:'')
+  +(c.range?`<label id="rl" for="rng">${c.range[0]}</label><input type="range" id="rng" min="${c.range[1]}" max="${c.range[2]}" value="${s.val}">`:'')
+  +(c.verb?`<p class="verb">${c.verb}</p>`:'')
+  +`<div class="${c.verb?'picks':'row'}">${c.path?'<button class="btn" id="next">Next</button>':''}${(c.flip||[]).map(f=>`<button class="${c.verb?'':'ghost'}" data-x="${f[0]}">${f[1]}</button>`).join('')}</div>`
+  +(c.act?`<div class="row" style="margin-top:10px">${c.act.map(a=>`<button class="ghost" data-a="${a[0]}">${a[1]}</button>`).join('')}</div>`:'');
+ $('saw').innerHTML=L.saw.map(x=>`<div><h3>${x[0]}</h3><p>${x[1]}</p><p class="note">${x[2]}</p></div>`).join('');
+ $('sq').textContent=L.sort.q;$('sp').textContent=L.sort.p;
+ $('src').innerHTML=L.src.map(([h,l])=>`<div><h3>${h}</h3><dl>${l.map(x=>`<dt>${x[0]} <span>${x[1]}</span></dt><dd>${x[2]}</dd>`).join('')}</dl></div>`).join('');
+ $('but').innerHTML=L.but.map((b,i)=>`<details${i?'':' open'}><summary>${b[0]}</summary><p>${b[1]}</p></details>`).join('');
+ $('ask').textContent=`A Protestant friend asks, "${L.say.ask}" What would you say?`;$('mine').value=s.mine;
+ $('model').textContent='"'+L.say.mine+'"';$('keys').innerHTML=L.say.keys.map((k,i)=>`<label><input type="checkbox" id="k${i}"${s.k[i]?' checked':''}>${k}</label>`).join('');
+ $('done').textContent=`The lamp for ${L.lamp} is lit.`;$('cmp').hidden=!s.seen;
+ const nxt=n%11+1;$('nextL').textContent='Next lamp: '+LESSON[nxt].lamp;$('nextL').href='#'+NAMES[nxt-1];
+ drawScene();drawCards()};
+/* One handler for the whole scene: stages, switches and "do them all" buttons. The picture itself can be tapped too. */
+const act=e=>{const b=e.target.closest('[data-s],[data-x],[data-a],#next');if(!b)return;const s=st(cur),c=SCENE[cur],d=b.dataset;
+ if(b.id=='next'){s.step=(s.step+1)%c.path.length;if(!s.step)s.on={}}
+ else if(d.s)s.step=+d.s;
+ else if(d.x){s.on[d.x]=!s.on[d.x];s.last=d.x}
+ else{const all=d.a=='only'||d.a=='all8';s.on={};if(all)c.flip.forEach(f=>{if(d.a!='only'||f[0]!='a')s.on[f[0]]=true});s.last=null}
+ drawScene()};
+$('ctl').onclick=act;$('stage').onclick=act;
+$('ctl').oninput=e=>{if(e.target.id=='rng'){st(cur).val=+e.target.value;drawScene()}};
+$('sort').onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=st(cur);if(b.id=='again')s.sorted={};else s.sorted[b.dataset.w]=+b.dataset.v;drawCards()};
+$('mine').oninput=()=>{st(cur).mine=$('mine').value;put('mine'+cur,$('mine').value)};
+$('keys').onchange=()=>{st(cur).k=[0,1,2].map(i=>$('k'+i).checked)};
+$('compare').onclick=()=>{st(cur).seen=true;$('cmp').hidden=false;put('done'+cur,1);marks()};
+const goHome=()=>{history.replaceState(null,'',location.pathname+location.search);route()};
+$('back').onclick=$('home2').onclick=goHome;
+const route=()=>{const n=NAMES.indexOf(location.hash.slice(1))+1;$('home').hidden=!!n;$('lesson').hidden=!n;if(n)openLesson(n);else{cord();marks()}scrollTo(0,0)};
+addEventListener('hashchange',route);
+
+/* ================= START (restores your place if the page reloads) ================= */
+const start=d=>{if(d?.S)Object.assign(S,d.S);showThread(d?.thread??0);route()};
+start();
+document.fonts?.ready.then(cord);
+}
+</script>
+</body>
+</html>
