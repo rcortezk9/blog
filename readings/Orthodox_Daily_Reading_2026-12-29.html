@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orthodox Daily Reading — 2026-12-29</title>
+<script>
+try { var t = localStorage.getItem('theoria-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<style>
+
+/* Colors: deep red accent on white. */
+:root{--ink:#1d1b1a;--muted:#6b6560;--accent:#9b2335;--line:#ebe6e0;--bg:#fff;--surface:#fff;--quote:#3a3532;--on-accent:#fff;color-scheme:light}
+/* Dark mode: warm near-black with a lighter red so it stays readable.
+   Used when the system asks for dark (and the reader hasn't picked light),
+   or when the reader picked dark with the toggle. Screen only, so printing
+   always uses the light colors above. The two blocks hold the same colors. */
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+@media screen{:root[data-theme=dark]{--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;line-height:1.7}
+.hero{padding:4rem 1.5rem 2rem;max-width:44rem;margin:0 auto;position:relative}
+/* Light/dark toggle: a small round button in the header's top corner.
+   It shows a moon in light mode and a sun in dark mode. */
+.theme-btn{position:absolute;top:1.4rem;right:1.5rem;width:2.1rem;height:2.1rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--muted);font-size:1rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme-btn:hover{color:var(--accent);border-color:var(--accent)}
+.theme-btn .to-light{display:none}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme-btn .to-light{display:inline}:root:not([data-theme=light]) .theme-btn .to-dark{display:none}}
+:root[data-theme=dark] .theme-btn .to-light{display:inline}:root[data-theme=dark] .theme-btn .to-dark{display:none}
+.kicker{font:600 .72rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font:700 2.6rem/1.1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.02em;margin:.7rem 0 .8rem}
+.meta{font:400 .85rem system-ui,sans-serif;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.meta span{border:1px solid var(--accent);border-radius:99px;padding:.25rem .7rem;color:var(--accent)}
+main{max-width:44rem;margin:0 auto;padding:0 1.5rem 4rem}
+section{padding-top:1rem}main{padding-top:1rem}
+main h1{font:700 .75rem system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:3rem 0 1.2rem;display:flex;align-items:center;gap:1rem}
+main h1::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font:650 1.35rem/1.3 system-ui,sans-serif;letter-spacing:-.01em;margin:2.2rem 0 .7rem}
+h3{font:600 1.05rem system-ui,sans-serif;margin:1.8rem 0 .4rem}
+blockquote{margin:1.5rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--accent);font-size:1.12rem;font-style:italic;color:var(--quote)}
+section:first-child>p:first-of-type::first-letter{float:left;font-size:3.4rem;line-height:.9;padding:.3rem .5rem 0 0;color:var(--accent);font-weight:700}
+ul{padding-left:1.2rem}li{margin:.4rem 0}li::marker{color:var(--accent)}
+footer{max-width:44rem;margin:0 auto;padding:2rem 1.5rem 4rem;border-top:1px solid var(--line);font:400 .8rem system-ui,sans-serif;color:var(--muted)}
+@media(max-width:32rem){.hero h1{font-size:2rem}}
+
+/* Paper: plain black on white, tidy page breaks. */
+@page{margin:1.8cm}
+/* "Read the passage" button and its pop-up. */
+.read-btn{font:600 .78rem system-ui,sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:99px;padding:.3rem .8rem;margin:-.1rem 0 .8rem;cursor:pointer}
+.read-btn:hover{background:var(--accent);color:var(--on-accent)}
+dialog.passage{width:min(40rem,92vw);max-height:85vh;border:0;border-radius:14px;padding:0;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink);background:var(--surface)}
+dialog.passage::backdrop{background:rgba(20,15,10,.45)}
+.passage-head{position:sticky;top:0;background:var(--surface);display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem .6rem;border-bottom:1px solid var(--line)}
+.passage-head h2{margin:0;font-size:1.15rem}
+.close-btn{font-size:1.6rem;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer}
+.close-btn:focus:not(:focus-visible){outline:none}
+.passage-text{padding:1rem 1.4rem .2rem}
+.passage-text sup{font:600 .62rem system-ui,sans-serif;color:var(--accent);margin-right:.15rem}
+.passage-text .ch{float:left;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);margin:.2rem .5rem 0 0}
+.passage-src{padding:0 1.4rem 1.2rem;margin:0;font:400 .75rem system-ui,sans-serif;color:var(--muted)}
+/* Opening motion: the box rises a little and grows into place while the
+   page behind it dims. Keyframes replay every time showModal() opens it,
+   because the dialog goes from display:none to shown. Short (220ms) so it
+   feels quick, not showy. */
+dialog.passage[open]{animation:passage-in .22s cubic-bezier(.2,.8,.3,1)}
+dialog.passage[open]::backdrop{animation:backdrop-in .22s ease-out}
+@keyframes passage-in{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes backdrop-in{from{opacity:0}to{opacity:1}}
+/* People who ask their system for less motion get the pop-up instantly. */
+@media(prefers-reduced-motion:reduce){dialog.passage[open],dialog.passage[open]::backdrop{animation:none}}
+
+@media print{
+  .read-btn,dialog,.theme-btn{display:none}
+  body{background:#fff;color:#000}
+  .hero{padding:0 0 1.5rem;border-bottom:1px solid #999}
+  .meta span{border-color:#999;color:#000}main h1,.kicker{color:#000}blockquote{border-color:#000;color:#000}
+  section:first-child>p:first-of-type::first-letter{color:#000}
+  h1,h2,h3{break-after:avoid}blockquote,li{break-inside:avoid}p{orphans:3;widows:3}
+}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <button class="theme-btn" type="button" aria-label="Switch between light and dark mode" title="Light / dark"><span class="to-dark">&#9790;</span><span class="to-light">&#9728;</span></button>
+  <div class="kicker">Daily Readings</div>
+  <h1>Orthodox Daily Reading</h1>
+  <div class="meta"><span>Tuesday, December 29, 2026</span><span>~7 min read</span><span>Hebrews 2:11-18 · Matthew 2:13-23</span></div>
+</header>
+<main>
+<section>
+<h1>The Readings</h1>
+<h3>Hebrews 2:11-18</h3>
+<button class="read-btn" type="button" data-open="passage-0">Read Hebrews 2:11-18 ›</button>
+<p>The author of Hebrews is explaining to Jewish Christians why the divine Son, who is greater than the angels (ch. 1), had to suffer and die. Here he gives his answer. The Son took on the same flesh and blood as “the children,” calls them brethren, and enters death so that He can free them from it. As He was tempted Himself, He becomes the merciful High Priest who can help those who are tempted.</p>
+<blockquote>
+<p>“For in that He Himself has suffered, being tempted, He is able to aid those who are tempted.” (v. 18)</p>
+</blockquote>
+<h3>Matthew 2:13-23</h3>
+<button class="read-btn" type="button" data-open="passage-1">Read Matthew 2:13-23 ›</button>
+<p>The magi have left, and the Holy Family is in danger right away. An angel warns Joseph in a dream, and he takes “the young Child and His mother” by night into Egypt. Herod then slaughters the boys of Bethlehem, the Holy Innocents, whom the Church commemorates on December 29. After Herod dies, Joseph is warned again and settles the family in Nazareth. Matthew reads each step as a fulfilled prophecy: Hosea’s “Out of Egypt,” Jeremiah’s Rachel weeping, and “He shall be called a Nazarene.”</p>
+<blockquote>
+<p>“Out of Egypt I called My Son.” (v. 15)</p>
+</blockquote>
+</section>
+<section>
+<h1>Unified Analysis</h1>
+<h2>The Thread</h2>
+<p>At Christmas the eternal Son did not take on a safe, sheltered humanity. He took on our real condition, which includes being hunted, exiled, afraid, and exposed to death, and He made Himself like His brethren “in all things.” The Child who flees Herod by night is the same High Priest who, by entering our death, destroys the one who held it and frees us from the slavery that the fear of death produces. On the feast of the Holy Innocents the Church shows you both truths together. Christ shares your vulnerability completely, and because He does, death no longer has the last word over anyone who belongs to Him.</p>
+<h2>Deep Dive</h2>
+<h3>The Joint Argument</h3>
+<p>Hebrews makes the claim and Matthew shows it happening. Hebrews says the Son “likewise shared in the same” flesh and blood. Matthew shows that flesh as an infant who has to be carried at night across a border to escape a king’s sword. Hebrews says He “does give aid to the seed of Abraham.” Matthew shows Him reliving Israel’s story: He goes down into Egypt, is called out again as God’s true Son, and grows up in a despised town. The fear of death, which according to Hebrews holds humanity in lifelong bondage, is exactly what drives Herod. Herod murders children out of fear of losing his throne. The Innocents die under that tyranny, but the Church honours them as martyrs, the first to share the death of Him who came to break death’s power. So the two readings together say that Christ heals by entering our condition, not by staying outside it, and that this entering begins in the manger and in exile, not only at the Cross.</p>
+<h3>How Each Reading Contributes</h3>
+<ul>
+<li><strong>Hebrews 2:11-18</strong>: Supplies the theology. The Incarnation is real kinship (“all of one”). Its purpose is to defeat death and the devil. Its result is a High Priest who knows temptation from the inside and so can help us in it.</li>
+<li><strong>Matthew 2:13-23</strong>: Supplies the history and the typology. The Son relives the Exodus, Pharaoh’s cruelty returns in Herod, and Rachel’s weeping is heard again. It shows what it costs God to become “like His brethren”: danger, flight, grief, and obscurity.</li>
+</ul>
+<h3>Tension or Objection</h3>
+<p><strong>“If Jesus is God, why does He run? Why didn’t He save the Innocents?”</strong> This is Pseudo-Chrysostom’s own question: “Who shall deliver from the enemy’s hand, if He Himself fears His enemies?” Read together, the passages answer it. Christ’s victory over death is not one more display of worldly power, which is how Herod thinks, and how the Jews expected the Messiah to act, as the OSB notes on Hebrews 2:5-18 point out. The Son chose to be truly weak: “in all things He had to be made like His brethren.” The Innocents were not abandoned. They died before He did, but they belong to His victory, which is why the Church crowns them as saints and does not merely mourn them as victims. Rachel refuses to be comforted, and the Gospel answers her with the One who will come back out of exile and, later, out of the tomb.</p>
+<h2>Patristic &amp; Ascetic Formation</h2>
+<h3>The Father’s Reading</h3>
+<p>Pseudo-Chrysostom, as quoted in the Catena Aurea, gives two reasons for the flight. First, the Son “ought to observe… the law of that human nature which He took on Him; and human nature and infancy must flee before threatening power.” This is Hebrews 2:17 acted out: He is made like us in all things, including an infant’s helplessness. Second, the flight teaches that “Christians when persecution makes it necessary should not be ashamed to fly.” He also sees mercy in where the family fled. Egypt, which once persecuted God’s firstborn, now guards His firstborn Son, and is “called to the waters of baptism to receive life.” Theodoret makes sure we do not misread this closeness. Christ and we “have one Father,” but “He is Son by nature, we by grace.” Augustine says the same thing: the Only-begotten becomes “firstborn” among those adopted. The OSB note on Hebrews 2:17 states the principle underneath: “what is not assumed is not healed.” Taken together, the Fathers’ message is this: do not be scandalised by Christ’s weakness. Every fear, every exile, and every flight He took on has now been healed from within.</p>
+<h3>Ascetic Movement</h3>
+<p>These readings expose the passion that Hebrews 2:15 names directly, the fear of death and the slavery (<em>douleia</em>) it creates. As the OSB note says, “the fear of death leads one to sin.” Herod shows where that passion ends up: grasping and violent self-protection. Against it the readings grow trusting humility (<em>tapeinosis</em>), seen in Joseph, who gets up, takes the Child, and goes “by night” without arguing. They also grow sober <em>nepsis</em>, which in Joseph’s case means listening for God’s warnings. This belongs to the stage of <em>katharsis</em>: you learn to bring your temptations (<em>peirasmoi</em>) to the One who was tempted, so that you stop obeying the <em>logismoi</em> of fear. The <em>Remembrance of Death</em> also changes character. It becomes the calm memory of the One who emptied death of its power, not a source of anxiety.</p>
+<h3>Orthodox Practice Connection</h3>
+<p>Pray the <strong>Jesus Prayer</strong> at the moment temptation or fear starts, rather than afterward. Hebrews 2:18 promises that the One who “Himself has suffered, being tempted” is “able to aid.” When you say “Lord Jesus Christ, Son of God, have mercy on me,” you are calling on a Brother who knows that trial from the inside, not a distant judge. You can also bring the fears that drive your sins into <strong>Confession</strong> as fears, and name them. That is how you hand your bondage to the “merciful and faithful High Priest.”</p>
+<h2>Practical Application</h2>
+<p>You probably have a Herod of your own: some fear that pushes you to control things, defend yourself, or hurt others so that you keep what you think is yours. Today, notice where fear of loss, of being unimportant, or of death is steering your choices, and say plainly to Christ, “You were afraid with me in the night. Lead me.” Like Joseph, obey the next small instruction you are given, even if it means a detour to a Nazareth you would not have picked.</p>
+<h2>Biblical Threads</h2>
+<ul>
+<li><strong>Hosea 11:1 / Exodus 1:16-22</strong>: Matthew deliberately retells the Exodus. Herod is a new Pharaoh, and Christ is the true Israel, the Son called out of Egypt (OSB on Mt 2:15-16).</li>
+<li><strong>Psalm 22:22 in Hebrews 2:12</strong>: “I will declare Your name to My brethren” comes from the Psalm of the Cross. The suffering Messiah, once He has come through death, calls the redeemed His brothers.</li>
+<li><strong>Jeremiah 38:15-17 (LXX) and Genesis 39-47</strong>: Rachel’s weeping is answered by a promise that her children will return from exile. In the same way Joseph of the Old Testament found safety in Egypt for God’s people, as Joseph the Betrothed now does for the Saviour.</li>
+</ul>
+</section>
+<section>
+<h1>Daily Formation Synthesis</h1>
+<blockquote>
+<p><strong>What is the Church teaching your soul today?</strong></p>
+</blockquote>
+<p>Today the Church calls you to stop being afraid of your own weakness, because the Son of God has taken it on. He did not come into the world above its dangers. He came as an infant carried through the dark, with soldiers’ swords behind Him and an unfamiliar land ahead. Beside His cradle the Church places the Holy Innocents, little martyrs whose deaths look like simple defeat, and she sings that they now rest in Christ’s victory. If He shared their death, He shares yours. If He was tempted, He is with you in your temptation now. The fear of death has kept you a slave all your life, and it has no right to rule you any longer. Get up like Joseph, take the Child and His Mother into the night of whatever you are facing, and trust that the One who was called out of Egypt will call you out as well.</p>
+<p><strong>Ascetic posture for today:</strong> Whenever fear or temptation stirs, stop and pray the Jesus Prayer to your Brother and High Priest who was tempted Himself, and then do the next faithful thing without grasping.</p>
+<h2>Sources</h2>
+<ul>
+<li>Orthodox Study Bible (OSB), fetched from local Theoria DB, with study notes on Hebrews 2 and Matthew 2</li>
+<li>Theodoret of Cyrus, <em>Interpretation of Hebrews</em> 2</li>
+<li>Augustine of Hippo, <em>On Faith and the Creed</em> 4.6</li>
+<li>Origen, <em>Homilies on Isaiah</em> 4</li>
+<li>Catena Aurea on Matthew 2: Pseudo-Chrysostom; Hilary; also Remigius and Rabanus (medieval Western writers, not Fathers; consulted but not relied on)</li>
+</ul>
+</section>
+
+</main>
+<footer>Shared from Theoria &middot; Scripture from the Orthodox Study Bible</footer>
+<script>
+document.querySelector('.theme-btn').addEventListener('click', function () {
+  var root = document.documentElement;
+  var now = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var next = now === 'dark' ? 'light' : 'dark';
+  root.dataset.theme = next;
+  try { localStorage.setItem('theoria-theme', next); } catch (e) {}
+});
+</script>
+<dialog id="passage-0" class="passage">
+<div class="passage-head"><h2>Hebrews 2:11-18</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">2</span><sup>11</sup>For both He who sanctifies and those who are being sanctified are all of one, for which reason He is not ashamed to call them brethren, <sup>12</sup>saying: “I will declare Your name to My brethren; In the midst of the assembly I will sing praise to You.” <sup>13</sup>And again: “I will put My trust in Him.” And again: “Here am I and the children whom God has given Me.” <sup>14</sup>Inasmuch then as the children have partaken of flesh and blood, He Himself likewise shared in the same, that through death He might destroy him who had the power of death, that is, the devil, <sup>15</sup>and release those who through fear of death were all their lifetime subject to bondage. <sup>16</sup>For indeed He does not give aid to angels, but He does give aid to the seed of Abraham. <sup>17</sup>Therefore, in all things He had to be made like His brethren, that He might be a merciful and faithful High Priest in things pertaining to God, to make propitiation for the sins of the people. <sup>18</sup>For in that He Himself has suffered, being tempted, He is able to aid those who are tempted. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<dialog id="passage-1" class="passage">
+<div class="passage-head"><h2>Matthew 2:13-23</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">2</span><sup>13</sup>Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise, take the young Child and His mother, flee to Egypt, and stay there until I bring you word; for Herod will seek the young Child to destroy Him.” <sup>14</sup>When he arose, he took the young Child and His mother by night and departed for Egypt, <sup>15</sup>and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called My Son.” <sup>16</sup>Then Herod, when he saw that he was deceived by the wise men, was exceedingly angry; and he sent forth and put to death all the male children who were in Bethlehem and in all its districts, from two years old and under, according to the time which he had determined from the wise men. <sup>17</sup>Then was fulfilled what was spoken by Jeremiah the prophet, saying: <sup>18</sup>“A voice was heard in Ramah , Lamentation, weeping, and great mourning, Rachel weeping for her children, Refusing to be comforted, Because they are no more.” <sup>19</sup>Now when Herod was dead, behold, an angel of the Lord appeared in a dream to Joseph in Egypt, <sup>20</sup>saying, “Arise, take the young Child and His mother, and go to the land of Israel, for those who sought the young Child’s life are dead.” <sup>21</sup>Then he arose, took the young Child and His mother, and came into the land of Israel. <sup>22</sup>But when he heard that Archelaus was reigning over Judea instead of his father Herod, he was afraid to go there. And being warned by God in a dream, he turned aside into the region of Galilee. <sup>23</sup>And he came and dwelt in a city called Nazareth, that it might be fulfilled which was spoken by the prophets, “He shall be called a Nazarene.” </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<script>
+document.querySelectorAll('[data-open]').forEach(function (b) {
+  b.addEventListener('click', function () { document.getElementById(b.dataset.open).showModal(); });
+});
+document.querySelectorAll('dialog.passage').forEach(function (d) {
+  d.querySelector('.close-btn').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+});
+</script>
+
+</body>
+</html>
