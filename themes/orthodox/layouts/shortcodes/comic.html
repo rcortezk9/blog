@@ -1,0 +1,5 @@
+{{- /* One comic panel. Usage: {{< comic src="room-in-the-cave/01-census.webp" alt="..." >}}  Files live in assets/comics/ */ -}}
+{{- $src := .Get "src" -}}
+{{- $img := resources.Get (printf "comics/%s" $src) -}}
+{{- if not $img }}{{ errorf "comic: image not found: %s (%s)" $src .Position }}{{ end -}}
+<figure class="comic-panel"><a href="{{ $img.RelPermalink }}" title="Open the full-size picture"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async"></a></figure>

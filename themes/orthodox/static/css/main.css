@@ -665,3 +665,12 @@ img { max-width: 100%; height: auto; }
   .site-nav { flex-wrap: wrap; row-gap: 0.6rem; }
   .nav-links { flex-wrap: wrap; gap: 0.7rem 1rem; }
 }
+
+/* Comic panels placed inside a story */
+.comic-panel { margin: 1.8rem 0; }
+.comic-panel img {
+  display: block;
+  width: auto;
+  max-height: 34rem;   /* keeps tall panels from filling the screen */
+  margin: 0 auto;
+}
