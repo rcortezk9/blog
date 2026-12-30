@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orthodox Daily Reading — 2026-12-30</title>
+<script>
+try { var t = localStorage.getItem('theoria-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<style>
+
+/* Colors: deep red accent on white. */
+:root{--ink:#1d1b1a;--muted:#6b6560;--accent:#9b2335;--line:#ebe6e0;--bg:#fff;--surface:#fff;--quote:#3a3532;--on-accent:#fff;color-scheme:light}
+/* Dark mode: warm near-black with a lighter red so it stays readable.
+   Used when the system asks for dark (and the reader hasn't picked light),
+   or when the reader picked dark with the toggle. Screen only, so printing
+   always uses the light colors above. The two blocks hold the same colors. */
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+@media screen{:root[data-theme=dark]{--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;line-height:1.7}
+.hero{padding:4rem 1.5rem 2rem;max-width:44rem;margin:0 auto;position:relative}
+/* Light/dark toggle: a small round button in the header's top corner.
+   It shows a moon in light mode and a sun in dark mode. */
+.theme-btn{position:absolute;top:1.4rem;right:1.5rem;width:2.1rem;height:2.1rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--muted);font-size:1rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme-btn:hover{color:var(--accent);border-color:var(--accent)}
+.theme-btn .to-light{display:none}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme-btn .to-light{display:inline}:root:not([data-theme=light]) .theme-btn .to-dark{display:none}}
+:root[data-theme=dark] .theme-btn .to-light{display:inline}:root[data-theme=dark] .theme-btn .to-dark{display:none}
+.kicker{font:600 .72rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font:700 2.6rem/1.1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.02em;margin:.7rem 0 .8rem}
+.meta{font:400 .85rem system-ui,sans-serif;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.meta span{border:1px solid var(--accent);border-radius:99px;padding:.25rem .7rem;color:var(--accent)}
+main{max-width:44rem;margin:0 auto;padding:0 1.5rem 4rem}
+section{padding-top:1rem}main{padding-top:1rem}
+main h1{font:700 .75rem system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:3rem 0 1.2rem;display:flex;align-items:center;gap:1rem}
+main h1::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font:650 1.35rem/1.3 system-ui,sans-serif;letter-spacing:-.01em;margin:2.2rem 0 .7rem}
+h3{font:600 1.05rem system-ui,sans-serif;margin:1.8rem 0 .4rem}
+blockquote{margin:1.5rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--accent);font-size:1.12rem;font-style:italic;color:var(--quote)}
+section:first-child>p:first-of-type::first-letter{float:left;font-size:3.4rem;line-height:.9;padding:.3rem .5rem 0 0;color:var(--accent);font-weight:700}
+ul{padding-left:1.2rem}li{margin:.4rem 0}li::marker{color:var(--accent)}
+footer{max-width:44rem;margin:0 auto;padding:2rem 1.5rem 4rem;border-top:1px solid var(--line);font:400 .8rem system-ui,sans-serif;color:var(--muted)}
+@media(max-width:32rem){.hero h1{font-size:2rem}}
+
+/* Paper: plain black on white, tidy page breaks. */
+@page{margin:1.8cm}
+/* "Read the passage" button and its pop-up. */
+.read-btn{font:600 .78rem system-ui,sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:99px;padding:.3rem .8rem;margin:-.1rem 0 .8rem;cursor:pointer}
+.read-btn:hover{background:var(--accent);color:var(--on-accent)}
+dialog.passage{width:min(40rem,92vw);max-height:85vh;border:0;border-radius:14px;padding:0;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink);background:var(--surface)}
+dialog.passage::backdrop{background:rgba(20,15,10,.45)}
+.passage-head{position:sticky;top:0;background:var(--surface);display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem .6rem;border-bottom:1px solid var(--line)}
+.passage-head h2{margin:0;font-size:1.15rem}
+.close-btn{font-size:1.6rem;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer}
+.close-btn:focus:not(:focus-visible){outline:none}
+.passage-text{padding:1rem 1.4rem .2rem}
+.passage-text sup{font:600 .62rem system-ui,sans-serif;color:var(--accent);margin-right:.15rem}
+.passage-text .ch{float:left;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);margin:.2rem .5rem 0 0}
+.passage-src{padding:0 1.4rem 1.2rem;margin:0;font:400 .75rem system-ui,sans-serif;color:var(--muted)}
+/* Opening motion: the box rises a little and grows into place while the
+   page behind it dims. Keyframes replay every time showModal() opens it,
+   because the dialog goes from display:none to shown. Short (220ms) so it
+   feels quick, not showy. */
+dialog.passage[open]{animation:passage-in .22s cubic-bezier(.2,.8,.3,1)}
+dialog.passage[open]::backdrop{animation:backdrop-in .22s ease-out}
+@keyframes passage-in{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes backdrop-in{from{opacity:0}to{opacity:1}}
+/* People who ask their system for less motion get the pop-up instantly. */
+@media(prefers-reduced-motion:reduce){dialog.passage[open],dialog.passage[open]::backdrop{animation:none}}
+
+@media print{
+  .read-btn,dialog,.theme-btn{display:none}
+  body{background:#fff;color:#000}
+  .hero{padding:0 0 1.5rem;border-bottom:1px solid #999}
+  .meta span{border-color:#999;color:#000}main h1,.kicker{color:#000}blockquote{border-color:#000;color:#000}
+  section:first-child>p:first-of-type::first-letter{color:#000}
+  h1,h2,h3{break-after:avoid}blockquote,li{break-inside:avoid}p{orphans:3;widows:3}
+}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <button class="theme-btn" type="button" aria-label="Switch between light and dark mode" title="Light / dark"><span class="to-dark">&#9790;</span><span class="to-light">&#9728;</span></button>
+  <div class="kicker">Daily Readings</div>
+  <h1>Orthodox Daily Reading</h1>
+  <div class="meta"><span>Wednesday, December 30, 2026</span><span>~7 min read</span><span>James 1:1-18 · Mark 10:17-27</span></div>
+</header>
+<main>
+<section>
+<h1>The Readings</h1>
+<h3>James 1:1-18</h3>
+<button class="read-btn" type="button" data-open="passage-0">Read James 1:1-18 ›</button>
+<p>James, who calls himself “a bondservant of God and of the Lord Jesus Christ,” writes to the Church scattered abroad, a people on pilgrimage. He starts with trials and how to meet them with joy and patience. Then come prayer for wisdom and the danger of the “double-minded man,” the reversal between lowly and rich, and how inward temptation grows from desire into sin and death. He ends by naming God as the unchanging source of every good gift.</p>
+<blockquote>
+<p>“Every good gift and every perfect gift is from above, and comes down from the Father of lights, with whom there is no variation or shadow of turning.” (1:17)</p>
+</blockquote>
+<h3>Mark 10:17-27</h3>
+<button class="read-btn" type="button" data-open="passage-1">Read Mark 10:17-27 ›</button>
+<p>As Jesus sets out on the road, a man runs up, kneels, and asks what he must do to inherit eternal life. He has kept the commandments since his youth. Jesus looks at him, loves him, and names the “one thing” he lacks: sell everything, give to the poor, take up the cross, and follow. The man leaves sorrowful because he has great possessions, and Christ tells His astonished disciples that what is impossible with men is possible with God.</p>
+<blockquote>
+<p>“Then Jesus, looking at him, loved him, and said to him, ‘One thing you lack…’” (10:21)</p>
+</blockquote>
+</section>
+<section>
+<h1>Unified Analysis</h1>
+<h2>The Thread</h2>
+<p>Only God is good, and every good thing comes down from Him. So the heart that divides its loyalty between God and its possessions cannot hold on to the life it asks for. James says the patient soul becomes “perfect and complete, lacking nothing.” Christ tells a man who has kept every commandment that he still lacks “one thing.” Read together, the two passages say that Christ’s call is the trial that shows where the heart is, and only God’s gift can make a divided heart whole.</p>
+<h2>Deep Dive</h2>
+<h3>The Joint Argument</h3>
+<p>James describes the “double-minded man,” a soul with two loyalties that is “unstable in all his ways.” Mark shows us one: a sincere and observant man, running and kneeling, who is still held by his “great possessions.” Christ’s word “Why do you call Me good? No one is good but One, that is, God” matches James’s “every good gift… is from above.” Goodness belongs to God and is received, never owned. Once the young man hears that his wealth must be given away, it shows itself to be the thing he trusts, which is the very thing Christ warns against in verse 24. James’s flower that “withers” under the burning sun explains why that trust fails. His promise that God “gives to all liberally and without reproach” answers the disciples’ cry, “Who then can be saved?” With men it is impossible. With the Father of lights, who “of His own will” brought us forth, it is possible.</p>
+<h3>How Each Reading Contributes</h3>
+<ul>
+<li><strong>James 1:1-18</strong>: Gives the inner anatomy of the scene. Trials test faith, double-mindedness makes a person unstable, wealth fades, and desire conceives sin. Against all this stands the unchanging, generous Father who begets us anew by the word of truth.</li>
+<li><strong>Mark 10:17-27</strong>: Shows the anatomy in a living person. A good man meets a test he does not pass, goes away sad instead of counting it joy, and leaves us with Christ’s answer that salvation is God’s work, not man’s achievement.</li>
+</ul>
+<h3>Tension or Objection</h3>
+<p>A common misreading takes the Gospel as a simple rule (“wealth is evil”) or as a counsel meant only for monks. Read beside James, it becomes a diagnosis of the heart. James addresses both “the lowly brother” and “the rich,” and each has his own temptation. The OSB notes say the lowly are tempted to bitterness and envy, the rich to greed and arrogance. Christ sharpens His saying from “those who have riches” to “those who <em>trust</em> in riches.” The question is whether you have one loyalty or two, and that applies whatever your bank balance.</p>
+<p>A second objection comes from James 1:13: if God brought this testing word to the young man, did God tempt him? The OSB answers that “God tries us, but He never tempts us.” Christ’s call was a trial that brought the heart’s state into the light. The pull to walk away came from the man’s own desire (1:14), not from the Lord who loved him.</p>
+<h2>Patristic &amp; Ascetic Formation</h2>
+<h3>The Father’s Reading</h3>
+<p>Oecumenius reads James’s “count it all joy” with Sirach 2:1 (“Son, if you come to serve God, prepare your soul for temptation”) and with Christ’s “narrow and sorrowful is the path that leads to life.” He teaches that “neither without struggle and training can one obtain earthly or divine crowns,” and that rightly received, trials become “an increase of charity and remorse.” Theophylact marvels at the young man in Mark: when others came to be healed, he asked for eternal life, “notwithstanding his love of money, the malignant passion which afterwards caused his sorrow.” Put side by side, the readings show the young man going away <em>sorrowful</em> at the very moment James calls for <em>joy</em>, because a hidden passion turned a trial meant for his crown into grief. Origen notes that Christ “loved” him and saw that he “answered with a good conscience.” Chrysostom (via the Catena) says Christ’s “Why do you call Me good?” does not deny goodness to men but sets it beneath the goodness of God. So the warning is gentle but serious. You can be outwardly upright and loved by Christ and still be double-minded. The cure is to receive everything, including your own goodness, as a gift from above. Hilary of Arles adds that the willing bondservant, like James, “is really no different from a son.” The young man was invited into that freedom.</p>
+<h3>Ascetic Movement</h3>
+<p>Together these passages expose <em>philargyria</em> (love of money) and, under it, the divided heart, <em>dipsychia</em>. They build its opposite: <em>haplotes</em>, simplicity or single-heartedness, which mirrors the God who gives “liberally” (<em>haplōs</em>). James 1:14-15 maps the path of a <em>logismos</em>, from its first approach (<em>prosbolē</em>) through dwelling on it to consent (<em>synkatathesis</em>) and birth into sin. This is the field of <em>nepsis</em> in the stage of <em>katharsis</em>, where patience (<em>hypomonē</em>) is trained in trials so that the soul may become “perfect and complete” (<em>teleios</em>), moving toward <em>aktemosyne</em> and freedom from possessions.</p>
+<h3>Orthodox Practice Connection</h3>
+<p>At the end of every Divine Liturgy, the priest says the Prayer behind the Ambo, which takes up James 1:17: “Every good gift and every perfect gift is from above, coming down from You, the Father of lights.” The next time you hear it, take it as the answer to the young man’s sorrow. Then put it into practice the same week with deliberate almsgiving (<em>eleēmosynē</em>): give away something you would actually miss, not out of your surplus. Give it on the grounds that it was never yours, but a gift you are passing on.</p>
+<h2>Practical Application</h2>
+<p>Name the “one thing” you would find hardest to hand over if Christ asked for it: money, comfort, reputation, a plan for your life. That is where your loyalty is split. When a trial presses on that very spot, don’t ask “Why is God doing this to me?” (James 1:13). Ask God for wisdom and receive the trial as His loving look that shows you your heart, as Jesus looked at the young man and loved him. You cannot make yourself single-hearted by willpower. With men it is impossible, so ask without doubting, and let God do what only He can do.</p>
+<h2>Biblical Threads</h2>
+<ul>
+<li><strong>Matthew 6:24</strong>: “No one can serve two masters… You cannot serve God and mammon.” The OSB cites this for James’s “double-minded” man, and Christ’s teaching here is the source of both passages.</li>
+<li><strong>Isaiah 40:6-8</strong>: “All flesh is grass… the grass withers, the flower fades, but the word of our God stands forever.” James echoes this in 1:10-11, and it sets the fading rich man against the unchanging “word of truth” (1:18) by which we are begotten.</li>
+<li><strong>Shared vocabulary</strong>: James’s “lacking nothing” (1:4) and Christ’s “one thing you lack” (10:21). James’s “God, who gives” and Christ’s “with God all things are possible.” James’s “Blessed is the man who endures” and the man who “went away sorrowful.” Each reading answers the other.</li>
+</ul>
+</section>
+<section>
+<h1>Daily Formation Synthesis</h1>
+<blockquote>
+<p><strong>What is the Church teaching your soul today?</strong></p>
+</blockquote>
+<p>Today the Church calls you to stop dividing your heart. You have come running to Christ as the young man did. You kneel, you ask, you have kept much. And He looks at you and loves you, and because He loves you He names the one thing you are still holding back. Don’t walk away sorrowful. The grass withers, and everything you clutch will fade in the heat of the day. The Father of lights does not change, and He gives to you liberally and without reproach. Every good thing you have came down from Him, so you lose nothing by giving it back to Him. What looks impossible to you is His work: by the word of truth He begets you as firstfruits of a new creation. Count the trial as joy, endure it, and receive the crown He has promised to those who love Him.</p>
+<p><strong>Ascetic posture for today:</strong> When a desire tugs at you, recognize it at its first approach and answer it with “Every good gift is from above.” Then give something away before the day ends.</p>
+<h2>Sources</h2>
+<ul>
+<li>Orthodox Study Bible (OSB), fetched from local Theoria DB, including study notes on James 1 and Mark 10 (cross-referenced to Mt 19:16-26)</li>
+<li>Oecumenius, <em>Commentary on James</em> (on 1:1-2)</li>
+<li>Hilary of Arles, <em>Introductory Tractate on the Letter of James</em> (on 1:1)</li>
+<li>Didymus the Blind, Catena on James (on 1:1)</li>
+<li>Catena Aurea on Mark 10:17-27: Theophylact; Chrysostom, <em>Homilies on Matthew</em> 63; Origen, <em>Commentary on Matthew</em> tom. xv; Bede</li>
+</ul>
+</section>
+
+</main>
+<footer>Shared from Theoria &middot; Scripture from the Orthodox Study Bible</footer>
+<script>
+document.querySelector('.theme-btn').addEventListener('click', function () {
+  var root = document.documentElement;
+  var now = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var next = now === 'dark' ? 'light' : 'dark';
+  root.dataset.theme = next;
+  try { localStorage.setItem('theoria-theme', next); } catch (e) {}
+});
+</script>
+<dialog id="passage-0" class="passage">
+<div class="passage-head"><h2>James 1:1-18</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">1</span><sup>1</sup>James, a bondservant of God and of the Lord Jesus Christ, To the twelve tribes which are scattered abroad: Greetings. <sup>2</sup>My brethren, count it all joy when you fall into various trials, <sup>3</sup>knowing that the testing of your faith produces patience. <sup>4</sup>But let patience have its perfect work, that you may be perfect and complete, lacking nothing. <sup>5</sup>If any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him. <sup>6</sup>But let him ask in faith, with no doubting, for he who doubts is like a wave of the sea driven and tossed by the wind. <sup>7</sup>For let not that man suppose that he will receive anything from the Lord; <sup>8</sup>he is a double-minded man, unstable in all his ways. <sup>9</sup>Let the lowly brother glory in his exaltation, <sup>10</sup>but the rich in his humiliation, because as a flower of the field he will pass away. <sup>11</sup>For no sooner has the sun risen with a burning heat than it withers the grass; its flower falls, and its beautiful appearance perishes. So the rich man also will fade away in his pursuits. <sup>12</sup>Blessed is the man who endures temptation; for when he has been approved, he will receive the crown of life which the Lord has promised to those who love Him. <sup>13</sup>Let no one say when he is tempted, “I am tempted by God”; for God cannot be tempted by evil, nor does He Himself tempt anyone. <sup>14</sup>But each one is tempted when he is drawn away by his own desires and enticed. <sup>15</sup>Then, when desire has conceived, it gives birth to sin; and sin, when it is full-grown, brings forth death. <sup>16</sup>Do not be deceived, my beloved brethren. <sup>17</sup>Every good gift and every perfect gift is from above, and comes down from the Father of lights, with whom there is no variation or shadow of turning. <sup>18</sup>Of His own will He brought us forth by the word of truth, that we might be a kind of firstfruits of His creatures. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<dialog id="passage-1" class="passage">
+<div class="passage-head"><h2>Mark 10:17-27</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">10</span><sup>17</sup>Now as He was going out on the road, one came running, knelt before Him, and asked Him, “Good Teacher, what shall I do that I may inherit eternal life?” <sup>18</sup>So Jesus said to him, “Why do you call Me good? No one is good but One, that is, God. <sup>19</sup>“You know the commandments: ‘Do not commit adultery,’ ‘Do not murder,’ ‘Do not steal,’ ‘Do not bear false witness,’ ‘Do not defraud,’ ‘Honor your father and your mother.’ ” <sup>20</sup>And he answered and said to Him, “Teacher, all these things I have kept from my youth.” <sup>21</sup>Then Jesus, looking at him, loved him, and said to him, “One thing you lack: Go your way, sell whatever you have and give to the poor, and you will have treasure in heaven; and come, take up the cross, and follow Me.” <sup>22</sup>But he was sad at this word, and went away sorrowful, for he had great possessions. <sup>23</sup>Then Jesus looked around and said to His disciples, “How hard it is for those who have riches to enter the kingdom of God!” <sup>24</sup>And the disciples were astonished at His words. But Jesus answered again and said to them, “Children, how hard it is for those who trust in riches to enter the kingdom of God! <sup>25</sup>“It is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God.” <sup>26</sup>And they were greatly astonished, saying among themselves, “Who then can be saved?” <sup>27</sup>But Jesus looked at them and said, “With men it is impossible, but not with God; for with God all things are possible.” </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<script>
+document.querySelectorAll('[data-open]').forEach(function (b) {
+  b.addEventListener('click', function () { document.getElementById(b.dataset.open).showModal(); });
+});
+document.querySelectorAll('dialog.passage').forEach(function (d) {
+  d.querySelector('.close-btn').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+});
+</script>
+
+</body>
+</html>
