@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orthodox Daily Reading — 2026-12-31</title>
+<script>
+try { var t = localStorage.getItem('theoria-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<style>
+
+/* Colors: deep red accent on white. */
+:root{--ink:#1d1b1a;--muted:#6b6560;--accent:#9b2335;--line:#ebe6e0;--bg:#fff;--surface:#fff;--quote:#3a3532;--on-accent:#fff;color-scheme:light}
+/* Dark mode: warm near-black with a lighter red so it stays readable.
+   Used when the system asks for dark (and the reader hasn't picked light),
+   or when the reader picked dark with the toggle. Screen only, so printing
+   always uses the light colors above. The two blocks hold the same colors. */
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+@media screen{:root[data-theme=dark]{--ink:#ebe5de;--muted:#a59c93;--accent:#e2727f;--line:#36312d;--bg:#181614;--surface:#221f1c;--quote:#d6cec6;--on-accent:#181614;color-scheme:dark}}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;line-height:1.7}
+.hero{padding:4rem 1.5rem 2rem;max-width:44rem;margin:0 auto;position:relative}
+/* Light/dark toggle: a small round button in the header's top corner.
+   It shows a moon in light mode and a sun in dark mode. */
+.theme-btn{position:absolute;top:1.4rem;right:1.5rem;width:2.1rem;height:2.1rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--muted);font-size:1rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme-btn:hover{color:var(--accent);border-color:var(--accent)}
+.theme-btn .to-light{display:none}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme-btn .to-light{display:inline}:root:not([data-theme=light]) .theme-btn .to-dark{display:none}}
+:root[data-theme=dark] .theme-btn .to-light{display:inline}:root[data-theme=dark] .theme-btn .to-dark{display:none}
+.kicker{font:600 .72rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font:700 2.6rem/1.1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.02em;margin:.7rem 0 .8rem}
+.meta{font:400 .85rem system-ui,sans-serif;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.meta span{border:1px solid var(--accent);border-radius:99px;padding:.25rem .7rem;color:var(--accent)}
+main{max-width:44rem;margin:0 auto;padding:0 1.5rem 4rem}
+section{padding-top:1rem}main{padding-top:1rem}
+main h1{font:700 .75rem system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:3rem 0 1.2rem;display:flex;align-items:center;gap:1rem}
+main h1::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font:650 1.35rem/1.3 system-ui,sans-serif;letter-spacing:-.01em;margin:2.2rem 0 .7rem}
+h3{font:600 1.05rem system-ui,sans-serif;margin:1.8rem 0 .4rem}
+blockquote{margin:1.5rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--accent);font-size:1.12rem;font-style:italic;color:var(--quote)}
+section:first-child>p:first-of-type::first-letter{float:left;font-size:3.4rem;line-height:.9;padding:.3rem .5rem 0 0;color:var(--accent);font-weight:700}
+ul{padding-left:1.2rem}li{margin:.4rem 0}li::marker{color:var(--accent)}
+footer{max-width:44rem;margin:0 auto;padding:2rem 1.5rem 4rem;border-top:1px solid var(--line);font:400 .8rem system-ui,sans-serif;color:var(--muted)}
+@media(max-width:32rem){.hero h1{font-size:2rem}}
+
+/* Paper: plain black on white, tidy page breaks. */
+@page{margin:1.8cm}
+/* "Read the passage" button and its pop-up. */
+.read-btn{font:600 .78rem system-ui,sans-serif;color:var(--accent);background:none;border:1px solid var(--accent);border-radius:99px;padding:.3rem .8rem;margin:-.1rem 0 .8rem;cursor:pointer}
+.read-btn:hover{background:var(--accent);color:var(--on-accent)}
+dialog.passage{width:min(40rem,92vw);max-height:85vh;border:0;border-radius:14px;padding:0;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink);background:var(--surface)}
+dialog.passage::backdrop{background:rgba(20,15,10,.45)}
+.passage-head{position:sticky;top:0;background:var(--surface);display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem .6rem;border-bottom:1px solid var(--line)}
+.passage-head h2{margin:0;font-size:1.15rem}
+.close-btn{font-size:1.6rem;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer}
+.close-btn:focus:not(:focus-visible){outline:none}
+.passage-text{padding:1rem 1.4rem .2rem}
+.passage-text sup{font:600 .62rem system-ui,sans-serif;color:var(--accent);margin-right:.15rem}
+.passage-text .ch{float:left;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);margin:.2rem .5rem 0 0}
+.passage-src{padding:0 1.4rem 1.2rem;margin:0;font:400 .75rem system-ui,sans-serif;color:var(--muted)}
+/* Opening motion: the box rises a little and grows into place while the
+   page behind it dims. Keyframes replay every time showModal() opens it,
+   because the dialog goes from display:none to shown. Short (220ms) so it
+   feels quick, not showy. */
+dialog.passage[open]{animation:passage-in .22s cubic-bezier(.2,.8,.3,1)}
+dialog.passage[open]::backdrop{animation:backdrop-in .22s ease-out}
+@keyframes passage-in{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes backdrop-in{from{opacity:0}to{opacity:1}}
+/* People who ask their system for less motion get the pop-up instantly. */
+@media(prefers-reduced-motion:reduce){dialog.passage[open],dialog.passage[open]::backdrop{animation:none}}
+
+@media print{
+  .read-btn,dialog,.theme-btn{display:none}
+  body{background:#fff;color:#000}
+  .hero{padding:0 0 1.5rem;border-bottom:1px solid #999}
+  .meta span{border-color:#999;color:#000}main h1,.kicker{color:#000}blockquote{border-color:#000;color:#000}
+  section:first-child>p:first-of-type::first-letter{color:#000}
+  h1,h2,h3{break-after:avoid}blockquote,li{break-inside:avoid}p{orphans:3;widows:3}
+}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <button class="theme-btn" type="button" aria-label="Switch between light and dark mode" title="Light / dark"><span class="to-dark">&#9790;</span><span class="to-light">&#9728;</span></button>
+  <div class="kicker">Daily Readings</div>
+  <h1>Orthodox Daily Reading</h1>
+  <div class="meta"><span>Thursday, December 31, 2026</span><span>~7 min read</span><span>James 1:19-27 · Mark 10:24-32</span></div>
+</header>
+<main>
+<section>
+<h1>The Readings</h1>
+<h3>James 1:19-27</h3>
+<button class="read-btn" type="button" data-open="passage-0">Read James 1:19-27 ›</button>
+<p>St. James, the brother of the Lord and first bishop of Jerusalem, is writing to Jewish Christians scattered abroad. He has just told them that every good gift comes down from the Father of lights, who “brought us forth by the word of truth” (1:18). Now he turns to what receiving that word requires: a quick ear, a slow tongue, slowness to anger, and a life that does what it hears. The test is concrete: a bridled tongue, care for orphans and widows, and keeping oneself unspotted from the world.</p>
+<h3>Mark 10:24-32</h3>
+<button class="read-btn" type="button" data-open="passage-1">Read Mark 10:24-32 ›</button>
+<p>The rich young man has just walked away sorrowful, unable to give up his great possessions. Jesus turns to His astonished disciples with the image of the camel and the needle’s eye. Peter answers, “See, we have left all and followed You.” Christ promises a hundredfold, with persecutions, and then goes ahead of them on the road up to Jerusalem, toward His Passion, while they follow Him in fear.</p>
+</section>
+<section>
+<h1>Unified Analysis</h1>
+<h2>The Thread</h2>
+<p>Hearing the word only counts when the hearer is willing to let go of things. The rich young man heard Christ and went away, and James’s forgetful hearer looks in the mirror and forgets his own face. Neither of them lets go. The doer of the word lets go of wealth, of an unruly tongue, of wrath, and of the world’s stains. On his own he cannot do it, but “with God all things are possible.” The word planted in him at baptism grows into a life that follows Christ up the road to Jerusalem.</p>
+<h2>Deep Dive</h2>
+<h3>The Joint Argument</h3>
+<p>Read together, the two passages describe one problem from two sides. In James the word is heard but not kept. In Mark it is heard, and the hearer leaves because he has too much to lose. In both cases something the person holds onto stops the word from bearing fruit. For James it is the tongue, wrath, and worldly defilement. For Mark it is riches, “those who trust in riches.” The disciples ask, “Who then can be saved?” Christ’s answer, that the impossible becomes possible with God, is the same thing James means by “the implanted word, which is able to save your souls.” Salvation is God’s power working in us, and we receive it “with meekness.” It is not a moral achievement we produce. Peter’s “we have left all” is what doing the word looks like when it is lived out. Mark’s closing image of Christ going ahead of them on the road shows that the “perfect law of liberty” means following Him to the Cross.</p>
+<h3>How Each Reading Contributes</h3>
+<ul>
+<li><strong>James 1:19-27</strong> — This is the diagnosis and the program. It names the inner obstacles (wrath, an unbridled tongue, self-deception) and the outward signs of a living faith: mercy to the helpless and purity from the world.</li>
+<li><strong>Mark 10:24-32</strong> — This is the outer obstacle and the divine answer. Attachment to wealth makes salvation humanly impossible. God makes it possible. Those who leave all receive a hundredfold, with persecutions, as they follow Christ toward His voluntary Passion.</li>
+</ul>
+<h3>Tension or Objection</h3>
+<p>One misreading sets Christ against James. If “with men it is impossible,” the argument goes, then James’s demand to be “doers” must be a works-religion that Christ’s grace cancels. The readings together reject this. James grounds all doing in a word that is <em>implanted</em> and <em>received</em>, a gift from above (1:17-18). Christ’s “with God all things are possible” does not excuse the disciples from leaving all. He says it to the very men who have left all. Grace does not replace doing. Grace is what makes doing possible. The Orthodox name for this cooperation is synergy.</p>
+<p>A second misreading runs the other way: “I am not rich, so Mark 10 is not about me.” Theophylact calls the young man’s “love of money” a “malignant passion,” and a passion lives in the heart whatever is in the bank account. James widens the warning to any “religion” that hears and does not change.</p>
+<h2>Patristic &amp; Ascetic Formation</h2>
+<h3>The Father’s Reading</h3>
+<p>The Desert Fathers join the two readings through the image of the ungoverned house. An old man traveling to see St. Antony said of some talkative brothers, “their house has no door. Anyone who wants to goes into the stable and steals the donkey.” A soul that pours itself out in words, or holds tightly to goods, is open to theft. Abba Hyperichius said that “the monk who cannot control his tongue when he is angry, will not control his passions at other times.” The tongue is the visible gate of the whole inner life, as the OSB note says: “sooner or later our tongue will reveal the quality of our faith.” Oecumenius adds a careful distinction. James tells us to be <em>quick</em> in hearing and doing divine things and <em>slow</em> only where the risk is greatest, in speech and anger. Speed belongs to obedience and slowness to self-assertion. St. Augustine gives the reason behind this: “Truth is more safely heard than preached. For when it is heard, lowliness is preserved.” Theophylact reads the rich young man the same way. He came eager, asking for eternal life, but “the malignant passion which afterwards caused his sorrow” had a hold on him he had not seen. On this reading, hearing alone hides the self from itself, and silence, humility, and dispossession uncover it.</p>
+<h3>Ascetic Movement</h3>
+<p>These passages expose the passions that close the heart to the word: wrath (θυμός turned against the neighbor), talkativeness (<em>polylogia</em>), and love of money (φιλαργυρία). Under all three lies <em>lēthē</em>, spiritual forgetfulness: the man in the mirror who “immediately forgets what kind of man he was.” The virtue cultivated is humility (ταπείνωσις) shown as meekness (πραΰτης). It receives instead of grasping, listens instead of speaking, and lets go instead of holding on. This is the work of <em>katharsis</em>, the stage of purification. Silence and almsgiving clear the ground so the implanted word (<em>emphytos logos</em>) can take root and grow toward illumination.</p>
+<h3>Orthodox Practice Connection</h3>
+<p>James’s mirror points directly to <strong>the examination of conscience before Confession</strong>. Set the “perfect law of liberty” in front of you: Christ’s commandments and the Beatitudes. Look honestly at your face, and then <em>do not walk away and forget it</em>. Bring it to the priest and to the Mysteries. As part of your preparation, ask James’s three questions concretely. How did I use my tongue? Whom in need have I visited or neglected? What of the world have I let stain me? Then add Mark’s question: what am I holding that I would not leave for Christ? Like Abba Arsenius, you will rarely regret saying less, so confess plainly and without self-justification.</p>
+<h2>Practical Application</h2>
+<p>Today is the last day of the civil year, a natural time to look in the mirror. Before you make any resolutions, choose one thing you will actually <em>do</em> rather than only hear. Bridle your tongue in the next conversation that provokes you. Give something away that you would rather keep. Visit, call, or help someone who has no one. When it feels impossible, remember that Christ said “with God all things are possible” to frightened men who were following Him toward the Cross.</p>
+<h2>Biblical Threads</h2>
+<ul>
+<li><strong>Psalm 4:5 (LXX)</strong>, “Be angry and do not sin”: Oecumenius cites this to explain James’s “slow to wrath.” Anger has to be held and judged before it is acted on.</li>
+<li><strong>Matthew 7:24-27</strong>, the wise man who hears and <em>does</em> and builds on rock: this is the Lord’s own teaching behind James’s “doers of the word, and not hearers only.”</li>
+<li><strong>The two “astonishments”</strong>: the disciples are “astonished” at Christ’s word about riches and “amazed” and “afraid” on the road to Jerusalem. James’s hearer has the opposite problem. Nothing disturbs him at all. Holy fear is the first sign that the word has actually landed.</li>
+</ul>
+</section>
+<section>
+<h1>Daily Formation Synthesis</h1>
+<blockquote>
+<p><strong>What is the Church teaching your soul today?</strong></p>
+</blockquote>
+<p>Today the Church calls you to stop being only a listener. You have heard much this year, in sermons, books, and conversations about the faith, and the Church holds up James’s mirror and asks whether you remember your face. The rich young man heard Christ Himself, and Christ looked on him and loved him, yet he went away grieving because his hands were full. Do not go away. Open your hands. Let wrath go silent, let your tongue rest, let your possessions be shared with the orphan and the widow, and let the word planted in you grow up into a life. You cannot do this by your own strength, and that is the point: what is impossible with you is possible with God. Christ is already ahead of you on the road to Jerusalem. You may be amazed and afraid, as the Twelve were, but follow Him. That road leads to the hundredfold, and in the age to come, eternal life.</p>
+<p><strong>Ascetic posture for today:</strong> Be quick to hear and slow to speak. In every conversation today, let the other person finish before you answer, and before the day ends, give away one thing you would rather keep.</p>
+<h2>Sources</h2>
+<ul>
+<li>Orthodox Study Bible (OSB) — fetched from local Theoria DB</li>
+<li>OSB study notes on James 1:19-26 and Mark 10:32-34 (including the citation of St. Ignatius, Epistle to the Antiochians, and the Vespers of the week before Lent)</li>
+<li><em>The Desert Fathers: Sayings of the Early Christian Monks</em> (Macarius, Hyperichius, Agatho, Arsenius, the sayings of St. Antony)</li>
+<li>Oecumenius, <em>Commentary on James</em></li>
+<li>St. Augustine of Hippo, <em>Tractates on John</em> 57</li>
+<li>Catena Aurea on Mark 10 (Theophylact; St. John Chrysostom, <em>Homilies on Matthew</em> 63; Origen, <em>Commentary on Matthew</em> 15; Bede)</li>
+</ul>
+</section>
+
+</main>
+<footer>Shared from Theoria &middot; Scripture from the Orthodox Study Bible</footer>
+<script>
+document.querySelector('.theme-btn').addEventListener('click', function () {
+  var root = document.documentElement;
+  var now = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var next = now === 'dark' ? 'light' : 'dark';
+  root.dataset.theme = next;
+  try { localStorage.setItem('theoria-theme', next); } catch (e) {}
+});
+</script>
+<dialog id="passage-0" class="passage">
+<div class="passage-head"><h2>James 1:19-27</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">1</span><sup>19</sup>So then, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath; <sup>20</sup>for the wrath of man does not produce the righteousness of God. <sup>21</sup>Therefore lay aside all filthiness and overflow of wickedness, and receive with meekness the implanted word, which is able to save your souls. <sup>22</sup>But be doers of the word, and not hearers only, deceiving yourselves. <sup>23</sup>For if anyone is a hearer of the word and not a doer, he is like a man observing his natural face in a mirror; <sup>24</sup>for he observes himself, goes away, and immediately forgets what kind of man he was. <sup>25</sup>But he who looks into the perfect law of liberty and continues in it, and is not a forgetful hearer but a doer of the work, this one will be blessed in what he does. <sup>26</sup>If anyone among you thinks he is religious, and does not bridle his tongue but deceives his own heart, this one’s religion is useless. <sup>27</sup>Pure and undefiled religion before God and the Father is this: to visit orphans and widows in their trouble, and to keep oneself unspotted from the world. </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<dialog id="passage-1" class="passage">
+<div class="passage-head"><h2>Mark 10:24-32</h2><button class="close-btn" type="button" aria-label="Close">&times;</button></div>
+<div class="passage-text"><p><span class="ch">10</span><sup>24</sup>And the disciples were astonished at His words. But Jesus answered again and said to them, “Children, how hard it is for those who trust in riches to enter the kingdom of God! <sup>25</sup>“It is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God.” <sup>26</sup>And they were greatly astonished, saying among themselves, “Who then can be saved?” <sup>27</sup>But Jesus looked at them and said, “With men it is impossible, but not with God; for with God all things are possible.” <sup>28</sup>Then Peter began to say to Him, “See, we have left all and followed You.” <sup>29</sup>So Jesus answered and said, “Assuredly, I say to you, there is no one who has left house or brothers or sisters or father or mother or wife or children or lands, for My sake and the gospel’s, <sup>30</sup>“who shall not receive a hundredfold now in this time—houses and brothers and sisters and mothers and children and lands, with persecutions—and in the age to come, eternal life. <sup>31</sup>“But many who are first will be last, and the last first.” <sup>32</sup>Now they were on the road, going up to Jerusalem, and Jesus was going before them; and they were amazed. And as they followed they were afraid. Then He took the twelve aside again and began to tell them the things that would happen to Him: </p></div>
+<p class="passage-src">Orthodox Study Bible</p>
+</dialog>
+<script>
+document.querySelectorAll('[data-open]').forEach(function (b) {
+  b.addEventListener('click', function () { document.getElementById(b.dataset.open).showModal(); });
+});
+document.querySelectorAll('dialog.passage').forEach(function (d) {
+  d.querySelector('.close-btn').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+});
+</script>
+
+</body>
+</html>
