@@ -7,6 +7,9 @@ summary: "Hadar has not sung a psalm since he buried his son. At dusk in Bethleh
 content_type: short_fiction
 theological_position: Eastern Orthodox
 word_count: "~2900"
+series:
+  - "Room in the Cave"
+series_next: "/posts/in-use/"
 primary_scripture:
   - Hebrews 1:1-12
   - Luke 2:1-20
